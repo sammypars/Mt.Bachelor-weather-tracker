@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-28T20:57:56.470Z",
+ "fetched_at": "2026-11-29T02:08:47.457Z",
  "source": "https://www.sunpeaksresort.com/ski-ride/weather-conditions-cams/weather-snow-report",
  "current": {
   "today": "Sunny with bands of high cloud this afternoon."
@@ -43,8 +43,8 @@
  ],
  "discussion": "SYNOPSIS\n\nA ridge of high pressure, combined with a northwesterly flow aloft, will maintain cool, dry conditions through the weekend. Sunny skies this morning will give way to bands of high cloud this afternoon and tonight. Cloud cover may thicken on Sunday as the ridge weakens and the next Pacific storm approaches the coast. Winds will be light, and the freezing level will be near or below village through the period.\n\nEXTENDED OUTLOOK\n\nMonday to Wednesday: The next Pacific storm is expected to approach Vancouver Island on Monday before weakening as it drifts across southern BC on Tuesday. This should bring light snow to the resort on Monday, with a chance of flurries on Tuesday. A ridge of high pressure is then forecast to follow on Wednesday, bringing a trend toward clearing skies. Temperatures will likely remain well below zero on the mid to upper slopes, while reaching near zero in the village each afternoon.",
  "snow_report": {
-  "date": "2026-11-28 13:47:00",
-  "date_text": "November 28th at 1:47pm",
+  "date": "2026-11-28 18:57:00",
+  "date_text": "November 28th at 6:57pm",
   "unit": "in",
   "overnight": 0,
   "new_amount": 0,
@@ -75,7 +75,7 @@
   },
   {
    "name": "Elevation",
-   "status": "open",
+   "status": "closed",
    "season": "winter",
    "hours": "9:30am to 4:00pm"
   },
@@ -111,7 +111,7 @@
   },
   {
    "name": "Sunburst Express",
-   "status": "open",
+   "status": "closed",
    "season": "winter",
    "hours": "9:30am to 4:00pm"
   },
@@ -143,9 +143,15 @@
  "trails": {
   "total": 157,
   "winter_total": 157,
-  "winter_open": 0,
-  "groomed": 5,
-  "open_names": []
+  "winter_open": 5,
+  "groomed": 0,
+  "open_names": [
+   "5 Mile Lower",
+   "Cahilty",
+   "Gentle Giant",
+   "Sunbeam",
+   "Terrain Park - Base Camp"
+  ]
  },
  "station_names": {
   "top-of-the-world": "Top of the World",
@@ -157,13 +163,6 @@
  },
  "stations": {
   "top-of-the-world": [
-   {
-    "t": "2026-11-27T22:00:15.588Z",
-    "temp_f": 27,
-    "wind_avg_mph": 4,
-    "wind_dir": 270,
-    "wind_max_mph": null
-   },
    {
     "t": "2026-11-28T03:56:09.549Z",
     "temp_f": 23,
@@ -184,13 +183,16 @@
     "wind_avg_mph": 5,
     "wind_dir": 180,
     "wind_max_mph": null
+   },
+   {
+    "t": "2026-11-29T02:08:47.457Z",
+    "temp_f": 21,
+    "wind_avg_mph": 8,
+    "wind_dir": 135,
+    "wind_max_mph": null
    }
   ],
   "mid-mountain": [
-   {
-    "t": "2026-11-27T22:00:15.588Z",
-    "temp_f": 28
-   },
    {
     "t": "2026-11-28T03:56:09.549Z",
     "temp_f": 27
@@ -202,13 +204,13 @@
    {
     "t": "2026-11-28T20:57:56.470Z",
     "temp_f": 27
+   },
+   {
+    "t": "2026-11-29T02:08:47.457Z",
+    "temp_f": 23
    }
   ],
   "top-of-morrisey": [
-   {
-    "t": "2026-11-27T22:00:15.588Z",
-    "temp_f": 32
-   },
    {
     "t": "2026-11-28T03:56:09.549Z",
     "temp_f": 23
@@ -220,13 +222,13 @@
    {
     "t": "2026-11-28T20:57:56.470Z",
     "temp_f": 30
+   },
+   {
+    "t": "2026-11-29T02:08:47.457Z",
+    "temp_f": 23
    }
   ],
   "valley": [
-   {
-    "t": "2026-11-27T22:00:15.588Z",
-    "temp_f": 37
-   },
    {
     "t": "2026-11-28T03:56:09.549Z",
     "temp_f": 30
@@ -238,15 +240,13 @@
    {
     "t": "2026-11-28T20:57:56.470Z",
     "temp_f": 37
+   },
+   {
+    "t": "2026-11-29T02:08:47.457Z",
+    "temp_f": 28
    }
   ],
   "sunburst-express-tower-18": [
-   {
-    "t": "2026-11-27T22:00:15.588Z",
-    "wind_avg_mph": 1,
-    "wind_dir": 180,
-    "wind_max_mph": null
-   },
    {
     "t": "2026-11-28T03:56:09.549Z",
     "wind_avg_mph": 0,
@@ -264,15 +264,15 @@
     "wind_avg_mph": 5,
     "wind_dir": 135,
     "wind_max_mph": null
+   },
+   {
+    "t": "2026-11-29T02:08:47.457Z",
+    "wind_avg_mph": 1,
+    "wind_dir": 157.5,
+    "wind_max_mph": null
    }
   ],
   "morrisey-express-tower-10": [
-   {
-    "t": "2026-11-27T22:00:15.588Z",
-    "wind_avg_mph": 1,
-    "wind_dir": 112.5,
-    "wind_max_mph": null
-   },
    {
     "t": "2026-11-28T03:56:09.549Z",
     "wind_avg_mph": 1,
@@ -287,6 +287,12 @@
    },
    {
     "t": "2026-11-28T20:57:56.470Z",
+    "wind_avg_mph": 2,
+    "wind_dir": 45,
+    "wind_max_mph": null
+   },
+   {
+    "t": "2026-11-29T02:08:47.457Z",
     "wind_avg_mph": 2,
     "wind_dir": 45,
     "wind_max_mph": null
