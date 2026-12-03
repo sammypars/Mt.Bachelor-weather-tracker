@@ -1,63 +1,63 @@
 {
- "fetched_at": "2026-12-02T16:50:46.677Z",
+ "fetched_at": "2026-12-03T18:51:09.385Z",
  "source": "https://www.sunpeaksresort.com/ski-ride/weather-conditions-cams/weather-snow-report",
  "current": {
-  "today": "Mainly cloudy"
+  "today": "Periods of snow"
  },
  "forecast": [
   {
-   "date": "2026-12-02",
-   "temperature_high": 27,
-   "temperature_low": 21,
-   "description_short": "Mainly cloudy",
-   "precipitation_high": null
-  },
-  {
    "date": "2026-12-03",
-   "temperature_high": 25,
-   "temperature_low": 21,
-   "description_short": "Mainly cloudy with flurries",
+   "temperature_high": 23,
+   "temperature_low": 19,
+   "description_short": "Periods of snow",
    "precipitation_high": null
   },
   {
    "date": "2026-12-04",
    "temperature_high": 23,
    "temperature_low": 19,
-   "description_short": "Morning cloud then afternoon sunny breaks",
+   "description_short": "Mainly cloudy with a few sunny breaks",
    "precipitation_high": null
   },
   {
    "date": "2026-12-05",
    "temperature_high": 21,
    "temperature_low": 14,
-   "description_short": "Areas of morning low cloud then mainly sunny",
+   "description_short": "Morning cloud then mainly sunny",
    "precipitation_high": null
   },
   {
    "date": "2026-12-06",
-   "temperature_high": 19,
+   "temperature_high": 21,
    "temperature_low": 14,
    "description_short": "Mainly sunny",
    "precipitation_high": null
+  },
+  {
+   "date": "2026-12-07",
+   "temperature_high": 21,
+   "temperature_low": 16,
+   "description_short": "Mainly cloudy with a chance of a flurry",
+   "precipitation_high": null
   }
  ],
- "discussion": "SYNOPSIS\n\nA ridge overhead this morning weakens today as a Pacific warm front takes shape to the north of the Resort. Expect mainly cloudy skies with a few morning sunny breaks. Cloud cover increases this afternoon as the warm front transforms into a cold front with a shift of the winds aloft and begins to track to the southeast, passing through the area Thursday afternoon. There will be a few light flurries in the area overnight Wednesday into Thursday afternoon. Winds will be gusty southerlies today but will diminish overnight to light southerlies on Thursday, with a shift to light northwest late in the afternoon.\n\nEXTENDED OUTLOOK\n\nFriday to Sunday: A ridge builds over the area on Friday and intensifies Saturday morning before being slightly flattened by a decaying trough approaching from the west. A trailing and stronger trough on Sunday keeps the ridge on the flat side. There’s a risk of low cloud and Valley fog for both Friday and Saturday, but generally sunny conditions should prevail in the Alpine. Winds will be light. On Sunday expect sunny to partly cloudy skies. Winds should increase from the south in advance of the trough. Mid and upper slopes will continue to cool gradually each day, with highs near zero in the village on Friday and near minus 1°C to minus 2°C on Saturday and Sunday.",
+ "discussion": "SYNOPSIS\n\nA weak cold front tracks through the Resort this afternoon, and snow should taper off with the frontal passage. High pressure builds overhead overnight for partially clearing skies in the Alpine but low cloud forms below mid mountain. On Friday, low cloud is likely to persist below mid mountain, with sunny breaks for most of the day in the Alpine. Clouds increase late in the day above the summit as a weak upper trough to the north skirts the area. Winds will be light southeasterlies today, diminish to light northwesterly overnight, and shift to light southerlies Friday morning.\n\nEXTENDED OUTLOOK\n\nSaturday to Monday: A ridge over the area intensifies on Saturday. Cloud and fog below mid mountain should give way to sunshine later in the morning. Winds will be light. On Sunday, after a mainly sunny start, clouds increase in the afternoon as a weak Pacific trough approaches the southern Interior. Winds should increase from the south in advance of the trough and could be quite gusty in the alpine. Monday looks dry but with increasing cloud as a stronger trough develops offshore and heads inland. Winds should diminish from Sunday. Mid and upper slopes will continue a cooling trend through Monday. The temperature trend in the Valley will match the alpine, with highs near minus 1°C in the village on Saturday, near minus 2°C on Sunday and near minus 4°C on Monday.",
  "snow_report": {
-  "date": "2026-12-02 09:43:00",
-  "date_text": "December 2nd at 9:43am",
+  "date": "2026-12-03 11:42:00",
+  "date_text": "December 3rd at 11:42am",
   "unit": "in",
-  "overnight": 0,
-  "new_amount": 0,
-  "base_depth": 20.5,
-  "base_mid": 17.7,
+  "overnight": 6.7,
+  "new_amount": 6.7,
+  "base_depth": 26.8,
+  "base_mid": 24,
   "computed": {
-   "24_hour": 0.8,
-   "48_hour": 6.3,
-   "7_day": 9.4,
+   "24_hour": 6.7,
+   "48_hour": 6.7,
+   "7_day": 15.4,
    "month": null,
    "total": null
   },
-  "report_text": "Real-Time Lift and Alpine Trail Grooming Updates\n\nThe lift and alpine grooming trail status below updates in real time, providing the most accurate and current information. Snowcats sync directly with the website and digital on-mountain grooming boards, with updates continuing throughout the day as conditions change. Overnight grooming continues until Sun Peaks opens for the day.\n\nA “Groomed with Fresh” status means the trail has received 5 cm or more of new snow since its last groom.Grooming PDFOur Daily Grooming PDF is generated once per day and published by 8:00am. Because grooming may continue after the report is generated, some trails may not be included. For the latest information, refer to the website or digital on-mountain grooming boards.\n\nGrooming Report: December 2\n\nGrooming Report: December 1\n\nToday: Mainly cloudy"
+  "report_text": "Real-Time Lift and Alpine Trail Grooming Updates\n\nThe lift and alpine grooming trail status below updates in real time, providing the most accurate and current information. Snowcats sync directly with the website and digital on-mountain grooming boards, with updates continuing throughout the day as conditions change. Overnight grooming continues until Sun Peaks opens for the day.\n\nA “Groomed with Fresh” status means the trail has received 5 cm or more of new snow since its last groom.Grooming PDFOur Daily Grooming PDF is generated once per day and published by 8:00am. Because grooming may continue after the report is generated, some trails may not be included. For the latest information, refer to the website or digital on-mountain grooming boards.\n\nGrooming Report: December 3\n\nGrooming Report: December 2\n\nToday: Periods of snow"
  },
  "alerts": [],
  "lifts": [
@@ -158,15 +158,8 @@
  "stations": {
   "top-of-the-world": [
    {
-    "t": "2026-12-01T21:14:24.442Z",
-    "temp_f": 28,
-    "wind_avg_mph": 4,
-    "wind_dir": 225,
-    "wind_max_mph": null
-   },
-   {
-    "t": "2026-12-02T16:50:46.677Z",
-    "temp_f": 19,
+    "t": "2026-12-03T18:51:09.385Z",
+    "temp_f": 27,
     "wind_avg_mph": 0,
     "wind_dir": 202.5,
     "wind_max_mph": null
@@ -174,59 +167,35 @@
   ],
   "mid-mountain": [
    {
-    "t": "2026-12-01T21:14:24.442Z",
-    "temp_f": 28
-   },
-   {
-    "t": "2026-12-02T16:50:46.677Z",
-    "temp_f": 21
+    "t": "2026-12-03T18:51:09.385Z",
+    "temp_f": 25
    }
   ],
   "top-of-morrisey": [
    {
-    "t": "2026-12-01T21:14:24.442Z",
-    "temp_f": 32
-   },
-   {
-    "t": "2026-12-02T16:50:46.677Z",
-    "temp_f": 21
+    "t": "2026-12-03T18:51:09.385Z",
+    "temp_f": 27
    }
   ],
   "valley": [
    {
-    "t": "2026-12-01T21:14:24.442Z",
-    "temp_f": 36
-   },
-   {
-    "t": "2026-12-02T16:50:46.677Z",
-    "temp_f": 27
+    "t": "2026-12-03T18:51:09.385Z",
+    "temp_f": 30
    }
   ],
   "sunburst-express-tower-18": [
    {
-    "t": "2026-12-01T21:14:24.442Z",
-    "wind_avg_mph": 1,
-    "wind_dir": 180,
-    "wind_max_mph": null
-   },
-   {
-    "t": "2026-12-02T16:50:46.677Z",
-    "wind_avg_mph": 2,
-    "wind_dir": 202.5,
+    "t": "2026-12-03T18:51:09.385Z",
+    "wind_avg_mph": 0,
+    "wind_dir": 247.5,
     "wind_max_mph": null
    }
   ],
   "morrisey-express-tower-10": [
    {
-    "t": "2026-12-01T21:14:24.442Z",
-    "wind_avg_mph": 1,
-    "wind_dir": 225,
-    "wind_max_mph": null
-   },
-   {
-    "t": "2026-12-02T16:50:46.677Z",
-    "wind_avg_mph": 1,
-    "wind_dir": 112.5,
+    "t": "2026-12-03T18:51:09.385Z",
+    "wind_avg_mph": 2,
+    "wind_dir": 22.5,
     "wind_max_mph": null
    }
   ]
