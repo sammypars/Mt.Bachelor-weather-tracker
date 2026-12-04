@@ -1,12 +1,12 @@
 {
- "fetched_at": "2026-12-03T18:51:09.385Z",
+ "fetched_at": "2026-12-04T09:56:31.729Z",
  "source": "https://www.sunpeaksresort.com/ski-ride/weather-conditions-cams/weather-snow-report",
  "current": {
   "today": "Periods of snow"
  },
  "forecast": [
   {
-   "date": "2026-12-03",
+   "date": "2026-12-10",
    "temperature_high": 23,
    "temperature_low": 19,
    "description_short": "Periods of snow",
@@ -43,17 +43,17 @@
  ],
  "discussion": "SYNOPSIS\n\nA weak cold front tracks through the Resort this afternoon, and snow should taper off with the frontal passage. High pressure builds overhead overnight for partially clearing skies in the Alpine but low cloud forms below mid mountain. On Friday, low cloud is likely to persist below mid mountain, with sunny breaks for most of the day in the Alpine. Clouds increase late in the day above the summit as a weak upper trough to the north skirts the area. Winds will be light southeasterlies today, diminish to light northwesterly overnight, and shift to light southerlies Friday morning.\n\nEXTENDED OUTLOOK\n\nSaturday to Monday: A ridge over the area intensifies on Saturday. Cloud and fog below mid mountain should give way to sunshine later in the morning. Winds will be light. On Sunday, after a mainly sunny start, clouds increase in the afternoon as a weak Pacific trough approaches the southern Interior. Winds should increase from the south in advance of the trough and could be quite gusty in the alpine. Monday looks dry but with increasing cloud as a stronger trough develops offshore and heads inland. Winds should diminish from Sunday. Mid and upper slopes will continue a cooling trend through Monday. The temperature trend in the Valley will match the alpine, with highs near minus 1°C in the village on Saturday, near minus 2°C on Sunday and near minus 4°C on Monday.",
  "snow_report": {
-  "date": "2026-12-03 11:42:00",
-  "date_text": "December 3rd at 11:42am",
+  "date": "2026-12-04 02:47:00",
+  "date_text": "December 4th at 2:47am",
   "unit": "in",
-  "overnight": 6.7,
-  "new_amount": 6.7,
-  "base_depth": 26.8,
-  "base_mid": 24,
+  "overnight": 0,
+  "new_amount": 0,
+  "base_depth": 26,
+  "base_mid": 23.2,
   "computed": {
-   "24_hour": 6.7,
-   "48_hour": 6.7,
-   "7_day": 15.4,
+   "24_hour": 2.4,
+   "48_hour": 7.5,
+   "7_day": 16.1,
    "month": null,
    "total": null
   },
@@ -75,7 +75,7 @@
   },
   {
    "name": "Elevation",
-   "status": "open",
+   "status": "closed",
    "season": "winter",
    "hours": "9:30am to 4:00pm"
   },
@@ -87,7 +87,7 @@
   },
   {
    "name": "Lower Carpet",
-   "status": "open",
+   "status": "closed",
    "season": "winter",
    "hours": "9:00am to 7:00pm"
   },
@@ -111,7 +111,7 @@
   },
   {
    "name": "Sunburst Express",
-   "status": "open",
+   "status": "closed",
    "season": "winter",
    "hours": "9:30am to 4:00pm"
   },
@@ -123,13 +123,13 @@
   },
   {
    "name": "Upper Carpet",
-   "status": "open",
+   "status": "closed",
    "season": "winter",
    "hours": "9:00am to 7:00pm"
   },
   {
    "name": "Village Platter",
-   "status": "open",
+   "status": "closed",
    "season": "winter",
    "hours": "8:15am to 7:00pm"
   },
@@ -163,23 +163,42 @@
     "wind_avg_mph": 0,
     "wind_dir": 202.5,
     "wind_max_mph": null
+   },
+   {
+    "t": "2026-12-04T09:56:31.729Z",
+    "temp_f": 21,
+    "wind_avg_mph": 0,
+    "wind_dir": 337.5,
+    "wind_max_mph": null
    }
   ],
   "mid-mountain": [
    {
     "t": "2026-12-03T18:51:09.385Z",
     "temp_f": 25
+   },
+   {
+    "t": "2026-12-04T09:56:31.729Z",
+    "temp_f": 23
    }
   ],
   "top-of-morrisey": [
    {
     "t": "2026-12-03T18:51:09.385Z",
     "temp_f": 27
+   },
+   {
+    "t": "2026-12-04T09:56:31.729Z",
+    "temp_f": 23
    }
   ],
   "valley": [
    {
     "t": "2026-12-03T18:51:09.385Z",
+    "temp_f": 30
+   },
+   {
+    "t": "2026-12-04T09:56:31.729Z",
     "temp_f": 30
    }
   ],
@@ -189,6 +208,12 @@
     "wind_avg_mph": 0,
     "wind_dir": 247.5,
     "wind_max_mph": null
+   },
+   {
+    "t": "2026-12-04T09:56:31.729Z",
+    "wind_avg_mph": 0,
+    "wind_dir": 337.5,
+    "wind_max_mph": null
    }
   ],
   "morrisey-express-tower-10": [
@@ -196,6 +221,12 @@
     "t": "2026-12-03T18:51:09.385Z",
     "wind_avg_mph": 2,
     "wind_dir": 22.5,
+    "wind_max_mph": null
+   },
+   {
+    "t": "2026-12-04T09:56:31.729Z",
+    "wind_avg_mph": 1,
+    "wind_dir": 247.5,
     "wind_max_mph": null
    }
   ]
