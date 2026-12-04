@@ -1,33 +1,33 @@
 {
- "fetched_at": "2026-12-04T09:56:29.179Z",
+ "fetched_at": "2026-12-04T19:09:48.165Z",
  "source": "https://www.willamettepass.ski/weather-conditions-webcams/",
  "status_text": "Willamette Pass is currently closed.",
  "current": {
-  "temp_f": 24,
+  "temp_f": 30,
   "high_f": 33,
-  "low_f": 26,
+  "low_f": 25,
   "wind": null,
-  "condition": "Slight Chance Snow",
-  "updated": "December 4, 2026, 1:55 am",
+  "condition": "Increasing Clouds",
+  "updated": "December 4, 2026, 11:07 am",
   "provider": "NOAA"
  },
  "forecast": [],
  "snow_report": {
-  "date": "2026-11-30 05:06:00",
-  "date_text": "November 30, 2026 5:06 am",
+  "date": "2026-12-04 08:03:00",
+  "date_text": "December 4, 2026 8:03 am",
   "unit": "in",
   "overnight": null,
-  "new_amount": 0,
+  "new_amount": 0.3,
   "base_depth": 0,
   "computed": {
-   "24_hour": 0,
-   "48_hour": 0,
-   "7_day": 0,
+   "24_hour": 0.3,
+   "48_hour": 0.6,
+   "7_day": 0.6,
    "month": null,
-   "total": 11.5
+   "total": 12.1
   },
-  "report_text": "Willamette Pass is currently closed.\n\nTemperatures are cooling off at Willamette Pass, and there&#8217;s a chance of snow in the forecast later today into tomorrow. Check back tomorrow morning to see how much fell. We&#8217;ll continue to run our snow guns whenever temperatures allow. Keep thinking snow! ❄️ Gift cards are still on sale at Willamette Pass. Save up to $100 on gift cards now through Friday, December 4 at 11:59 PM. Get one for the skier or snowboarder in your life!",
-  "report_updated": "December 3, 2026 5:11 am"
+  "report_text": "Willamette Pass is currently closed.\n\nThere were flurries at Willamette Pass overnight, and skies look cloudy today. Drier weather is on the way for the weekend. We&#8217;ll continue to run our snow guns whenever temperatures allow. Keep thinking snow! ❄️ It&#8217;s the final day of our gift card sale at Willamette Pass! Save up to $100 on gift cards through tonight, Friday, December 4 at 11:59 PM. Get one for the skier or snowboarder in your life!",
+  "report_updated": "December 4, 2026 8:03 am"
  },
  "alerts": [],
  "lifts": [
