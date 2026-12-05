@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-04T19:09:48.275Z",
+ "fetched_at": "2026-12-05T01:51:38.964Z",
  "source": "https://www.sunpeaksresort.com/ski-ride/weather-conditions-cams/weather-snow-report",
  "current": {
   "today": "Cloudy with afternoon sunny breaks"
@@ -43,16 +43,16 @@
  ],
  "discussion": "SYNOPSIS\n\nAfter an overcast morning, clouds should break up somewhat this afternoon with skies remaining partly cloudy tonight and Saturday, as high pressure builds over the area. Expect dry conditions, light winds and seasonably cool temperatures under the strengthening ridge.\n\nEXTENDED OUTLOOK\n\nSunday to Tuesday: On Sunday, clouds increase as a weak Pacific trough approaches the southern Interior. Monday will likely feature mainly cloudy, dry and milder conditions as a strong weather system moving through northern BC generates moderate southerly winds over the resort. A weak cold front trailing Monday's system may bring a few flurries to the resort on Tuesday.",
  "snow_report": {
-  "date": "2026-12-04 11:56:00",
-  "date_text": "December 4th at 11:56am",
+  "date": "2026-12-04 18:42:00",
+  "date_text": "December 4th at 6:42pm",
   "unit": "in",
   "overnight": 0,
   "new_amount": 0,
-  "base_depth": 25.6,
-  "base_mid": 22.8,
+  "base_depth": 25.2,
+  "base_mid": 22.4,
   "computed": {
-   "24_hour": 0.8,
-   "48_hour": 7.5,
+   "24_hour": 0,
+   "48_hour": 6.3,
    "7_day": 16.1,
    "month": null,
    "total": null
@@ -75,7 +75,7 @@
   },
   {
    "name": "Elevation",
-   "status": "open",
+   "status": "closed",
    "season": "winter",
    "hours": "9:30am to 4:00pm"
   },
@@ -87,7 +87,7 @@
   },
   {
    "name": "Lower Carpet",
-   "status": "open",
+   "status": "closed",
    "season": "winter",
    "hours": "9:00am to 7:00pm"
   },
@@ -111,7 +111,7 @@
   },
   {
    "name": "Sunburst Express",
-   "status": "open",
+   "status": "closed",
    "season": "winter",
    "hours": "9:30am to 4:00pm"
   },
@@ -143,9 +143,44 @@
  "trails": {
   "total": 157,
   "winter_total": 157,
-  "winter_open": 0,
-  "groomed": 5,
-  "open_names": []
+  "winter_open": 34,
+  "groomed": 0,
+  "open_names": [
+   "5 Mile Lower",
+   "5 Mile Upper",
+   "Cahilty",
+   "Crystal Lane",
+   "Gentle Giant",
+   "Sunbeam",
+   "Blue Line",
+   "Crystal Run",
+   "Fall Line",
+   "Harry s Run",
+   "Last Chance",
+   "Long Draw",
+   "Lunch Time",
+   "Round-A-Bout",
+   "Saddle Up",
+   "The Other Way",
+   "The Spine",
+   "Westsyde",
+   "Whyte s Ride",
+   "Back Door",
+   "Black Line",
+   "Crystal Bowl",
+   "Easy Out",
+   "Front Door",
+   "Inner Gil s",
+   "Main Face",
+   "Rice Bowl",
+   "Rollers",
+   "Short Draw",
+   "Skunk",
+   "Spillway",
+   "Chute Upper",
+   "Green Door",
+   "Terrain Park - Base Camp"
+  ]
  },
  "station_names": {
   "top-of-the-world": "Top of the World",
@@ -170,6 +205,13 @@
     "wind_avg_mph": 6,
     "wind_dir": 225,
     "wind_max_mph": null
+   },
+   {
+    "t": "2026-12-05T01:51:38.964Z",
+    "temp_f": 19,
+    "wind_avg_mph": 4,
+    "wind_dir": 225,
+    "wind_max_mph": null
    }
   ],
   "mid-mountain": [
@@ -180,6 +222,10 @@
    {
     "t": "2026-12-04T19:09:48.275Z",
     "temp_f": 23
+   },
+   {
+    "t": "2026-12-05T01:51:38.964Z",
+    "temp_f": 21
    }
   ],
   "top-of-morrisey": [
@@ -190,6 +236,10 @@
    {
     "t": "2026-12-04T19:09:48.275Z",
     "temp_f": 25
+   },
+   {
+    "t": "2026-12-05T01:51:38.964Z",
+    "temp_f": 21
    }
   ],
   "valley": [
@@ -200,6 +250,10 @@
    {
     "t": "2026-12-04T19:09:48.275Z",
     "temp_f": 30
+   },
+   {
+    "t": "2026-12-05T01:51:38.964Z",
+    "temp_f": 28
    }
   ],
   "sunburst-express-tower-18": [
@@ -214,6 +268,12 @@
     "wind_avg_mph": 3,
     "wind_dir": 157.5,
     "wind_max_mph": null
+   },
+   {
+    "t": "2026-12-05T01:51:38.964Z",
+    "wind_avg_mph": 3,
+    "wind_dir": 157.5,
+    "wind_max_mph": null
    }
   ],
   "morrisey-express-tower-10": [
@@ -225,6 +285,12 @@
    },
    {
     "t": "2026-12-04T19:09:48.275Z",
+    "wind_avg_mph": 2,
+    "wind_dir": 67.5,
+    "wind_max_mph": null
+   },
+   {
+    "t": "2026-12-05T01:51:38.964Z",
     "wind_avg_mph": 2,
     "wind_dir": 67.5,
     "wind_max_mph": null
