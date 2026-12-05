@@ -1,33 +1,33 @@
 {
- "fetched_at": "2026-12-05T10:48:20.236Z",
+ "fetched_at": "2026-12-05T19:18:48.538Z",
  "source": "https://www.willamettepass.ski/weather-conditions-webcams/",
  "status_text": "Willamette Pass is currently closed.",
  "current": {
-  "temp_f": 25,
+  "temp_f": 35,
   "high_f": 38,
-  "low_f": 28,
+  "low_f": 25,
   "wind": null,
-  "condition": "Mostly Clear",
-  "updated": "December 5, 2026, 2:46 am",
+  "condition": "Partly Sunny",
+  "updated": "December 5, 2026, 11:16 am",
   "provider": "NOAA"
  },
  "forecast": [],
  "snow_report": {
-  "date": "2026-12-04 08:03:00",
-  "date_text": "December 4, 2026 8:03 am",
+  "date": "2026-12-05 06:01:00",
+  "date_text": "December 5, 2026 6:01 am",
   "unit": "in",
   "overnight": null,
-  "new_amount": 0.3,
+  "new_amount": 0,
   "base_depth": 0,
   "computed": {
-   "24_hour": 0.3,
-   "48_hour": 0.6,
+   "24_hour": 0,
+   "48_hour": 0.3,
    "7_day": 0.6,
    "month": null,
    "total": 12.1
   },
-  "report_text": "Willamette Pass is currently closed.\n\nThere were flurries at Willamette Pass overnight, and skies look cloudy today. Drier weather is on the way for the weekend. We&#8217;ll continue to run our snow guns whenever temperatures allow. Keep thinking snow! ❄️ It&#8217;s the final day of our gift card sale at Willamette Pass! Save up to $100 on gift cards through tonight, Friday, December 4 at 11:59 PM. Get one for the skier or snowboarder in your life!",
-  "report_updated": "December 4, 2026 8:03 am"
+  "report_text": "Willamette Pass is currently closed.\n\nIt&#8217;s a quiet, mild Saturday at Willamette Pass. The good news is it looks like there&#8217;s more snow possibly coming next week! We&#8217;ll continue to run our snow guns whenever temperatures allow, so keep thinking snow! ❄️",
+  "report_updated": "December 5, 2026 6:01 am"
  },
  "alerts": [],
  "lifts": [
