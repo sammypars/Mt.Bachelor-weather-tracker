@@ -1,12 +1,12 @@
 {
- "fetched_at": "2026-12-05T01:51:38.964Z",
+ "fetched_at": "2026-12-05T10:48:20.414Z",
  "source": "https://www.sunpeaksresort.com/ski-ride/weather-conditions-cams/weather-snow-report",
  "current": {
   "today": "Cloudy with afternoon sunny breaks"
  },
  "forecast": [
   {
-   "date": "2026-12-04",
+   "date": "2026-12-11",
    "temperature_high": 25,
    "temperature_low": 16,
    "description_short": "Cloudy with afternoon sunny breaks",
@@ -43,8 +43,8 @@
  ],
  "discussion": "SYNOPSIS\n\nAfter an overcast morning, clouds should break up somewhat this afternoon with skies remaining partly cloudy tonight and Saturday, as high pressure builds over the area. Expect dry conditions, light winds and seasonably cool temperatures under the strengthening ridge.\n\nEXTENDED OUTLOOK\n\nSunday to Tuesday: On Sunday, clouds increase as a weak Pacific trough approaches the southern Interior. Monday will likely feature mainly cloudy, dry and milder conditions as a strong weather system moving through northern BC generates moderate southerly winds over the resort. A weak cold front trailing Monday's system may bring a few flurries to the resort on Tuesday.",
  "snow_report": {
-  "date": "2026-12-04 18:42:00",
-  "date_text": "December 4th at 6:42pm",
+  "date": "2026-12-05 03:37:00",
+  "date_text": "December 5th at 3:37am",
   "unit": "in",
   "overnight": 0,
   "new_amount": 0,
@@ -52,12 +52,12 @@
   "base_mid": 22.4,
   "computed": {
    "24_hour": 0,
-   "48_hour": 6.3,
+   "48_hour": 2.4,
    "7_day": 16.1,
    "month": null,
    "total": null
   },
-  "report_text": "Real-Time Lift and Alpine Trail Grooming Updates\n\nThe lift and alpine grooming trail status below updates in real time, providing the most accurate and current information. Snowcats sync directly with the website and digital on-mountain grooming boards, with updates continuing throughout the day as conditions change. Overnight grooming continues until Sun Peaks opens for the day.\n\nA “Groomed with Fresh” status means the trail has received 5 cm or more of new snow since its last groom.Grooming PDFOur Daily Grooming PDF is generated once per day and published by 8:00am. Because grooming may continue after the report is generated, some trails may not be included. For the latest information, refer to the website or digital on-mountain grooming boards.\n\nGrooming Report: December 4\n\nGrooming Report: December 3\n\nToday: Cloudy with afternoon sunny breaks"
+  "report_text": "More terrain, more lifts opening saturday, december 5!\n\nThanks to fresh snowfall this past week, we're opening the Burfield, Crystal and West Bowl Express chairlifts with a limited amount of alpine terrain! Trail details will be published with the morning Snow Report. For more, please read our December 4 update.\n\nToday: Cloudy with afternoon sunny breaks"
  },
  "alerts": [],
  "lifts": [
@@ -123,13 +123,13 @@
   },
   {
    "name": "Upper Carpet",
-   "status": "open",
+   "status": "closed",
    "season": "winter",
    "hours": "9:00am to 7:00pm"
   },
   {
    "name": "Village Platter",
-   "status": "open",
+   "status": "closed",
    "season": "winter",
    "hours": "8:15am to 7:00pm"
   },
@@ -143,17 +143,11 @@
  "trails": {
   "total": 157,
   "winter_total": 157,
-  "winter_open": 34,
-  "groomed": 0,
+  "winter_open": 24,
+  "groomed": 10,
   "open_names": [
    "5 Mile Lower",
-   "5 Mile Upper",
    "Cahilty",
-   "Crystal Lane",
-   "Gentle Giant",
-   "Sunbeam",
-   "Blue Line",
-   "Crystal Run",
    "Fall Line",
    "Harry s Run",
    "Last Chance",
@@ -161,9 +155,7 @@
    "Lunch Time",
    "Round-A-Bout",
    "Saddle Up",
-   "The Other Way",
    "The Spine",
-   "Westsyde",
    "Whyte s Ride",
    "Back Door",
    "Black Line",
@@ -176,10 +168,8 @@
    "Rollers",
    "Short Draw",
    "Skunk",
-   "Spillway",
    "Chute Upper",
-   "Green Door",
-   "Terrain Park - Base Camp"
+   "Green Door"
   ]
  },
  "station_names": {
@@ -193,13 +183,6 @@
  "stations": {
   "top-of-the-world": [
    {
-    "t": "2026-12-04T09:56:31.729Z",
-    "temp_f": 21,
-    "wind_avg_mph": 0,
-    "wind_dir": 337.5,
-    "wind_max_mph": null
-   },
-   {
     "t": "2026-12-04T19:09:48.275Z",
     "temp_f": 23,
     "wind_avg_mph": 6,
@@ -212,13 +195,16 @@
     "wind_avg_mph": 4,
     "wind_dir": 225,
     "wind_max_mph": null
+   },
+   {
+    "t": "2026-12-05T10:48:20.414Z",
+    "temp_f": 19,
+    "wind_avg_mph": 9,
+    "wind_dir": 315,
+    "wind_max_mph": null
    }
   ],
   "mid-mountain": [
-   {
-    "t": "2026-12-04T09:56:31.729Z",
-    "temp_f": 23
-   },
    {
     "t": "2026-12-04T19:09:48.275Z",
     "temp_f": 23
@@ -226,13 +212,13 @@
    {
     "t": "2026-12-05T01:51:38.964Z",
     "temp_f": 21
+   },
+   {
+    "t": "2026-12-05T10:48:20.414Z",
+    "temp_f": 21
    }
   ],
   "top-of-morrisey": [
-   {
-    "t": "2026-12-04T09:56:31.729Z",
-    "temp_f": 23
-   },
    {
     "t": "2026-12-04T19:09:48.275Z",
     "temp_f": 25
@@ -240,13 +226,13 @@
    {
     "t": "2026-12-05T01:51:38.964Z",
     "temp_f": 21
+   },
+   {
+    "t": "2026-12-05T10:48:20.414Z",
+    "temp_f": 21
    }
   ],
   "valley": [
-   {
-    "t": "2026-12-04T09:56:31.729Z",
-    "temp_f": 30
-   },
    {
     "t": "2026-12-04T19:09:48.275Z",
     "temp_f": 30
@@ -254,15 +240,13 @@
    {
     "t": "2026-12-05T01:51:38.964Z",
     "temp_f": 28
+   },
+   {
+    "t": "2026-12-05T10:48:20.414Z",
+    "temp_f": 30
    }
   ],
   "sunburst-express-tower-18": [
-   {
-    "t": "2026-12-04T09:56:31.729Z",
-    "wind_avg_mph": 0,
-    "wind_dir": 337.5,
-    "wind_max_mph": null
-   },
    {
     "t": "2026-12-04T19:09:48.275Z",
     "wind_avg_mph": 3,
@@ -273,17 +257,17 @@
     "t": "2026-12-05T01:51:38.964Z",
     "wind_avg_mph": 3,
     "wind_dir": 157.5,
+    "wind_max_mph": null
+   },
+   {
+    "t": "2026-12-05T10:48:20.414Z",
+    "wind_avg_mph": 0,
+    "wind_dir": 315,
     "wind_max_mph": null
    }
   ],
   "morrisey-express-tower-10": [
    {
-    "t": "2026-12-04T09:56:31.729Z",
-    "wind_avg_mph": 1,
-    "wind_dir": 247.5,
-    "wind_max_mph": null
-   },
-   {
     "t": "2026-12-04T19:09:48.275Z",
     "wind_avg_mph": 2,
     "wind_dir": 67.5,
@@ -293,6 +277,12 @@
     "t": "2026-12-05T01:51:38.964Z",
     "wind_avg_mph": 2,
     "wind_dir": 67.5,
+    "wind_max_mph": null
+   },
+   {
+    "t": "2026-12-05T10:48:20.414Z",
+    "wind_avg_mph": 0,
+    "wind_dir": 112.5,
     "wind_max_mph": null
    }
   ]
