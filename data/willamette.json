@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-06T10:28:10.934Z",
+ "fetched_at": "2026-12-06T19:19:05.935Z",
  "source": "https://www.willamettepass.ski/weather-conditions-webcams/",
  "status_text": "Willamette Pass is currently closed.",
  "current": {
@@ -8,26 +8,26 @@
   "low_f": 25,
   "wind": null,
   "condition": "Mostly Cloudy",
-  "updated": "December 6, 2026, 2:25 am",
+  "updated": "December 6, 2026, 11:16 am",
   "provider": "NOAA"
  },
  "forecast": [],
  "snow_report": {
-  "date": "2026-12-05 06:01:00",
-  "date_text": "December 5, 2026 6:01 am",
+  "date": "2026-12-06 06:01:00",
+  "date_text": "December 6, 2026 6:01 am",
   "unit": "in",
   "overnight": null,
   "new_amount": 0,
   "base_depth": 0,
   "computed": {
    "24_hour": 0,
-   "48_hour": 0.3,
+   "48_hour": 0,
    "7_day": 0.6,
    "month": null,
    "total": 12.1
   },
-  "report_text": "Willamette Pass is currently closed.\n\nIt&#8217;s a quiet, mild Saturday at Willamette Pass. The good news is it looks like there&#8217;s more snow possibly coming next week! We&#8217;ll continue to run our snow guns whenever temperatures allow, so keep thinking snow! ❄️",
-  "report_updated": "December 5, 2026 6:01 am"
+  "report_text": "Willamette Pass is currently closed.\n\nSunday at Willamette Pass starts under a layer of clouds, but they should break up by late morning. Expect a dry, sunny afternoon on the mountain! Snow could make a comeback later this week. We&#8217;ll be watching the forecast closely. ❄️",
+  "report_updated": "December 6, 2026 6:01 am"
  },
  "alerts": [],
  "lifts": [
