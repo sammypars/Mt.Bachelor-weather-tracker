@@ -1,14 +1,14 @@
 {
- "fetched_at": "2026-12-07T01:54:21.451Z",
+ "fetched_at": "2026-12-07T11:39:07.489Z",
  "source": "https://www.willamettepass.ski/weather-conditions-webcams/",
  "status_text": "Willamette Pass is currently closed.",
  "current": {
-  "temp_f": 26,
-  "high_f": 42,
+  "temp_f": 23,
+  "high_f": 41,
   "low_f": 25,
   "wind": null,
-  "condition": "Mostly Cloudy",
-  "updated": "December 6, 2026, 5:52 pm",
+  "condition": "Partly Cloudy",
+  "updated": "December 7, 2026, 3:37 am",
   "provider": "NOAA"
  },
  "forecast": [],
