@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-09T00:46:44.376Z",
+ "fetched_at": "2026-12-09T12:51:27.618Z",
  "source": "https://www.coavalanche.org/",
  "zones": [
   {
@@ -8,8 +8,8 @@
    "danger": "moderate",
    "danger_level": 2,
    "travel_advice": "Heightened avalanche conditions on specific terrain features. Evaluate snow and terrain carefully; identify features of concern.",
-   "start_date": "2026-12-08T03:00:00",
-   "end_date": "2026-12-09T03:00:00",
+   "start_date": "2026-12-09T03:30:00",
+   "end_date": "2026-12-10T03:30:00",
    "off_season": false,
    "link": "https://coavalanche.org/pages/forecasts/#/central-cascades",
    "color": "#f4e500"
