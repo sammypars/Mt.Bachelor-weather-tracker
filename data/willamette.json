@@ -1,20 +1,20 @@
 {
- "fetched_at": "2026-12-10T04:13:05.631Z",
+ "fetched_at": "2026-12-10T19:47:48.466Z",
  "source": "https://www.willamettepass.ski/weather-conditions-webcams/",
  "status_text": "Willamette Pass is currently closed.",
  "current": {
-  "temp_f": 39,
-  "high_f": 39,
-  "low_f": 37,
+  "temp_f": 45,
+  "high_f": 38,
+  "low_f": 23,
   "wind": null,
-  "condition": "Mostly Cloudy",
-  "updated": "December 9, 2026, 8:10 pm",
+  "condition": "Rain/Snow and Breezy",
+  "updated": "December 10, 2026, 11:46 am",
   "provider": "NOAA"
  },
  "forecast": [],
  "snow_report": {
-  "date": "2026-12-09 06:02:00",
-  "date_text": "December 9, 2026 6:02 am",
+  "date": "2026-12-10 06:04:00",
+  "date_text": "December 10, 2026 6:04 am",
   "unit": "in",
   "overnight": null,
   "new_amount": 0,
@@ -22,12 +22,12 @@
   "computed": {
    "24_hour": 0,
    "48_hour": 0,
-   "7_day": 0.6,
+   "7_day": 0.3,
    "month": null,
    "total": 12.1
   },
-  "report_text": "Willamette Pass is currently closed.\n\nSunshine returns to Willamette Pass today. We&#8217;ll see a mix of sun and clouds, with a bright stretch through the morning before clouds settle in later in the day. We&#8217;ll be keeping our eyes on the forecast as we move towards the weekend, when snow is projected to fall. Keep thinking snow, everyone! ❄️",
-  "report_updated": "December 9, 2026 6:02 am"
+  "report_text": "Willamette Pass is currently closed.\n\nOur snowmaking team used every opportunity to make snow, but the conditions we saw late in November didn&#8217;t hold and haven&#8217;t allowed us to get the mountain ready for you just yet. We&#8217;ve made the tough decision to postpone our opening date, which is now tentatively scheduled for December 18. If this weekend&#8217;s storm delivers enough snow, opening day could move up, so keep checking back here for the latest. The good news is that winter is knocking at our door today! We&#8217;ll start off this morning with clouds, but after lunch, we have a high chance of snow rolling in. The forecast looks promising going into tonight, and we can&#8217;t wait to see snow on the mountain again. Check the webcams this afternoon and follow along! ❄️",
+  "report_updated": "December 10, 2026 6:04 am"
  },
  "alerts": [],
  "lifts": [
