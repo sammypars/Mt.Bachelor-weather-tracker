@@ -1,12 +1,12 @@
 {
- "fetched_at": "2026-12-10T19:47:48.688Z",
+ "fetched_at": "2026-12-11T10:18:57.700Z",
  "source": "https://www.sunpeaksresort.com/ski-ride/weather-conditions-cams/weather-snow-report",
  "current": {
   "today": "Cloudy with periods of light snow becoming heavy in the afternoon."
  },
  "forecast": [
   {
-   "date": "2026-12-10",
+   "date": "2026-12-17",
    "temperature_high": 30,
    "temperature_low": 16,
    "description_short": "Cloudy with periods of light snow becoming heavy in the afternoon.",
@@ -43,17 +43,17 @@
  ],
  "discussion": "SYNOPSIS\n\nA windy and mild day will come to an end with the passage of a robust cold front late this afternoon. Periods of light snow this morning will intensify to heavy snow this afternoon, while blowing and drifting snow reduce visibilities to near zero at times in exposed alpine areas. Snow will taper to flurries and end a few hours after midnight as winds gradually ease. At village level, precipitation will be mixed with rain for much of the day before transitioning back to snow then flurries this evening. Brisk southerly winds in the alpine will gust to around 60km/h at Top of the World today before shifting northwest and slowly diminishing this evening. Friday will feature much cooler temperatures, variable skies with intervals of sunshine, and lighter winds.\n\nEXTENDED OUTLOOK\n\nSaturday to Monday: Considerable sunshine and light winds are featured for most of Saturday as strong high pressure holds over the Interior. Clouds increase Saturday evening, and a chance of light flurries returns on Sunday as a weak upper trough tracks through the area. Monday looks unsettled with cloud and a few flurries, and milder. The weekend will be on the cooler side, with Village highs of minus 4°C on Saturday and minus 5°C on Sunday, but will warm on Monday with a high of minus 2°C.",
  "snow_report": {
-  "date": "2026-12-10 12:37:00",
-  "date_text": "December 10th at 12:37pm",
+  "date": "2026-12-11 03:06:00",
+  "date_text": "December 11th at 3:06am",
   "unit": "in",
-  "overnight": 0,
-  "new_amount": 0,
-  "base_depth": 26.4,
-  "base_mid": 22.8,
+  "overnight": 3.1,
+  "new_amount": 3.1,
+  "base_depth": 30.3,
+  "base_mid": 26.4,
   "computed": {
-   "24_hour": 0,
-   "48_hour": 1.2,
-   "7_day": 3.1,
+   "24_hour": 3.5,
+   "48_hour": 3.9,
+   "7_day": 5.5,
    "month": null,
    "total": null
   },
@@ -63,19 +63,19 @@
  "lifts": [
   {
    "name": "Burfield",
-   "status": "open",
+   "status": "closed",
    "season": "winter",
    "hours": "9:30am to 4:00pm"
   },
   {
    "name": "Crystal",
-   "status": "open",
+   "status": "closed",
    "season": "winter",
    "hours": "9:30am to 4:00pm"
   },
   {
    "name": "Elevation",
-   "status": "open",
+   "status": "closed",
    "season": "winter",
    "hours": "9:30am to 4:00pm"
   },
@@ -87,7 +87,7 @@
   },
   {
    "name": "Lower Carpet",
-   "status": "open",
+   "status": "closed",
    "season": "winter",
    "hours": "9:00am to 7:00pm"
   },
@@ -111,7 +111,7 @@
   },
   {
    "name": "Sunburst Express",
-   "status": "open",
+   "status": "closed",
    "season": "winter",
    "hours": "9:30am to 4:00pm"
   },
@@ -123,19 +123,19 @@
   },
   {
    "name": "Upper Carpet",
-   "status": "open",
+   "status": "closed",
    "season": "winter",
    "hours": "9:00am to 7:00pm"
   },
   {
    "name": "Village Platter",
-   "status": "open",
+   "status": "closed",
    "season": "winter",
    "hours": "8:15am to 7:00pm"
   },
   {
    "name": "West Bowl Express",
-   "status": "open",
+   "status": "closed",
    "season": "winter",
    "hours": "10:00am to 3:45pm"
   }
@@ -188,75 +188,75 @@
  "stations": {
   "top-of-the-world": [
    {
-    "t": "2026-12-10T04:13:05.815Z",
-    "temp_f": 27,
-    "wind_avg_mph": 12,
-    "wind_dir": 157.5,
-    "wind_max_mph": null
-   },
-   {
     "t": "2026-12-10T19:47:48.688Z",
     "temp_f": 27,
     "wind_avg_mph": 19,
     "wind_dir": 157.5,
     "wind_max_mph": null
+   },
+   {
+    "t": "2026-12-11T10:18:57.700Z",
+    "temp_f": 16,
+    "wind_avg_mph": 21,
+    "wind_dir": 292.5,
+    "wind_max_mph": null
    }
   ],
   "mid-mountain": [
    {
-    "t": "2026-12-10T04:13:05.815Z",
-    "temp_f": 27
-   },
-   {
     "t": "2026-12-10T19:47:48.688Z",
     "temp_f": 28
+   },
+   {
+    "t": "2026-12-11T10:18:57.700Z",
+    "temp_f": 18
    }
   ],
   "top-of-morrisey": [
    {
-    "t": "2026-12-10T04:13:05.815Z",
-    "temp_f": 25
-   },
-   {
     "t": "2026-12-10T19:47:48.688Z",
     "temp_f": 30
+   },
+   {
+    "t": "2026-12-11T10:18:57.700Z",
+    "temp_f": 18
    }
   ],
   "valley": [
    {
-    "t": "2026-12-10T04:13:05.815Z",
-    "temp_f": 34
-   },
-   {
     "t": "2026-12-10T19:47:48.688Z",
     "temp_f": 36
+   },
+   {
+    "t": "2026-12-11T10:18:57.700Z",
+    "temp_f": 27
    }
   ],
   "sunburst-express-tower-18": [
-   {
-    "t": "2026-12-10T04:13:05.815Z",
-    "wind_avg_mph": 4,
-    "wind_dir": 202.5,
-    "wind_max_mph": null
-   },
    {
     "t": "2026-12-10T19:47:48.688Z",
     "wind_avg_mph": 9,
     "wind_dir": 157.5,
     "wind_max_mph": null
+   },
+   {
+    "t": "2026-12-11T10:18:57.700Z",
+    "wind_avg_mph": 9,
+    "wind_dir": 315,
+    "wind_max_mph": null
    }
   ],
   "morrisey-express-tower-10": [
    {
-    "t": "2026-12-10T04:13:05.815Z",
-    "wind_avg_mph": 2,
-    "wind_dir": 90,
-    "wind_max_mph": null
-   },
-   {
     "t": "2026-12-10T19:47:48.688Z",
     "wind_avg_mph": 1,
     "wind_dir": 45,
+    "wind_max_mph": null
+   },
+   {
+    "t": "2026-12-11T10:18:57.700Z",
+    "wind_avg_mph": 7,
+    "wind_dir": 157.5,
     "wind_max_mph": null
    }
   ]
