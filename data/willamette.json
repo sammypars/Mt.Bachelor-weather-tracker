@@ -1,33 +1,33 @@
 {
- "fetched_at": "2026-12-11T10:18:57.532Z",
+ "fetched_at": "2026-12-12T04:15:44.521Z",
  "source": "https://www.willamettepass.ski/weather-conditions-webcams/",
  "status_text": "Willamette Pass is currently closed.",
  "current": {
-  "temp_f": 26,
-  "high_f": 25,
-  "low_f": 23,
+  "temp_f": 23,
+  "high_f": 28,
+  "low_f": 18,
   "wind": null,
-  "condition": "Snow",
-  "updated": "December 11, 2026, 2:16 am",
+  "condition": "Chance Snow Showers then Mostly Cloudy",
+  "updated": "December 11, 2026, 8:13 pm",
   "provider": "NOAA"
  },
  "forecast": [],
  "snow_report": {
-  "date": "2026-12-10 06:04:00",
-  "date_text": "December 10, 2026 6:04 am",
+  "date": "2026-12-11 08:15:00",
+  "date_text": "December 11, 2026 8:15 am",
   "unit": "in",
   "overnight": null,
-  "new_amount": 0,
+  "new_amount": 12.5,
   "base_depth": 0,
   "computed": {
-   "24_hour": 0,
-   "48_hour": 0,
-   "7_day": 0.3,
+   "24_hour": 12.5,
+   "48_hour": 12.5,
+   "7_day": 12.5,
    "month": null,
-   "total": 12.1
+   "total": 24.6
   },
-  "report_text": "Willamette Pass is currently closed.\n\nOur snowmaking team used every opportunity to make snow, but the conditions we saw late in November didn&#8217;t hold and haven&#8217;t allowed us to get the mountain ready for you just yet. We&#8217;ve made the tough decision to postpone our opening date, which is now tentatively scheduled for December 18. If this weekend&#8217;s storm delivers enough snow, opening day could move up, so keep checking back here for the latest. The good news is that winter is knocking at our door today! We&#8217;ll start off this morning with clouds, but after lunch, we have a high chance of snow rolling in. The forecast looks promising going into tonight, and we can&#8217;t wait to see snow on the mountain again. Check the webcams this afternoon and follow along! ❄️",
-  "report_updated": "December 10, 2026 6:04 am"
+  "report_text": "Willamette Pass is currently closed.\n\nIt&#8217;s a big snow day at Willamette Pass! The mountain got 12.5 inches of new snow overnight, and flakes are still falling. Our team will be watching mountain terrain closely over the next few days to determine what happens next. For now, our scheduled opening date remains Dec. 18. This storm is a great boost for the mountain and an exciting turn of events, stay tuned for more information as we continue to watch the snow fall.",
+  "report_updated": "December 11, 2026 8:23 am"
  },
  "alerts": [],
  "lifts": [

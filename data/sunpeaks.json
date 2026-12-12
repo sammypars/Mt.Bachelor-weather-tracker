@@ -1,63 +1,63 @@
 {
- "fetched_at": "2026-12-11T10:18:57.700Z",
+ "fetched_at": "2026-12-12T04:15:44.662Z",
  "source": "https://www.sunpeaksresort.com/ski-ride/weather-conditions-cams/weather-snow-report",
  "current": {
-  "today": "Cloudy with periods of light snow becoming heavy in the afternoon."
+  "today": "Mainly cloudy this morning with a few flurries. Sunny breaks this afternoon"
  },
  "forecast": [
   {
-   "date": "2026-12-17",
-   "temperature_high": 30,
-   "temperature_low": 16,
-   "description_short": "Cloudy with periods of light snow becoming heavy in the afternoon.",
-   "precipitation_high": null
-  },
-  {
    "date": "2026-12-11",
-   "temperature_high": 18,
-   "temperature_low": 16,
-   "description_short": "A mix of sun and cloud.",
+   "temperature_high": 19,
+   "temperature_low": 7,
+   "description_short": "Mainly cloudy this morning with a few flurries. Sunny breaks this afternoon",
    "precipitation_high": null
   },
   {
    "date": "2026-12-12",
    "temperature_high": 14,
    "temperature_low": 7,
-   "description_short": "Mainly sunny. Cooler.",
+   "description_short": "A few clouds at first then mainly sunny.",
    "precipitation_high": null
   },
   {
    "date": "2026-12-13",
    "temperature_high": 18,
    "temperature_low": 12,
-   "description_short": "Mainly cloudy with sunny breaks. Chance of a light flurry.",
+   "description_short": "Mainly cloudy with a few flurries.",
    "precipitation_high": null
   },
   {
    "date": "2026-12-14",
-   "temperature_high": 23,
+   "temperature_high": 21,
    "temperature_low": 16,
-   "description_short": "Mainly cloudy with a few flurries.",
+   "description_short": "Mainly cloudy with a few flurries. Milder.",
+   "precipitation_high": null
+  },
+  {
+   "date": "2026-12-15",
+   "temperature_high": 21,
+   "temperature_low": 21,
+   "description_short": "Mainly cloudy with periods of snow. Windy.",
    "precipitation_high": null
   }
  ],
- "discussion": "SYNOPSIS\n\nA windy and mild day will come to an end with the passage of a robust cold front late this afternoon. Periods of light snow this morning will intensify to heavy snow this afternoon, while blowing and drifting snow reduce visibilities to near zero at times in exposed alpine areas. Snow will taper to flurries and end a few hours after midnight as winds gradually ease. At village level, precipitation will be mixed with rain for much of the day before transitioning back to snow then flurries this evening. Brisk southerly winds in the alpine will gust to around 60km/h at Top of the World today before shifting northwest and slowly diminishing this evening. Friday will feature much cooler temperatures, variable skies with intervals of sunshine, and lighter winds.\n\nEXTENDED OUTLOOK\n\nSaturday to Monday: Considerable sunshine and light winds are featured for most of Saturday as strong high pressure holds over the Interior. Clouds increase Saturday evening, and a chance of light flurries returns on Sunday as a weak upper trough tracks through the area. Monday looks unsettled with cloud and a few flurries, and milder. The weekend will be on the cooler side, with Village highs of minus 4°C on Saturday and minus 5°C on Sunday, but will warm on Monday with a high of minus 2°C.",
+ "discussion": "SYNOPSIS\n\nToday will be much cooler, with variable skies, intervals of sunshine, a few flurries, and diminishing winds as the system responsible for yesterday's weather tracks into Alberta. More sun than cloud should develop as the day progresses. A strong ridge builds over the interior overnight and remains in place through most of Saturday, bringing a mainly sunny, albeit cool, day to the Resort. High clouds then begin spreading into the region late Saturday as the next Pacific frontal system approaches from the west.\n\nEXTENDED OUTLOOK\n\nSunday to Tuesday: Clouds increase Saturday evening, with a chance of light flurries developing before the lifts open on Sunday as an upper trough moves across the region. On Monday, a warm front lifts inland over the Southern Interior, bringing periods of light snow and milder temperatures. Current indications suggest the trailing cold front will sweep through overnight Monday into early Tuesday, accompanied by strong winds and accumulating snowfall. Snow should taper to flurries Tuesday morning before giving way to partly cloudy skies by the afternoon.",
  "snow_report": {
-  "date": "2026-12-11 03:06:00",
-  "date_text": "December 11th at 3:06am",
+  "date": "2026-12-11 21:07:00",
+  "date_text": "December 11th at 9:07pm",
   "unit": "in",
-  "overnight": 3.1,
-  "new_amount": 3.1,
-  "base_depth": 30.3,
-  "base_mid": 26.4,
+  "overnight": 0,
+  "new_amount": 0,
+  "base_depth": 31.5,
+  "base_mid": 26.8,
   "computed": {
-   "24_hour": 3.5,
-   "48_hour": 3.9,
+   "24_hour": 0,
+   "48_hour": 3.5,
    "7_day": 5.5,
    "month": null,
    "total": null
   },
-  "report_text": "More terrain, more lifts opening saturday, december 5!\n\nThanks to fresh snowfall this past week, we're opening the Burfield, Crystal and West Bowl Express chairlifts with a limited amount of alpine terrain! Trail details will be published with the morning Snow Report. For more, please read our December 4 update.\n\nToday: Cloudy with periods of light snow becoming heavy in the afternoon."
+  "report_text": "More terrain, more lifts opening saturday, december 5!\n\nThanks to fresh snowfall this past week, we're opening the Burfield, Crystal and West Bowl Express chairlifts with a limited amount of alpine terrain! Trail details will be published with the morning Snow Report. For more, please read our December 4 update.\n\nToday: Mainly cloudy this morning with a few flurries. Sunny breaks this afternoon"
  },
  "alerts": [],
  "lifts": [
@@ -143,10 +143,15 @@
  "trails": {
   "total": 157,
   "winter_total": 157,
-  "winter_open": 29,
-  "groomed": 6,
+  "winter_open": 37,
+  "groomed": 0,
   "open_names": [
+   "5 Mile Lower",
+   "5 Mile Upper",
+   "Cahilty",
    "Crystal Lane",
+   "Gentle Giant",
+   "Sunbeam",
    "Blue Line",
    "Crystal Run",
    "Fall Line",
@@ -158,6 +163,7 @@
    "Saddle Up",
    "The Other Way",
    "The Spine",
+   "Trans Canada",
    "Westsyde",
    "Whyte s Ride",
    "Back Door",
@@ -173,8 +179,10 @@
    "Short Draw",
    "Skunk",
    "Spillway",
+   "White Rabbit",
    "Chute Upper",
-   "Green Door"
+   "Green Door",
+   "Terrain Park - Base Camp"
   ]
  },
  "station_names": {
@@ -188,75 +196,75 @@
  "stations": {
   "top-of-the-world": [
    {
-    "t": "2026-12-10T19:47:48.688Z",
-    "temp_f": 27,
-    "wind_avg_mph": 19,
-    "wind_dir": 157.5,
-    "wind_max_mph": null
-   },
-   {
     "t": "2026-12-11T10:18:57.700Z",
     "temp_f": 16,
     "wind_avg_mph": 21,
+    "wind_dir": 292.5,
+    "wind_max_mph": null
+   },
+   {
+    "t": "2026-12-12T04:15:44.662Z",
+    "temp_f": 12,
+    "wind_avg_mph": 17,
     "wind_dir": 292.5,
     "wind_max_mph": null
    }
   ],
   "mid-mountain": [
    {
-    "t": "2026-12-10T19:47:48.688Z",
-    "temp_f": 28
-   },
-   {
     "t": "2026-12-11T10:18:57.700Z",
     "temp_f": 18
+   },
+   {
+    "t": "2026-12-12T04:15:44.662Z",
+    "temp_f": 14
    }
   ],
   "top-of-morrisey": [
    {
-    "t": "2026-12-10T19:47:48.688Z",
-    "temp_f": 30
-   },
-   {
     "t": "2026-12-11T10:18:57.700Z",
     "temp_f": 18
+   },
+   {
+    "t": "2026-12-12T04:15:44.662Z",
+    "temp_f": 14
    }
   ],
   "valley": [
    {
-    "t": "2026-12-10T19:47:48.688Z",
-    "temp_f": 36
-   },
-   {
     "t": "2026-12-11T10:18:57.700Z",
     "temp_f": 27
+   },
+   {
+    "t": "2026-12-12T04:15:44.662Z",
+    "temp_f": 23
    }
   ],
   "sunburst-express-tower-18": [
-   {
-    "t": "2026-12-10T19:47:48.688Z",
-    "wind_avg_mph": 9,
-    "wind_dir": 157.5,
-    "wind_max_mph": null
-   },
    {
     "t": "2026-12-11T10:18:57.700Z",
     "wind_avg_mph": 9,
     "wind_dir": 315,
     "wind_max_mph": null
+   },
+   {
+    "t": "2026-12-12T04:15:44.662Z",
+    "wind_avg_mph": 3,
+    "wind_dir": 292.5,
+    "wind_max_mph": null
    }
   ],
   "morrisey-express-tower-10": [
    {
-    "t": "2026-12-10T19:47:48.688Z",
-    "wind_avg_mph": 1,
-    "wind_dir": 45,
-    "wind_max_mph": null
-   },
-   {
     "t": "2026-12-11T10:18:57.700Z",
     "wind_avg_mph": 7,
     "wind_dir": 157.5,
+    "wind_max_mph": null
+   },
+   {
+    "t": "2026-12-12T04:15:44.662Z",
+    "wind_avg_mph": 1,
+    "wind_dir": 202.5,
     "wind_max_mph": null
    }
   ]

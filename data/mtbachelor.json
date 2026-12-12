@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-11T10:18:57.317Z",
+ "fetched_at": "2026-12-12T04:15:44.321Z",
  "source": "https://www.mtbachelor.com/the-mountain/mountain-report/",
  "current": {
   "temperature": 20,
@@ -14,10 +14,10 @@
    "weather_icon": "dor-snow",
    "id": 1797019200,
    "day": "Friday",
-   "temperature_high": 27,
-   "temperature_low": 20,
-   "precipitation_high": 98,
-   "precipitation_low": 98,
+   "temperature_high": 25,
+   "temperature_low": 17,
+   "precipitation_high": 75,
+   "precipitation_low": 75,
    "wind_speed": 14,
    "wind_direction": "WSW"
   },
@@ -31,39 +31,39 @@
    "day": "Saturday",
    "temperature_high": 30,
    "temperature_low": 12,
-   "precipitation_high": 85,
-   "precipitation_low": 85,
+   "precipitation_high": 88,
+   "precipitation_low": 88,
    "wind_speed": 5,
    "wind_direction": "WNW"
   },
   {
    "date": "2026-12-13",
-   "description_long": "snow",
-   "description_short": "snow",
+   "description_long": "rain and snow",
+   "description_short": "rain and snow",
    "details": "Snow",
    "weather_icon": "dor-snow",
    "id": 1797192000,
    "day": "Sunday",
-   "temperature_high": 30,
-   "temperature_low": 19,
+   "temperature_high": 33,
+   "temperature_low": 18,
    "precipitation_high": 98,
    "precipitation_low": 98,
    "wind_speed": 7,
-   "wind_direction": "W"
+   "wind_direction": "WSW"
   },
   {
    "date": "2026-12-14",
-   "description_long": "light snow",
-   "description_short": "light snow",
+   "description_long": "rain and snow",
+   "description_short": "rain and snow",
    "details": "Snow",
    "weather_icon": "dor-snow",
    "id": 1797278400,
    "day": "Monday",
-   "temperature_high": 39,
-   "temperature_low": 28,
-   "precipitation_high": 74,
-   "precipitation_low": 74,
-   "wind_speed": 13,
+   "temperature_high": 40,
+   "temperature_low": 31,
+   "precipitation_high": 72,
+   "precipitation_low": 72,
+   "wind_speed": 12,
    "wind_direction": "WSW"
   },
   {
@@ -74,27 +74,27 @@
    "weather_icon": "dor-snow",
    "id": 1797364800,
    "day": "Tuesday",
-   "temperature_high": 28,
-   "temperature_low": 21,
-   "precipitation_high": 86,
-   "precipitation_low": 86,
-   "wind_speed": 17,
-   "wind_direction": "W"
+   "temperature_high": 30,
+   "temperature_low": 20,
+   "precipitation_high": 91,
+   "precipitation_low": 91,
+   "wind_speed": 16,
+   "wind_direction": "WSW"
   },
   {
    "date": "2026-12-16",
-   "description_long": "snow",
-   "description_short": "snow",
+   "description_long": "light snow",
+   "description_short": "light snow",
    "details": "Snow",
    "weather_icon": "dor-snow",
    "id": 1797451200,
    "day": "Wednesday",
-   "temperature_high": 41,
-   "temperature_low": 23,
-   "precipitation_high": 54,
-   "precipitation_low": 54,
-   "wind_speed": 12,
-   "wind_direction": "SSW"
+   "temperature_high": 40,
+   "temperature_low": 26,
+   "precipitation_high": 58,
+   "precipitation_low": 58,
+   "wind_speed": 5,
+   "wind_direction": "S"
   },
   {
    "date": "2026-12-17",
@@ -104,11 +104,11 @@
    "weather_icon": "dor-snow",
    "id": 1797537600,
    "day": "Thursday",
-   "temperature_high": 25,
-   "temperature_low": 16,
-   "precipitation_high": 89,
-   "precipitation_low": 89,
-   "wind_speed": 17,
+   "temperature_high": 28,
+   "temperature_low": 14,
+   "precipitation_high": 92,
+   "precipitation_low": 92,
+   "wind_speed": 4,
    "wind_direction": "W"
   },
   {
@@ -119,30 +119,30 @@
    "weather_icon": "dor-snow",
    "id": 1797624000,
    "day": "Friday",
-   "temperature_high": 32,
-   "temperature_low": 18,
+   "temperature_high": 31,
+   "temperature_low": 17,
    "precipitation_high": 95,
    "precipitation_low": 95,
-   "wind_speed": 19,
-   "wind_direction": "SW"
+   "wind_speed": 8,
+   "wind_direction": "WSW"
   }
  ],
  "snow_report": {
-  "date": "2026-12-10 07:00:00",
+  "date": "2026-12-11 07:00:00",
   "unit": "in",
-  "overnight": 0,
-  "new_amount": 0,
-  "base_depth": 8,
+  "overnight": 10,
+  "new_amount": 12,
+  "base_depth": 20,
   "computed": {
-   "24_hour": 0,
-   "48_hour": 0,
-   "72_hour": 0,
-   "7_day": 0,
-   "30_day": 19,
-   "month": 4,
-   "total": 31
+   "24_hour": 12,
+   "48_hour": 12,
+   "72_hour": 12,
+   "7_day": 12,
+   "30_day": 31,
+   "month": 16,
+   "total": 43
   },
-  "report_text": "The wait is over! Mt. Bachelor will open for the season on Saturday, December 12. Saturday and Sunday of opening weekend are exclusively for Outplay 365, Full Season, Ikon Pass, and 5-Day Passholders due to limited terrain. If you haven’t locked in your pass yet, there’s still time – the deadline has been extended to Tuesday, December 15. Shop passes here.\n\nBe Advised: Mt. Bachelor will go into a full closure starting Tuesday, Dec. 8. All base areas, parking lots, and mountain access will be restricted for the remainder of the week. Uphill travel is not allowed during this time. Please adhere to these closures to allow our mountain operations teams to do their jobs safely and efficiently. We can’t wait to welcome skiers and riders back to the slopes. \n\nMore information on opening weekend operations will follow this week as conditions unfold. The forecast calls for heavy snow starting Thursday. Think snowy thoughts and see you soon!"
+  "report_text": "8:00am - Powder Alert! We received a foot of snow since yesterday afternoon, and the forecast calls for heavy snowfall today with another 2-4\" possible. We can't wait to welcome passholders back to the slopes in a little over 24 hours to enjoy this fresh snow! Opening Day is Saturday, December 12.\n\n2:30pm - Opening Day Update:\n\nWe expect to spin Pine Marten, Skyliner, and Little Pine, with eight terrain park features in lower Pacific City. The first chair banner breakthrough will be at Pine Marten chairlift at 8:55am. Chipmunk Carpet in West Village will be open to public until Sunrise joins the chairlift lineup. Sunrise Lodge and parking lots will be closed. Nordic is also welcoming passholders with limited terrain. Check the Lift & Trail Status page in the morning for specifics. As snow accumulates and conditions permit, we will expand our operating footprint.\n\nIn the meantime, uphill travel & Common Corridor access are not allowed. The Cone Uphill Route and Common Corridor are expected to reopen tomorrow at 9:00am. The Pine Marten Uphill Route will remain closed tomorrow. Please review our new Uphill Travel & Common Corridor Policy before accessing the mountain. \n\nBe Advised: Early season conditions exist across the mountain. Expect marked and unmarked obstacles, exercise caution, and stick to open, groomed terrain to minimize hazards. Ski and ride in control and give others adequate space as we share turns on this limited terrain. Do not enter closed terrain.\n\nAmenities: Mountain Gateway is open for retail, rentals, demos and guest services. All food & beverage offerings will be at West Village Lodge and the Nordic Center. Pine Marten Lodge will be open for restroom use only. The CET shuttle schedule can be found here. Interlodge shuttle services will not be available.\n\nReminder: Opening weekend is exclusively for Outplay 365, Full Season, Ikon Pass, and 5-Day Passholders. If you haven’t locked in your pass yet, there’s still time – the deadline has been extended to Tuesday, December 15. Shop passes here."
  },
  "alerts": [],
  "lifts": [
@@ -301,168 +301,6 @@
  "stations": {
   "snowplot": [
    {
-    "t": "2026-12-10T03:00:00.000Z",
-    "temp_f": 35.03,
-    "depth": 8.02,
-    "rh": null,
-    "wind_avg_mph": 0,
-    "wind_dir": 0,
-    "wind_max_mph": 0
-   },
-   {
-    "t": "2026-12-10T04:00:00.000Z",
-    "temp_f": 34.08,
-    "depth": 7.744,
-    "rh": null,
-    "wind_avg_mph": 0,
-    "wind_dir": 0,
-    "wind_max_mph": 0
-   },
-   {
-    "t": "2026-12-10T05:00:00.000Z",
-    "temp_f": 33.16,
-    "depth": 7.597,
-    "rh": null,
-    "wind_avg_mph": 0,
-    "wind_dir": 0,
-    "wind_max_mph": 0
-   },
-   {
-    "t": "2026-12-10T06:00:00.000Z",
-    "temp_f": 34.2,
-    "depth": 7.623,
-    "rh": null,
-    "wind_avg_mph": 0,
-    "wind_dir": 0,
-    "wind_max_mph": 0
-   },
-   {
-    "t": "2026-12-10T07:00:00.000Z",
-    "temp_f": 33.7,
-    "depth": 7.616,
-    "rh": null,
-    "wind_avg_mph": 0,
-    "wind_dir": 0,
-    "wind_max_mph": 0
-   },
-   {
-    "t": "2026-12-10T08:00:00.000Z",
-    "temp_f": 32.95,
-    "depth": 7.757,
-    "rh": null,
-    "wind_avg_mph": 0,
-    "wind_dir": 0,
-    "wind_max_mph": 0
-   },
-   {
-    "t": "2026-12-10T09:00:00.000Z",
-    "temp_f": 34.34,
-    "depth": 8.03,
-    "rh": null,
-    "wind_avg_mph": 0,
-    "wind_dir": 0,
-    "wind_max_mph": 0
-   },
-   {
-    "t": "2026-12-10T10:00:00.000Z",
-    "temp_f": 35.29,
-    "depth": 8.45,
-    "rh": null,
-    "wind_avg_mph": 0,
-    "wind_dir": 0,
-    "wind_max_mph": 0
-   },
-   {
-    "t": "2026-12-10T11:00:00.000Z",
-    "temp_f": 35.44,
-    "depth": 8.31,
-    "rh": null,
-    "wind_avg_mph": 0,
-    "wind_dir": 0,
-    "wind_max_mph": 0
-   },
-   {
-    "t": "2026-12-10T12:00:00.000Z",
-    "temp_f": 34.65,
-    "depth": 8.71,
-    "rh": null,
-    "wind_avg_mph": 0,
-    "wind_dir": 0,
-    "wind_max_mph": 0
-   },
-   {
-    "t": "2026-12-10T13:00:00.000Z",
-    "temp_f": 34.7,
-    "depth": 9.3,
-    "rh": null,
-    "wind_avg_mph": 0,
-    "wind_dir": 0,
-    "wind_max_mph": 0
-   },
-   {
-    "t": "2026-12-10T14:00:00.000Z",
-    "temp_f": 32.68,
-    "depth": 9.21,
-    "rh": null,
-    "wind_avg_mph": 0,
-    "wind_dir": 0,
-    "wind_max_mph": 0
-   },
-   {
-    "t": "2026-12-10T15:00:00.000Z",
-    "temp_f": 28.55,
-    "depth": 12.53,
-    "rh": null,
-    "wind_avg_mph": 0,
-    "wind_dir": 0,
-    "wind_max_mph": 0
-   },
-   {
-    "t": "2026-12-10T16:00:00.000Z",
-    "temp_f": 28.06,
-    "depth": 11.99,
-    "rh": null,
-    "wind_avg_mph": 0,
-    "wind_dir": 0,
-    "wind_max_mph": 0
-   },
-   {
-    "t": "2026-12-10T17:00:00.000Z",
-    "temp_f": 26.81,
-    "depth": 12.45,
-    "rh": null,
-    "wind_avg_mph": 0,
-    "wind_dir": 0,
-    "wind_max_mph": 0
-   },
-   {
-    "t": "2026-12-10T18:00:00.000Z",
-    "temp_f": 25.74,
-    "depth": 13.66,
-    "rh": null,
-    "wind_avg_mph": 0,
-    "wind_dir": 0,
-    "wind_max_mph": 0
-   },
-   {
-    "t": "2026-12-10T19:00:00.000Z",
-    "temp_f": 24.58,
-    "depth": 14.59,
-    "rh": null,
-    "wind_avg_mph": 0,
-    "wind_dir": 0,
-    "wind_max_mph": 0
-   },
-   {
-    "t": "2026-12-10T20:00:00.000Z",
-    "temp_f": 23.06,
-    "depth": 14.9,
-    "rh": null,
-    "wind_avg_mph": 0,
-    "wind_dir": 0,
-    "wind_max_mph": 0
-   },
-   {
     "t": "2026-12-10T21:00:00.000Z",
     "temp_f": 21.91,
     "depth": 15.01,
@@ -515,171 +353,171 @@
     "wind_avg_mph": 0,
     "wind_dir": 0,
     "wind_max_mph": 0
+   },
+   {
+    "t": "2026-12-11T03:00:00.000Z",
+    "temp_f": 20,
+    "depth": 17.54,
+    "rh": null,
+    "wind_avg_mph": 0,
+    "wind_dir": 0,
+    "wind_max_mph": 0
+   },
+   {
+    "t": "2026-12-11T04:00:00.000Z",
+    "temp_f": 20.18,
+    "depth": 18.29,
+    "rh": null,
+    "wind_avg_mph": 0,
+    "wind_dir": 0,
+    "wind_max_mph": 0
+   },
+   {
+    "t": "2026-12-11T05:00:00.000Z",
+    "temp_f": 19.91,
+    "depth": 18.95,
+    "rh": null,
+    "wind_avg_mph": 0,
+    "wind_dir": 0,
+    "wind_max_mph": 0
+   },
+   {
+    "t": "2026-12-11T06:00:00.000Z",
+    "temp_f": 20.04,
+    "depth": 19.58,
+    "rh": null,
+    "wind_avg_mph": 0,
+    "wind_dir": 0,
+    "wind_max_mph": 0
+   },
+   {
+    "t": "2026-12-11T07:00:00.000Z",
+    "temp_f": 19.75,
+    "depth": 20.1,
+    "rh": null,
+    "wind_avg_mph": 0,
+    "wind_dir": 0,
+    "wind_max_mph": 0
+   },
+   {
+    "t": "2026-12-11T08:00:00.000Z",
+    "temp_f": 19.46,
+    "depth": 20.18,
+    "rh": null,
+    "wind_avg_mph": 0,
+    "wind_dir": 0,
+    "wind_max_mph": 0
+   },
+   {
+    "t": "2026-12-11T09:00:00.000Z",
+    "temp_f": 19.52,
+    "depth": 20.16,
+    "rh": null,
+    "wind_avg_mph": 0,
+    "wind_dir": 0,
+    "wind_max_mph": 0
+   },
+   {
+    "t": "2026-12-11T10:00:00.000Z",
+    "temp_f": 19.97,
+    "depth": 20.36,
+    "rh": null,
+    "wind_avg_mph": 0,
+    "wind_dir": 0,
+    "wind_max_mph": 0
+   },
+   {
+    "t": "2026-12-11T11:00:00.000Z",
+    "temp_f": 21.04,
+    "depth": 21.89,
+    "rh": null,
+    "wind_avg_mph": 0,
+    "wind_dir": 0,
+    "wind_max_mph": 0
+   },
+   {
+    "t": "2026-12-11T12:00:00.000Z",
+    "temp_f": 20.64,
+    "depth": 21.54,
+    "rh": null,
+    "wind_avg_mph": 0,
+    "wind_dir": 0,
+    "wind_max_mph": 0
+   },
+   {
+    "t": "2026-12-11T13:00:00.000Z",
+    "temp_f": 20.69,
+    "depth": 22.42,
+    "rh": null,
+    "wind_avg_mph": 0,
+    "wind_dir": 0,
+    "wind_max_mph": 0
+   },
+   {
+    "t": "2026-12-11T14:00:00.000Z",
+    "temp_f": 20.89,
+    "depth": 22.48,
+    "rh": null,
+    "wind_avg_mph": 0,
+    "wind_dir": 0,
+    "wind_max_mph": 0
+   },
+   {
+    "t": "2026-12-11T15:00:00.000Z",
+    "temp_f": 20.7,
+    "depth": 23.11,
+    "rh": null,
+    "wind_avg_mph": 0,
+    "wind_dir": 0,
+    "wind_max_mph": 0
+   },
+   {
+    "t": "2026-12-11T16:00:00.000Z",
+    "temp_f": 20.49,
+    "depth": 22.43,
+    "rh": null,
+    "wind_avg_mph": 0,
+    "wind_dir": 0,
+    "wind_max_mph": 0
+   },
+   {
+    "t": "2026-12-11T17:00:00.000Z",
+    "temp_f": 20.12,
+    "depth": 22.81,
+    "rh": null,
+    "wind_avg_mph": 0,
+    "wind_dir": 0,
+    "wind_max_mph": 0
+   },
+   {
+    "t": "2026-12-11T18:00:00.000Z",
+    "temp_f": 20.25,
+    "depth": 22.94,
+    "rh": null,
+    "wind_avg_mph": 0,
+    "wind_dir": 0,
+    "wind_max_mph": 0
+   },
+   {
+    "t": "2026-12-11T19:00:00.000Z",
+    "temp_f": 19.77,
+    "depth": 22.74,
+    "rh": null,
+    "wind_avg_mph": 0,
+    "wind_dir": 0,
+    "wind_max_mph": 0
+   },
+   {
+    "t": "2026-12-11T20:00:00.000Z",
+    "temp_f": 19.74,
+    "depth": 22.69,
+    "rh": null,
+    "wind_avg_mph": 0,
+    "wind_dir": 0,
+    "wind_max_mph": 0
    }
   ],
   "sunrise": [
-   {
-    "t": "2026-12-10T03:00:00.000Z",
-    "temp_f": 35.96,
-    "depth": null,
-    "rh": null,
-    "wind_avg_mph": 15.15,
-    "wind_dir": 235.6,
-    "wind_max_mph": 40.04
-   },
-   {
-    "t": "2026-12-10T04:00:00.000Z",
-    "temp_f": 35.47,
-    "depth": null,
-    "rh": null,
-    "wind_avg_mph": 10.79,
-    "wind_dir": 238.4,
-    "wind_max_mph": 33.78
-   },
-   {
-    "t": "2026-12-10T05:00:00.000Z",
-    "temp_f": 35.02,
-    "depth": null,
-    "rh": null,
-    "wind_avg_mph": 9.6,
-    "wind_dir": 232.1,
-    "wind_max_mph": 36.24
-   },
-   {
-    "t": "2026-12-10T06:00:00.000Z",
-    "temp_f": 34.04,
-    "depth": null,
-    "rh": null,
-    "wind_avg_mph": 7.11,
-    "wind_dir": 62.19,
-    "wind_max_mph": 31.32
-   },
-   {
-    "t": "2026-12-10T07:00:00.000Z",
-    "temp_f": 33.3,
-    "depth": null,
-    "rh": null,
-    "wind_avg_mph": 6.11,
-    "wind_dir": 72.28,
-    "wind_max_mph": 34.9
-   },
-   {
-    "t": "2026-12-10T08:00:00.000Z",
-    "temp_f": 33.29,
-    "depth": null,
-    "rh": null,
-    "wind_avg_mph": 7.478,
-    "wind_dir": 353.3,
-    "wind_max_mph": 31.32
-   },
-   {
-    "t": "2026-12-10T09:00:00.000Z",
-    "temp_f": 32.93,
-    "depth": null,
-    "rh": null,
-    "wind_avg_mph": 7.487,
-    "wind_dir": 336.1,
-    "wind_max_mph": 26.4
-   },
-   {
-    "t": "2026-12-10T10:00:00.000Z",
-    "temp_f": 31.67,
-    "depth": null,
-    "rh": null,
-    "wind_avg_mph": 5.907,
-    "wind_dir": 48.61,
-    "wind_max_mph": 19.69
-   },
-   {
-    "t": "2026-12-10T11:00:00.000Z",
-    "temp_f": 32.07,
-    "depth": null,
-    "rh": null,
-    "wind_avg_mph": 8.12,
-    "wind_dir": 332.7,
-    "wind_max_mph": 32.21
-   },
-   {
-    "t": "2026-12-10T12:00:00.000Z",
-    "temp_f": 31.03,
-    "depth": null,
-    "rh": null,
-    "wind_avg_mph": 8.43,
-    "wind_dir": 42.79,
-    "wind_max_mph": 31.54
-   },
-   {
-    "t": "2026-12-10T13:00:00.000Z",
-    "temp_f": 30.23,
-    "depth": null,
-    "rh": null,
-    "wind_avg_mph": 9.42,
-    "wind_dir": 26.65,
-    "wind_max_mph": 34.23
-   },
-   {
-    "t": "2026-12-10T14:00:00.000Z",
-    "temp_f": 28.8,
-    "depth": null,
-    "rh": null,
-    "wind_avg_mph": 9.63,
-    "wind_dir": 18.97,
-    "wind_max_mph": 36.46
-   },
-   {
-    "t": "2026-12-10T15:00:00.000Z",
-    "temp_f": 25.49,
-    "depth": null,
-    "rh": null,
-    "wind_avg_mph": 8.73,
-    "wind_dir": 344.8,
-    "wind_max_mph": 29.98
-   },
-   {
-    "t": "2026-12-10T16:00:00.000Z",
-    "temp_f": 25.01,
-    "depth": null,
-    "rh": null,
-    "wind_avg_mph": 9.37,
-    "wind_dir": 353.7,
-    "wind_max_mph": 37.81
-   },
-   {
-    "t": "2026-12-10T17:00:00.000Z",
-    "temp_f": 23.36,
-    "depth": null,
-    "rh": null,
-    "wind_avg_mph": 9.94,
-    "wind_dir": 316.9,
-    "wind_max_mph": 42.06
-   },
-   {
-    "t": "2026-12-10T18:00:00.000Z",
-    "temp_f": 22.42,
-    "depth": null,
-    "rh": null,
-    "wind_avg_mph": 7.767,
-    "wind_dir": 342,
-    "wind_max_mph": 26.17
-   },
-   {
-    "t": "2026-12-10T19:00:00.000Z",
-    "temp_f": 20.95,
-    "depth": null,
-    "rh": null,
-    "wind_avg_mph": 9,
-    "wind_dir": 314.2,
-    "wind_max_mph": 31.54
-   },
-   {
-    "t": "2026-12-10T20:00:00.000Z",
-    "temp_f": 19.19,
-    "depth": null,
-    "rh": null,
-    "wind_avg_mph": 9.77,
-    "wind_dir": 302.4,
-    "wind_max_mph": 29.08
-   },
    {
     "t": "2026-12-10T21:00:00.000Z",
     "temp_f": 18.34,
@@ -733,6 +571,168 @@
     "wind_avg_mph": 7.584,
     "wind_dir": 308.2,
     "wind_max_mph": 29.75
+   },
+   {
+    "t": "2026-12-11T03:00:00.000Z",
+    "temp_f": 16.43,
+    "depth": null,
+    "rh": null,
+    "wind_avg_mph": 6.514,
+    "wind_dir": 309.6,
+    "wind_max_mph": 21.25
+   },
+   {
+    "t": "2026-12-11T04:00:00.000Z",
+    "temp_f": 16.59,
+    "depth": null,
+    "rh": null,
+    "wind_avg_mph": 6.533,
+    "wind_dir": 317.9,
+    "wind_max_mph": 36.02
+   },
+   {
+    "t": "2026-12-11T05:00:00.000Z",
+    "temp_f": 16.36,
+    "depth": null,
+    "rh": null,
+    "wind_avg_mph": 8.59,
+    "wind_dir": 291.7,
+    "wind_max_mph": 24.16
+   },
+   {
+    "t": "2026-12-11T06:00:00.000Z",
+    "temp_f": 16.59,
+    "depth": null,
+    "rh": null,
+    "wind_avg_mph": 7.937,
+    "wind_dir": 293.1,
+    "wind_max_mph": 21.92
+   },
+   {
+    "t": "2026-12-11T07:00:00.000Z",
+    "temp_f": 16.24,
+    "depth": null,
+    "rh": null,
+    "wind_avg_mph": 8.45,
+    "wind_dir": 310.4,
+    "wind_max_mph": 25.95
+   },
+   {
+    "t": "2026-12-11T08:00:00.000Z",
+    "temp_f": 15.96,
+    "depth": null,
+    "rh": null,
+    "wind_avg_mph": 7.922,
+    "wind_dir": 319,
+    "wind_max_mph": 26.84
+   },
+   {
+    "t": "2026-12-11T09:00:00.000Z",
+    "temp_f": 15.9,
+    "depth": null,
+    "rh": null,
+    "wind_avg_mph": 8.23,
+    "wind_dir": 306.8,
+    "wind_max_mph": 31.77
+   },
+   {
+    "t": "2026-12-11T10:00:00.000Z",
+    "temp_f": 16.22,
+    "depth": null,
+    "rh": null,
+    "wind_avg_mph": 9.6,
+    "wind_dir": 298.3,
+    "wind_max_mph": 25.73
+   },
+   {
+    "t": "2026-12-11T11:00:00.000Z",
+    "temp_f": 16.66,
+    "depth": null,
+    "rh": null,
+    "wind_avg_mph": 7.621,
+    "wind_dir": 303.9,
+    "wind_max_mph": 24.38
+   },
+   {
+    "t": "2026-12-11T12:00:00.000Z",
+    "temp_f": 16.68,
+    "depth": null,
+    "rh": null,
+    "wind_avg_mph": 7.984,
+    "wind_dir": 278.9,
+    "wind_max_mph": 20.36
+   },
+   {
+    "t": "2026-12-11T13:00:00.000Z",
+    "temp_f": 16.64,
+    "depth": null,
+    "rh": null,
+    "wind_avg_mph": 8.19,
+    "wind_dir": 283.6,
+    "wind_max_mph": 22.82
+   },
+   {
+    "t": "2026-12-11T14:00:00.000Z",
+    "temp_f": 16.9,
+    "depth": null,
+    "rh": null,
+    "wind_avg_mph": 7.005,
+    "wind_dir": 302.4,
+    "wind_max_mph": 19.24
+   },
+   {
+    "t": "2026-12-11T15:00:00.000Z",
+    "temp_f": 16.72,
+    "depth": null,
+    "rh": null,
+    "wind_avg_mph": 8.61,
+    "wind_dir": 291.7,
+    "wind_max_mph": 19.24
+   },
+   {
+    "t": "2026-12-11T16:00:00.000Z",
+    "temp_f": 16.85,
+    "depth": null,
+    "rh": null,
+    "wind_avg_mph": 8.77,
+    "wind_dir": 301,
+    "wind_max_mph": 17.45
+   },
+   {
+    "t": "2026-12-11T17:00:00.000Z",
+    "temp_f": 16.48,
+    "depth": null,
+    "rh": null,
+    "wind_avg_mph": 8.78,
+    "wind_dir": 306,
+    "wind_max_mph": 19.91
+   },
+   {
+    "t": "2026-12-11T18:00:00.000Z",
+    "temp_f": 16.67,
+    "depth": null,
+    "rh": null,
+    "wind_avg_mph": 9.15,
+    "wind_dir": 288,
+    "wind_max_mph": 21.03
+   },
+   {
+    "t": "2026-12-11T19:00:00.000Z",
+    "temp_f": 16.23,
+    "depth": null,
+    "rh": null,
+    "wind_avg_mph": 13.59,
+    "wind_dir": 280.1,
+    "wind_max_mph": 25.73
+   },
+   {
+    "t": "2026-12-11T20:00:00.000Z",
+    "temp_f": 16.33,
+    "depth": null,
+    "rh": null,
+    "wind_avg_mph": 12.09,
+    "wind_dir": 282.2,
+    "wind_max_mph": 23.26
    }
   ],
   "pine": [
@@ -955,168 +955,6 @@
   ],
   "cloudChaser": [
    {
-    "t": "2026-12-10T03:00:00.000Z",
-    "temp_f": 32.57,
-    "depth": null,
-    "rh": null,
-    "wind_avg_mph": 12.11,
-    "wind_dir": 214.3,
-    "wind_max_mph": 38.03
-   },
-   {
-    "t": "2026-12-10T04:00:00.000Z",
-    "temp_f": 32.23,
-    "depth": null,
-    "rh": null,
-    "wind_avg_mph": 8.3,
-    "wind_dir": 197.6,
-    "wind_max_mph": 23.71
-   },
-   {
-    "t": "2026-12-10T05:00:00.000Z",
-    "temp_f": 31.75,
-    "depth": null,
-    "rh": null,
-    "wind_avg_mph": 7.156,
-    "wind_dir": 215.2,
-    "wind_max_mph": 25.05
-   },
-   {
-    "t": "2026-12-10T06:00:00.000Z",
-    "temp_f": 30.78,
-    "depth": null,
-    "rh": null,
-    "wind_avg_mph": 6.538,
-    "wind_dir": 218.4,
-    "wind_max_mph": 25.05
-   },
-   {
-    "t": "2026-12-10T07:00:00.000Z",
-    "temp_f": 29.79,
-    "depth": null,
-    "rh": null,
-    "wind_avg_mph": 6.989,
-    "wind_dir": 33.39,
-    "wind_max_mph": 17.67
-   },
-   {
-    "t": "2026-12-10T08:00:00.000Z",
-    "temp_f": 29.87,
-    "depth": null,
-    "rh": null,
-    "wind_avg_mph": 7.887,
-    "wind_dir": 326.9,
-    "wind_max_mph": 20.58
-   },
-   {
-    "t": "2026-12-10T09:00:00.000Z",
-    "temp_f": 29.83,
-    "depth": null,
-    "rh": null,
-    "wind_avg_mph": 7.116,
-    "wind_dir": 186.3,
-    "wind_max_mph": 20.36
-   },
-   {
-    "t": "2026-12-10T10:00:00.000Z",
-    "temp_f": 29.12,
-    "depth": null,
-    "rh": null,
-    "wind_avg_mph": 7.94,
-    "wind_dir": 280.4,
-    "wind_max_mph": 27.74
-   },
-   {
-    "t": "2026-12-10T11:00:00.000Z",
-    "temp_f": 29.09,
-    "depth": null,
-    "rh": null,
-    "wind_avg_mph": 8.6,
-    "wind_dir": 196.2,
-    "wind_max_mph": 35.79
-   },
-   {
-    "t": "2026-12-10T12:00:00.000Z",
-    "temp_f": 28.38,
-    "depth": null,
-    "rh": null,
-    "wind_avg_mph": 9.55,
-    "wind_dir": 206.1,
-    "wind_max_mph": 30.2
-   },
-   {
-    "t": "2026-12-10T13:00:00.000Z",
-    "temp_f": 27.7,
-    "depth": null,
-    "rh": null,
-    "wind_avg_mph": 9.65,
-    "wind_dir": 130.3,
-    "wind_max_mph": 34.45
-   },
-   {
-    "t": "2026-12-10T14:00:00.000Z",
-    "temp_f": 26.92,
-    "depth": null,
-    "rh": null,
-    "wind_avg_mph": 9.94,
-    "wind_dir": 171.9,
-    "wind_max_mph": 31.77
-   },
-   {
-    "t": "2026-12-10T15:00:00.000Z",
-    "temp_f": 23.76,
-    "depth": null,
-    "rh": null,
-    "wind_avg_mph": 9.69,
-    "wind_dir": 349.5,
-    "wind_max_mph": 31.99
-   },
-   {
-    "t": "2026-12-10T16:00:00.000Z",
-    "temp_f": 23.31,
-    "depth": null,
-    "rh": null,
-    "wind_avg_mph": 11.4,
-    "wind_dir": 8.95,
-    "wind_max_mph": 36.24
-   },
-   {
-    "t": "2026-12-10T17:00:00.000Z",
-    "temp_f": 21.69,
-    "depth": null,
-    "rh": null,
-    "wind_avg_mph": 12.45,
-    "wind_dir": 310.3,
-    "wind_max_mph": 40.94
-   },
-   {
-    "t": "2026-12-10T18:00:00.000Z",
-    "temp_f": 20.92,
-    "depth": null,
-    "rh": null,
-    "wind_avg_mph": 13.51,
-    "wind_dir": 272.1,
-    "wind_max_mph": 35.79
-   },
-   {
-    "t": "2026-12-10T19:00:00.000Z",
-    "temp_f": 19.33,
-    "depth": null,
-    "rh": null,
-    "wind_avg_mph": 12.11,
-    "wind_dir": 263.7,
-    "wind_max_mph": 34.45
-   },
-   {
-    "t": "2026-12-10T20:00:00.000Z",
-    "temp_f": 17.49,
-    "depth": null,
-    "rh": null,
-    "wind_avg_mph": 13.28,
-    "wind_dir": 267.3,
-    "wind_max_mph": 34.23
-   },
-   {
     "t": "2026-12-10T21:00:00.000Z",
     "temp_f": 16.57,
     "depth": null,
@@ -1169,171 +1007,171 @@
     "wind_avg_mph": 9.09,
     "wind_dir": 271,
     "wind_max_mph": 30.42
+   },
+   {
+    "t": "2026-12-11T03:00:00.000Z",
+    "temp_f": 14.83,
+    "depth": null,
+    "rh": null,
+    "wind_avg_mph": 7.552,
+    "wind_dir": 338.4,
+    "wind_max_mph": 32.44
+   },
+   {
+    "t": "2026-12-11T04:00:00.000Z",
+    "temp_f": 14.92,
+    "depth": null,
+    "rh": null,
+    "wind_avg_mph": 9.97,
+    "wind_dir": 289.8,
+    "wind_max_mph": 40.27
+   },
+   {
+    "t": "2026-12-11T05:00:00.000Z",
+    "temp_f": 14.77,
+    "depth": null,
+    "rh": null,
+    "wind_avg_mph": 11.94,
+    "wind_dir": 240.5,
+    "wind_max_mph": 32.66
+   },
+   {
+    "t": "2026-12-11T06:00:00.000Z",
+    "temp_f": 14.95,
+    "depth": null,
+    "rh": null,
+    "wind_avg_mph": null,
+    "wind_dir": 0,
+    "wind_max_mph": null
+   },
+   {
+    "t": "2026-12-11T07:00:00.000Z",
+    "temp_f": 14.42,
+    "depth": null,
+    "rh": null,
+    "wind_avg_mph": 11.86,
+    "wind_dir": 255.4,
+    "wind_max_mph": 33.78
+   },
+   {
+    "t": "2026-12-11T08:00:00.000Z",
+    "temp_f": 14.22,
+    "depth": null,
+    "rh": null,
+    "wind_avg_mph": 12.39,
+    "wind_dir": 256.9,
+    "wind_max_mph": 32.21
+   },
+   {
+    "t": "2026-12-11T09:00:00.000Z",
+    "temp_f": 13.96,
+    "depth": null,
+    "rh": null,
+    "wind_avg_mph": 12.22,
+    "wind_dir": 253.2,
+    "wind_max_mph": 30.2
+   },
+   {
+    "t": "2026-12-11T10:00:00.000Z",
+    "temp_f": 14.32,
+    "depth": null,
+    "rh": null,
+    "wind_avg_mph": 13.28,
+    "wind_dir": 244.4,
+    "wind_max_mph": 30.42
+   },
+   {
+    "t": "2026-12-11T11:00:00.000Z",
+    "temp_f": 14.54,
+    "depth": null,
+    "rh": null,
+    "wind_avg_mph": 10.13,
+    "wind_dir": 253.1,
+    "wind_max_mph": 27.29
+   },
+   {
+    "t": "2026-12-11T12:00:00.000Z",
+    "temp_f": 14.61,
+    "depth": null,
+    "rh": null,
+    "wind_avg_mph": 9.02,
+    "wind_dir": 256.1,
+    "wind_max_mph": 26.4
+   },
+   {
+    "t": "2026-12-11T13:00:00.000Z",
+    "temp_f": 14.6,
+    "depth": null,
+    "rh": null,
+    "wind_avg_mph": 8.79,
+    "wind_dir": 249.2,
+    "wind_max_mph": 23.04
+   },
+   {
+    "t": "2026-12-11T14:00:00.000Z",
+    "temp_f": 14.75,
+    "depth": null,
+    "rh": null,
+    "wind_avg_mph": 10.34,
+    "wind_dir": 250.4,
+    "wind_max_mph": 24.38
+   },
+   {
+    "t": "2026-12-11T15:00:00.000Z",
+    "temp_f": 14.71,
+    "depth": null,
+    "rh": null,
+    "wind_avg_mph": 11.46,
+    "wind_dir": 248,
+    "wind_max_mph": 25.28
+   },
+   {
+    "t": "2026-12-11T16:00:00.000Z",
+    "temp_f": 15.01,
+    "depth": null,
+    "rh": null,
+    "wind_avg_mph": 13.16,
+    "wind_dir": 248,
+    "wind_max_mph": 26.17
+   },
+   {
+    "t": "2026-12-11T17:00:00.000Z",
+    "temp_f": 14.88,
+    "depth": null,
+    "rh": null,
+    "wind_avg_mph": 8.9,
+    "wind_dir": 262.1,
+    "wind_max_mph": 22.82
+   },
+   {
+    "t": "2026-12-11T18:00:00.000Z",
+    "temp_f": 14.95,
+    "depth": null,
+    "rh": null,
+    "wind_avg_mph": 10.58,
+    "wind_dir": 244.8,
+    "wind_max_mph": 28.86
+   },
+   {
+    "t": "2026-12-11T19:00:00.000Z",
+    "temp_f": 14.6,
+    "depth": null,
+    "rh": null,
+    "wind_avg_mph": 17.49,
+    "wind_dir": 246.6,
+    "wind_max_mph": 31.09
+   },
+   {
+    "t": "2026-12-11T20:00:00.000Z",
+    "temp_f": 14.61,
+    "depth": null,
+    "rh": null,
+    "wind_avg_mph": 18.02,
+    "wind_dir": 246.8,
+    "wind_max_mph": 30.65
    }
   ],
   "northwest": [
-   {
-    "t": "2026-12-10T03:00:00.000Z",
-    "temp_f": 29.45,
-    "depth": null,
-    "rh": null,
-    "wind_avg_mph": 30.44,
-    "wind_dir": 204.3,
-    "wind_max_mph": 45.19
-   },
-   {
-    "t": "2026-12-10T04:00:00.000Z",
-    "temp_f": 29.23,
-    "depth": null,
-    "rh": null,
-    "wind_avg_mph": 28.52,
-    "wind_dir": 203.8,
-    "wind_max_mph": 42.73
-   },
-   {
-    "t": "2026-12-10T05:00:00.000Z",
-    "temp_f": 28.69,
-    "depth": null,
-    "rh": null,
-    "wind_avg_mph": 28.78,
-    "wind_dir": 203.8,
-    "wind_max_mph": 45.19
-   },
-   {
-    "t": "2026-12-10T06:00:00.000Z",
-    "temp_f": 28.05,
-    "depth": null,
-    "rh": null,
-    "wind_avg_mph": 25.28,
-    "wind_dir": 202.9,
-    "wind_max_mph": 45.63
-   },
-   {
-    "t": "2026-12-10T07:00:00.000Z",
-    "temp_f": 27.35,
-    "depth": null,
-    "rh": null,
-    "wind_avg_mph": 29.1,
-    "wind_dir": 203.8,
-    "wind_max_mph": 48.32
-   },
-   {
-    "t": "2026-12-10T08:00:00.000Z",
-    "temp_f": 26.8,
-    "depth": null,
-    "rh": null,
-    "wind_avg_mph": 28.53,
-    "wind_dir": 203.4,
-    "wind_max_mph": 44.74
-   },
-   {
-    "t": "2026-12-10T09:00:00.000Z",
-    "temp_f": 26.49,
-    "depth": null,
-    "rh": null,
-    "wind_avg_mph": 26.08,
-    "wind_dir": 202.5,
-    "wind_max_mph": 43.62
-   },
-   {
-    "t": "2026-12-10T10:00:00.000Z",
-    "temp_f": 26.33,
-    "depth": null,
-    "rh": null,
-    "wind_avg_mph": 25.71,
-    "wind_dir": 202.5,
-    "wind_max_mph": 44.07
-   },
-   {
-    "t": "2026-12-10T11:00:00.000Z",
-    "temp_f": 26.53,
-    "depth": null,
-    "rh": null,
-    "wind_avg_mph": 27.66,
-    "wind_dir": 204.6,
-    "wind_max_mph": 50.11
-   },
-   {
-    "t": "2026-12-10T12:00:00.000Z",
-    "temp_f": 26.68,
-    "depth": null,
-    "rh": null,
-    "wind_avg_mph": 27.29,
-    "wind_dir": 206,
-    "wind_max_mph": 49.89
-   },
-   {
-    "t": "2026-12-10T13:00:00.000Z",
-    "temp_f": 26.26,
-    "depth": null,
-    "rh": null,
-    "wind_avg_mph": 31.99,
-    "wind_dir": 204.2,
-    "wind_max_mph": 60.62
-   },
-   {
-    "t": "2026-12-10T14:00:00.000Z",
-    "temp_f": 25.56,
-    "depth": null,
-    "rh": null,
-    "wind_avg_mph": 23.94,
-    "wind_dir": 207.9,
-    "wind_max_mph": 48.32
-   },
-   {
-    "t": "2026-12-10T15:00:00.000Z",
-    "temp_f": 22.37,
-    "depth": null,
-    "rh": null,
-    "wind_avg_mph": null,
-    "wind_dir": 0,
-    "wind_max_mph": null
-   },
-   {
-    "t": "2026-12-10T16:00:00.000Z",
-    "temp_f": 21.98,
-    "depth": null,
-    "rh": null,
-    "wind_avg_mph": null,
-    "wind_dir": 0,
-    "wind_max_mph": null
-   },
-   {
-    "t": "2026-12-10T17:00:00.000Z",
-    "temp_f": 20.53,
-    "depth": null,
-    "rh": null,
-    "wind_avg_mph": null,
-    "wind_dir": 0,
-    "wind_max_mph": null
-   },
-   {
-    "t": "2026-12-10T18:00:00.000Z",
-    "temp_f": 19.61,
-    "depth": null,
-    "rh": null,
-    "wind_avg_mph": null,
-    "wind_dir": 0,
-    "wind_max_mph": null
-   },
-   {
-    "t": "2026-12-10T19:00:00.000Z",
-    "temp_f": 18.08,
-    "depth": null,
-    "rh": null,
-    "wind_avg_mph": 5.131,
-    "wind_dir": 278.1,
-    "wind_max_mph": 11.86
-   },
-   {
-    "t": "2026-12-10T20:00:00.000Z",
-    "temp_f": 16.3,
-    "depth": null,
-    "rh": null,
-    "wind_avg_mph": 7.951,
-    "wind_dir": 277.8,
-    "wind_max_mph": 17.45
-   },
    {
     "t": "2026-12-10T21:00:00.000Z",
     "temp_f": 15.4,
@@ -1387,171 +1225,171 @@
     "wind_avg_mph": 8.48,
     "wind_dir": 220.2,
     "wind_max_mph": 14.32
+   },
+   {
+    "t": "2026-12-11T03:00:00.000Z",
+    "temp_f": 13.57,
+    "depth": null,
+    "rh": null,
+    "wind_avg_mph": 7.925,
+    "wind_dir": 215.8,
+    "wind_max_mph": 16.33
+   },
+   {
+    "t": "2026-12-11T04:00:00.000Z",
+    "temp_f": 13.67,
+    "depth": null,
+    "rh": null,
+    "wind_avg_mph": 8.39,
+    "wind_dir": 215.2,
+    "wind_max_mph": 15.21
+   },
+   {
+    "t": "2026-12-11T05:00:00.000Z",
+    "temp_f": 13.4,
+    "depth": null,
+    "rh": null,
+    "wind_avg_mph": 9.05,
+    "wind_dir": 216.7,
+    "wind_max_mph": 16.55
+   },
+   {
+    "t": "2026-12-11T06:00:00.000Z",
+    "temp_f": 13.63,
+    "depth": null,
+    "rh": null,
+    "wind_avg_mph": 9.27,
+    "wind_dir": 216.3,
+    "wind_max_mph": 18.34
+   },
+   {
+    "t": "2026-12-11T07:00:00.000Z",
+    "temp_f": 13.4,
+    "depth": null,
+    "rh": null,
+    "wind_avg_mph": 8.68,
+    "wind_dir": 219.5,
+    "wind_max_mph": 16.55
+   },
+   {
+    "t": "2026-12-11T08:00:00.000Z",
+    "temp_f": 13.16,
+    "depth": null,
+    "rh": null,
+    "wind_avg_mph": 13.32,
+    "wind_dir": 221.3,
+    "wind_max_mph": 29.53
+   },
+   {
+    "t": "2026-12-11T09:00:00.000Z",
+    "temp_f": 13.29,
+    "depth": null,
+    "rh": null,
+    "wind_avg_mph": 16.07,
+    "wind_dir": 222.2,
+    "wind_max_mph": 30.42
+   },
+   {
+    "t": "2026-12-11T10:00:00.000Z",
+    "temp_f": 13.87,
+    "depth": null,
+    "rh": null,
+    "wind_avg_mph": 15.19,
+    "wind_dir": 223.6,
+    "wind_max_mph": 26.62
+   },
+   {
+    "t": "2026-12-11T11:00:00.000Z",
+    "temp_f": 14.9,
+    "depth": null,
+    "rh": null,
+    "wind_avg_mph": 12.54,
+    "wind_dir": 221.3,
+    "wind_max_mph": 21.7
+   },
+   {
+    "t": "2026-12-11T12:00:00.000Z",
+    "temp_f": 15.64,
+    "depth": null,
+    "rh": null,
+    "wind_avg_mph": 12.61,
+    "wind_dir": 220.3,
+    "wind_max_mph": 24.83
+   },
+   {
+    "t": "2026-12-11T13:00:00.000Z",
+    "temp_f": 15.9,
+    "depth": null,
+    "rh": null,
+    "wind_avg_mph": 10.2,
+    "wind_dir": 218.6,
+    "wind_max_mph": 18.57
+   },
+   {
+    "t": "2026-12-11T14:00:00.000Z",
+    "temp_f": 16.17,
+    "depth": null,
+    "rh": null,
+    "wind_avg_mph": 9.23,
+    "wind_dir": 216.7,
+    "wind_max_mph": 14.99
+   },
+   {
+    "t": "2026-12-11T15:00:00.000Z",
+    "temp_f": 15.82,
+    "depth": null,
+    "rh": null,
+    "wind_avg_mph": 9.43,
+    "wind_dir": 216.5,
+    "wind_max_mph": 15.66
+   },
+   {
+    "t": "2026-12-11T16:00:00.000Z",
+    "temp_f": 15.23,
+    "depth": null,
+    "rh": null,
+    "wind_avg_mph": 7.454,
+    "wind_dir": 217.6,
+    "wind_max_mph": 14.76
+   },
+   {
+    "t": "2026-12-11T17:00:00.000Z",
+    "temp_f": 14.51,
+    "depth": null,
+    "rh": null,
+    "wind_avg_mph": 6.481,
+    "wind_dir": 210.8,
+    "wind_max_mph": 11.19
+   },
+   {
+    "t": "2026-12-11T18:00:00.000Z",
+    "temp_f": 14.15,
+    "depth": null,
+    "rh": null,
+    "wind_avg_mph": 6.295,
+    "wind_dir": 138.1,
+    "wind_max_mph": 13.2
+   },
+   {
+    "t": "2026-12-11T19:00:00.000Z",
+    "temp_f": 13.88,
+    "depth": null,
+    "rh": null,
+    "wind_avg_mph": 9.31,
+    "wind_dir": 89.6,
+    "wind_max_mph": 18.34
+   },
+   {
+    "t": "2026-12-11T20:00:00.000Z",
+    "temp_f": 13.7,
+    "depth": null,
+    "rh": null,
+    "wind_avg_mph": 9.87,
+    "wind_dir": 84.9,
+    "wind_max_mph": 18.12
    }
   ],
   "summit": [
-   {
-    "t": "2026-12-10T03:00:00.000Z",
-    "temp_f": 26.75,
-    "depth": null,
-    "rh": null,
-    "wind_avg_mph": 29.34,
-    "wind_dir": 271.4,
-    "wind_max_mph": 68.9
-   },
-   {
-    "t": "2026-12-10T04:00:00.000Z",
-    "temp_f": 26.55,
-    "depth": null,
-    "rh": null,
-    "wind_avg_mph": 31.49,
-    "wind_dir": 287,
-    "wind_max_mph": 63.53
-   },
-   {
-    "t": "2026-12-10T05:00:00.000Z",
-    "temp_f": 26.15,
-    "depth": null,
-    "rh": null,
-    "wind_avg_mph": 29.19,
-    "wind_dir": 282.2,
-    "wind_max_mph": 62.64
-   },
-   {
-    "t": "2026-12-10T06:00:00.000Z",
-    "temp_f": 25.52,
-    "depth": null,
-    "rh": null,
-    "wind_avg_mph": 24.8,
-    "wind_dir": 283.4,
-    "wind_max_mph": 57.71
-   },
-   {
-    "t": "2026-12-10T07:00:00.000Z",
-    "temp_f": 24.73,
-    "depth": null,
-    "rh": null,
-    "wind_avg_mph": 25.03,
-    "wind_dir": 283.7,
-    "wind_max_mph": 57.94
-   },
-   {
-    "t": "2026-12-10T08:00:00.000Z",
-    "temp_f": 24.2,
-    "depth": null,
-    "rh": null,
-    "wind_avg_mph": 25.96,
-    "wind_dir": 288.8,
-    "wind_max_mph": 62.41
-   },
-   {
-    "t": "2026-12-10T09:00:00.000Z",
-    "temp_f": 23.6,
-    "depth": null,
-    "rh": null,
-    "wind_avg_mph": 25.94,
-    "wind_dir": 278.7,
-    "wind_max_mph": 65.1
-   },
-   {
-    "t": "2026-12-10T10:00:00.000Z",
-    "temp_f": 23.25,
-    "depth": null,
-    "rh": null,
-    "wind_avg_mph": 25.13,
-    "wind_dir": 277.3,
-    "wind_max_mph": 65.54
-   },
-   {
-    "t": "2026-12-10T11:00:00.000Z",
-    "temp_f": 23.79,
-    "depth": null,
-    "rh": null,
-    "wind_avg_mph": 24.61,
-    "wind_dir": 285,
-    "wind_max_mph": 65.77
-   },
-   {
-    "t": "2026-12-10T12:00:00.000Z",
-    "temp_f": 24.29,
-    "depth": null,
-    "rh": null,
-    "wind_avg_mph": 26.87,
-    "wind_dir": 284,
-    "wind_max_mph": 78.97
-   },
-   {
-    "t": "2026-12-10T13:00:00.000Z",
-    "temp_f": 23.68,
-    "depth": null,
-    "rh": null,
-    "wind_avg_mph": 30.36,
-    "wind_dir": 273.7,
-    "wind_max_mph": 75.83
-   },
-   {
-    "t": "2026-12-10T14:00:00.000Z",
-    "temp_f": 23.39,
-    "depth": null,
-    "rh": null,
-    "wind_avg_mph": null,
-    "wind_dir": 0,
-    "wind_max_mph": null
-   },
-   {
-    "t": "2026-12-10T15:00:00.000Z",
-    "temp_f": 21.48,
-    "depth": null,
-    "rh": null,
-    "wind_avg_mph": null,
-    "wind_dir": 0,
-    "wind_max_mph": null
-   },
-   {
-    "t": "2026-12-10T16:00:00.000Z",
-    "temp_f": 20.14,
-    "depth": null,
-    "rh": null,
-    "wind_avg_mph": null,
-    "wind_dir": 0,
-    "wind_max_mph": null
-   },
-   {
-    "t": "2026-12-10T17:00:00.000Z",
-    "temp_f": 19.01,
-    "depth": null,
-    "rh": null,
-    "wind_avg_mph": null,
-    "wind_dir": 0,
-    "wind_max_mph": null
-   },
-   {
-    "t": "2026-12-10T18:00:00.000Z",
-    "temp_f": 17.73,
-    "depth": null,
-    "rh": null,
-    "wind_avg_mph": null,
-    "wind_dir": 0,
-    "wind_max_mph": null
-   },
-   {
-    "t": "2026-12-10T19:00:00.000Z",
-    "temp_f": 16.74,
-    "depth": null,
-    "rh": null,
-    "wind_avg_mph": null,
-    "wind_dir": 0,
-    "wind_max_mph": null
-   },
-   {
-    "t": "2026-12-10T20:00:00.000Z",
-    "temp_f": 15.11,
-    "depth": null,
-    "rh": null,
-    "wind_avg_mph": null,
-    "wind_dir": 0,
-    "wind_max_mph": null
-   },
    {
     "t": "2026-12-10T21:00:00.000Z",
     "temp_f": 13.77,
@@ -1605,6 +1443,168 @@
     "wind_avg_mph": 13.05,
     "wind_dir": 264.7,
     "wind_max_mph": 23.71
+   },
+   {
+    "t": "2026-12-11T03:00:00.000Z",
+    "temp_f": 11.45,
+    "depth": null,
+    "rh": null,
+    "wind_avg_mph": 13.07,
+    "wind_dir": 297.1,
+    "wind_max_mph": 22.59
+   },
+   {
+    "t": "2026-12-11T04:00:00.000Z",
+    "temp_f": 11.32,
+    "depth": null,
+    "rh": null,
+    "wind_avg_mph": 14.81,
+    "wind_dir": 317.6,
+    "wind_max_mph": 27.52
+   },
+   {
+    "t": "2026-12-11T05:00:00.000Z",
+    "temp_f": 11.14,
+    "depth": null,
+    "rh": null,
+    "wind_avg_mph": 17.32,
+    "wind_dir": 332.9,
+    "wind_max_mph": 27.74
+   },
+   {
+    "t": "2026-12-11T06:00:00.000Z",
+    "temp_f": 11.23,
+    "depth": null,
+    "rh": null,
+    "wind_avg_mph": 18.04,
+    "wind_dir": 1.954,
+    "wind_max_mph": 27.29
+   },
+   {
+    "t": "2026-12-11T07:00:00.000Z",
+    "temp_f": 11.2,
+    "depth": null,
+    "rh": null,
+    "wind_avg_mph": 18.36,
+    "wind_dir": 355.1,
+    "wind_max_mph": 28.86
+   },
+   {
+    "t": "2026-12-11T08:00:00.000Z",
+    "temp_f": 10.9,
+    "depth": null,
+    "rh": null,
+    "wind_avg_mph": 16.52,
+    "wind_dir": 339.3,
+    "wind_max_mph": 28.86
+   },
+   {
+    "t": "2026-12-11T09:00:00.000Z",
+    "temp_f": 10.89,
+    "depth": null,
+    "rh": null,
+    "wind_avg_mph": 18,
+    "wind_dir": 330.8,
+    "wind_max_mph": 30.65
+   },
+   {
+    "t": "2026-12-11T10:00:00.000Z",
+    "temp_f": 11.31,
+    "depth": null,
+    "rh": null,
+    "wind_avg_mph": 17.88,
+    "wind_dir": 337.1,
+    "wind_max_mph": 32.44
+   },
+   {
+    "t": "2026-12-11T11:00:00.000Z",
+    "temp_f": 12.3,
+    "depth": null,
+    "rh": null,
+    "wind_avg_mph": 15.37,
+    "wind_dir": 344.7,
+    "wind_max_mph": 30.2
+   },
+   {
+    "t": "2026-12-11T12:00:00.000Z",
+    "temp_f": 13.12,
+    "depth": null,
+    "rh": null,
+    "wind_avg_mph": 16.14,
+    "wind_dir": 341.6,
+    "wind_max_mph": 28.19
+   },
+   {
+    "t": "2026-12-11T13:00:00.000Z",
+    "temp_f": 13.46,
+    "depth": null,
+    "rh": null,
+    "wind_avg_mph": 16.51,
+    "wind_dir": 350.3,
+    "wind_max_mph": 27.29
+   },
+   {
+    "t": "2026-12-11T14:00:00.000Z",
+    "temp_f": 13.56,
+    "depth": null,
+    "rh": null,
+    "wind_avg_mph": 16.23,
+    "wind_dir": 344.7,
+    "wind_max_mph": 27.74
+   },
+   {
+    "t": "2026-12-11T15:00:00.000Z",
+    "temp_f": 13.51,
+    "depth": null,
+    "rh": null,
+    "wind_avg_mph": 15.35,
+    "wind_dir": 6.68,
+    "wind_max_mph": 29.53
+   },
+   {
+    "t": "2026-12-11T16:00:00.000Z",
+    "temp_f": 13.07,
+    "depth": null,
+    "rh": null,
+    "wind_avg_mph": 15.69,
+    "wind_dir": 28.44,
+    "wind_max_mph": 28.41
+   },
+   {
+    "t": "2026-12-11T17:00:00.000Z",
+    "temp_f": 12.4,
+    "depth": null,
+    "rh": null,
+    "wind_avg_mph": 12.27,
+    "wind_dir": 357.1,
+    "wind_max_mph": 27.07
+   },
+   {
+    "t": "2026-12-11T18:00:00.000Z",
+    "temp_f": 11.91,
+    "depth": null,
+    "rh": null,
+    "wind_avg_mph": 14.19,
+    "wind_dir": 7.678,
+    "wind_max_mph": 26.62
+   },
+   {
+    "t": "2026-12-11T19:00:00.000Z",
+    "temp_f": 11.59,
+    "depth": null,
+    "rh": null,
+    "wind_avg_mph": 14.47,
+    "wind_dir": 14.53,
+    "wind_max_mph": 27.52
+   },
+   {
+    "t": "2026-12-11T20:00:00.000Z",
+    "temp_f": 11.19,
+    "depth": null,
+    "rh": null,
+    "wind_avg_mph": 12.11,
+    "wind_dir": 358.6,
+    "wind_max_mph": 26.62
    }
   ]
  }
