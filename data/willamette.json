@@ -1,33 +1,33 @@
 {
- "fetched_at": "2026-12-12T04:15:44.521Z",
+ "fetched_at": "2026-12-12T19:50:06.277Z",
  "source": "https://www.willamettepass.ski/weather-conditions-webcams/",
  "status_text": "Willamette Pass is currently closed.",
  "current": {
-  "temp_f": 23,
+  "temp_f": 37,
   "high_f": 28,
-  "low_f": 18,
+  "low_f": 20,
   "wind": null,
-  "condition": "Chance Snow Showers then Mostly Cloudy",
-  "updated": "December 11, 2026, 8:13 pm",
+  "condition": "Mostly Sunny",
+  "updated": "December 12, 2026, 11:49 am",
   "provider": "NOAA"
  },
  "forecast": [],
  "snow_report": {
-  "date": "2026-12-11 08:15:00",
-  "date_text": "December 11, 2026 8:15 am",
+  "date": "2026-12-12 06:00:00",
+  "date_text": "December 12, 2026 6:00 am",
   "unit": "in",
   "overnight": null,
-  "new_amount": 12.5,
+  "new_amount": 0,
   "base_depth": 0,
   "computed": {
-   "24_hour": 12.5,
-   "48_hour": 12.5,
-   "7_day": 12.5,
+   "24_hour": 0,
+   "48_hour": 13,
+   "7_day": 13,
    "month": null,
-   "total": 24.6
+   "total": 25.1
   },
-  "report_text": "Willamette Pass is currently closed.\n\nIt&#8217;s a big snow day at Willamette Pass! The mountain got 12.5 inches of new snow overnight, and flakes are still falling. Our team will be watching mountain terrain closely over the next few days to determine what happens next. For now, our scheduled opening date remains Dec. 18. This storm is a great boost for the mountain and an exciting turn of events, stay tuned for more information as we continue to watch the snow fall.",
-  "report_updated": "December 11, 2026 8:23 am"
+  "report_text": "Willamette Pass is currently closed.\n\nWhat a storm! We received a total of 13&#8243; of fresh snow over the past 48 hours ❄️ Our team will be watching mountain terrain closely over the next few days to determine what happens next. For now, our scheduled opening date remains Dec. 18. The storm was a great boost and an exciting turn of events; stay tuned for more information as we continue to assess the mountain.",
+  "report_updated": "December 12, 2026 6:00 am"
  },
  "alerts": [],
  "lifts": [
