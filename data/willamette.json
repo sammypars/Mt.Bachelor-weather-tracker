@@ -1,20 +1,20 @@
 {
- "fetched_at": "2026-12-13T08:38:58.027Z",
+ "fetched_at": "2026-12-14T01:00:15.786Z",
  "source": "https://www.willamettepass.ski/weather-conditions-webcams/",
  "status_text": "Willamette Pass is currently closed.",
  "current": {
-  "temp_f": 23,
+  "temp_f": 34,
   "high_f": 36,
-  "low_f": 22,
+  "low_f": 35,
   "wind": null,
-  "condition": "Snow Likely",
-  "updated": "December 13, 2026, 12:37 am",
+  "condition": "Rain/Snow",
+  "updated": "December 13, 2026, 4:58 pm",
   "provider": "NOAA"
  },
  "forecast": [],
  "snow_report": {
-  "date": "2026-12-12 06:00:00",
-  "date_text": "December 12, 2026 6:00 am",
+  "date": "2026-12-13 06:02:00",
+  "date_text": "December 13, 2026 6:02 am",
   "unit": "in",
   "overnight": null,
   "new_amount": 0,
@@ -26,8 +26,8 @@
    "month": null,
    "total": 25.1
   },
-  "report_text": "Willamette Pass is currently closed.\n\nWhat a storm! We received a total of 13&#8243; of fresh snow over the past 48 hours ❄️ Our team will be watching mountain terrain closely over the next few days to determine what happens next. For now, our scheduled opening date remains Dec. 18. The storm was a great boost and an exciting turn of events; stay tuned for more information as we continue to assess the mountain.",
-  "report_updated": "December 12, 2026 6:00 am"
+  "report_text": "Willamette Pass is currently closed.\n\nYesterday&#8217;s sunshine is trading places with clouds and flurries at Willamette Pass this Sunday. A chance of flurries this morning turns more likely around midday, with wetter weather joining the mix late this afternoon into the evening. The mountain team is on the hill every day reassessing the mountain, watching terrain closely to decide what comes next. December 18 is still our tentative opening date for now. Keep checking our snow report and website for the latest updates!",
+  "report_updated": "December 13, 2026 6:02 am"
  },
  "alerts": [],
  "lifts": [
