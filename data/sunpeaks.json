@@ -1,12 +1,12 @@
 {
- "fetched_at": "2026-12-14T15:43:36.487Z",
+ "fetched_at": "2026-12-15T12:43:25.339Z",
  "source": "https://www.sunpeaksresort.com/ski-ride/weather-conditions-cams/weather-snow-report",
  "current": {
   "today": "Mainly cloudy with a few flurries this morning. Windy. Milder."
  },
  "forecast": [
   {
-   "date": "2026-12-14",
+   "date": "2026-12-21",
    "temperature_high": 30,
    "temperature_low": 25,
    "description_short": "Mainly cloudy with a few flurries this morning. Windy. Milder.",
@@ -41,19 +41,19 @@
    "precipitation_high": null
   }
  ],
- "discussion": null,
+ "discussion": "SYNOPSIS\n\nA strong warm front will move northward across the southern interior today, bringing a few morning flurries, moderating temperatures and strengthening southerly winds in the alpine. Breezy and mild conditions will persist tonight ahead of a robust cold front, which is expected to cross the resort early Tuesday morning, accompanied by a brief period of moderate to heavy snowfall and strong gusty northwest winds. Behind the front, colder unstable air will bring lingering flurries and brisk northwest winds to the resort on Tuesday, with some sunny breaks also expected, particularly through the afternoon.\n\nEXTENDED OUTLOOK\n\nWednesday looks dry, cool, and mainly sunny under a ridge of high pressure. On Thursday, cloud cover with a chance of flurries returns as a weak upper trough swings through the region. Windy, milder conditions and a light snowfall are expected by Friday as another warm front crosses southern BC.",
  "snow_report": {
-  "date": "2026-12-14 08:32:00",
-  "date_text": "December 14th at 8:32am",
+  "date": "2026-12-15 05:33:00",
+  "date_text": "December 15th at 5:33am",
   "unit": "in",
-  "overnight": 0,
-  "new_amount": 0,
-  "base_depth": 31.9,
-  "base_mid": 27.2,
+  "overnight": 2,
+  "new_amount": 2,
+  "base_depth": 33.9,
+  "base_mid": 29.5,
   "computed": {
-   "24_hour": 0,
-   "48_hour": 1.6,
-   "7_day": 6.7,
+   "24_hour": 2,
+   "48_hour": 2.4,
+   "7_day": 7.9,
    "month": null,
    "total": null
   },
@@ -129,7 +129,7 @@
   },
   {
    "name": "Village Platter",
-   "status": "open",
+   "status": "closed",
    "season": "winter",
    "hours": "8:15am to 7:00pm"
   },
@@ -143,18 +143,29 @@
  "trails": {
   "total": 157,
   "winter_total": 157,
-  "winter_open": 48,
-  "groomed": 8,
+  "winter_open": 62,
+  "groomed": 0,
   "open_names": [
+   "5 Mile Lower",
+   "5 Mile Upper",
+   "Cahilty",
+   "Cowabunga",
    "Crystal Lane",
+   "Gentle Giant",
+   "Moonbeam",
+   "Sunbeam",
    "Blue Line",
+   "Cruiser Upper",
    "Crystal Run",
+   "Distributor",
+   "Exhibition Upper",
    "Fall Line",
    "Gateway",
    "Harry s Run",
    "Last Chance",
    "Long Draw",
    "Lunch Time",
+   "Munro Ridge Upper",
    "Round-A-Bout",
    "Saddle Up",
    "The Other Way",
@@ -164,6 +175,7 @@
    "Whyte s Ride",
    "Back Door",
    "Black Line",
+   "Cariboo",
    "Chief",
    "Crystal Bowl",
    "East Bushwacker",
@@ -186,12 +198,14 @@
    "Short Draw",
    "Skunk",
    "Spillway",
+   "Sting",
    "Sunny Side",
    "Toilet Bowl",
    "White Rabbit",
    "Chute Upper",
    "Green Door",
    "Kookamungas",
+   "Terrain Park - Base Camp",
    "Chillway Glades",
    "Crystal Glades"
   ]
@@ -207,75 +221,75 @@
  "stations": {
   "top-of-the-world": [
    {
-    "t": "2026-12-14T01:00:15.935Z",
-    "temp_f": 16,
-    "wind_avg_mph": 2,
-    "wind_dir": 247.5,
-    "wind_max_mph": null
-   },
-   {
     "t": "2026-12-14T15:43:36.487Z",
     "temp_f": 25,
     "wind_avg_mph": 11,
     "wind_dir": 202.5,
     "wind_max_mph": null
+   },
+   {
+    "t": "2026-12-15T12:43:25.339Z",
+    "temp_f": 19,
+    "wind_avg_mph": 25,
+    "wind_dir": 292.5,
+    "wind_max_mph": null
    }
   ],
   "mid-mountain": [
    {
-    "t": "2026-12-14T01:00:15.935Z",
-    "temp_f": 18
-   },
-   {
     "t": "2026-12-14T15:43:36.487Z",
     "temp_f": 28
+   },
+   {
+    "t": "2026-12-15T12:43:25.339Z",
+    "temp_f": 21
    }
   ],
   "top-of-morrisey": [
    {
-    "t": "2026-12-14T01:00:15.935Z",
-    "temp_f": 18
-   },
-   {
     "t": "2026-12-14T15:43:36.487Z",
     "temp_f": 25
+   },
+   {
+    "t": "2026-12-15T12:43:25.339Z",
+    "temp_f": 21
    }
   ],
   "valley": [
    {
-    "t": "2026-12-14T01:00:15.935Z",
-    "temp_f": 25
-   },
-   {
     "t": "2026-12-14T15:43:36.487Z",
     "temp_f": 27
+   },
+   {
+    "t": "2026-12-15T12:43:25.339Z",
+    "temp_f": 30
    }
   ],
   "sunburst-express-tower-18": [
-   {
-    "t": "2026-12-14T01:00:15.935Z",
-    "wind_avg_mph": 0,
-    "wind_dir": 247.5,
-    "wind_max_mph": null
-   },
    {
     "t": "2026-12-14T15:43:36.487Z",
     "wind_avg_mph": 4,
     "wind_dir": 180,
     "wind_max_mph": null
+   },
+   {
+    "t": "2026-12-15T12:43:25.339Z",
+    "wind_avg_mph": 9,
+    "wind_dir": 315,
+    "wind_max_mph": null
    }
   ],
   "morrisey-express-tower-10": [
    {
-    "t": "2026-12-14T01:00:15.935Z",
-    "wind_avg_mph": 1,
+    "t": "2026-12-14T15:43:36.487Z",
+    "wind_avg_mph": 2,
     "wind_dir": 67.5,
     "wind_max_mph": null
    },
    {
-    "t": "2026-12-14T15:43:36.487Z",
-    "wind_avg_mph": 2,
-    "wind_dir": 67.5,
+    "t": "2026-12-15T12:43:25.339Z",
+    "wind_avg_mph": 6,
+    "wind_dir": 202.5,
     "wind_max_mph": null
    }
   ]
