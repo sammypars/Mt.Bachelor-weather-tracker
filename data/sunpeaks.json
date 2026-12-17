@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-17T18:29:48.002Z",
+ "fetched_at": "2026-12-17T22:50:19.717Z",
  "source": "https://www.sunpeaksresort.com/ski-ride/weather-conditions-cams/weather-snow-report",
  "current": {
   "today": "Cloudy. Periods of light snow in the afternoon. Amounts 1 to 2cm."
@@ -43,17 +43,17 @@
  ],
  "discussion": "SYNOPSIS\n\nA warm front crossing southern BC today will bring cloudy skies and a brief period of light snow this afternoon. A strong southwesterly flow aloft will develop in the warm front's wake, bringing breezy, dry and milder conditions tonight. A cold front is then expected to cross the resort Friday morning, bringing flurries, cooler temperatures and a shift to gusty westerly winds. Temperatures will continue to moderate today, peak overnight, then drop Friday afternoon.\n\nEXTENDED OUTLOOK\n\nSaturday to Monday: Colder temperatures will return over the weekend and persist into next week as a broad weak cold upper trough remains over the area. Weak upper disturbances may provide enough instability to bring light flurries at times, but generally dry, cold conditions and light winds are to be expected.",
  "snow_report": {
-  "date": "2026-12-17 11:16:00",
-  "date_text": "December 17th at 11:16am",
+  "date": "2026-12-17 15:42:00",
+  "date_text": "December 17th at 3:42pm",
   "unit": "in",
-  "overnight": 0,
-  "new_amount": 0,
-  "base_depth": 33.9,
-  "base_mid": 28.7,
+  "overnight": 1.2,
+  "new_amount": 1.2,
+  "base_depth": 33.5,
+  "base_mid": 29.1,
   "computed": {
-   "24_hour": 0,
-   "48_hour": 0,
-   "7_day": 7.1,
+   "24_hour": 1.2,
+   "48_hour": 1.2,
+   "7_day": 7.5,
    "month": null,
    "total": null
   },
@@ -249,6 +249,13 @@
     "wind_avg_mph": 11,
     "wind_dir": 180,
     "wind_max_mph": null
+   },
+   {
+    "t": "2026-12-17T22:50:19.717Z",
+    "temp_f": 21,
+    "wind_avg_mph": 15,
+    "wind_dir": 180,
+    "wind_max_mph": null
    }
   ],
   "mid-mountain": [
@@ -267,6 +274,10 @@
    {
     "t": "2026-12-17T18:29:48.002Z",
     "temp_f": 21
+   },
+   {
+    "t": "2026-12-17T22:50:19.717Z",
+    "temp_f": 23
    }
   ],
   "top-of-morrisey": [
@@ -284,6 +295,10 @@
    },
    {
     "t": "2026-12-17T18:29:48.002Z",
+    "temp_f": 25
+   },
+   {
+    "t": "2026-12-17T22:50:19.717Z",
     "temp_f": 25
    }
   ],
@@ -303,6 +318,10 @@
    {
     "t": "2026-12-17T18:29:48.002Z",
     "temp_f": 27
+   },
+   {
+    "t": "2026-12-17T22:50:19.717Z",
+    "temp_f": 28
    }
   ],
   "sunburst-express-tower-18": [
@@ -329,6 +348,12 @@
     "wind_avg_mph": 2,
     "wind_dir": 157.5,
     "wind_max_mph": null
+   },
+   {
+    "t": "2026-12-17T22:50:19.717Z",
+    "wind_avg_mph": 6,
+    "wind_dir": 180,
+    "wind_max_mph": null
    }
   ],
   "morrisey-express-tower-10": [
@@ -354,6 +379,12 @@
     "t": "2026-12-17T18:29:48.002Z",
     "wind_avg_mph": 2,
     "wind_dir": 67.5,
+    "wind_max_mph": null
+   },
+   {
+    "t": "2026-12-17T22:50:19.717Z",
+    "wind_avg_mph": 2,
+    "wind_dir": 22.5,
     "wind_max_mph": null
    }
   ]

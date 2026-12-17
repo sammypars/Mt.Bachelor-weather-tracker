@@ -1,24 +1,24 @@
 {
- "fetched_at": "2026-12-17T18:29:47.811Z",
+ "fetched_at": "2026-12-17T22:50:19.413Z",
  "source": "https://www.willamettepass.ski/weather-conditions-webcams/",
  "status_text": null,
  "current": {
-  "temp_f": 30,
+  "temp_f": 40,
   "high_f": 38,
-  "low_f": 33,
+  "low_f": 32,
   "wind": null,
   "condition": "Mostly Cloudy",
-  "updated": "December 17, 2026, 10:28 am",
+  "updated": "December 17, 2026, 2:49 pm",
   "provider": "NOAA"
  },
  "forecast": [],
  "snow_report": {
-  "date": "2026-12-17 06:15:00",
-  "date_text": "December 17, 2026 6:15 am",
+  "date": "2026-12-17 13:10:00",
+  "date_text": "December 17, 2026 1:10 pm",
   "unit": "in",
   "overnight": null,
   "new_amount": 0,
-  "base_depth": 0,
+  "base_depth": 5,
   "computed": {
    "24_hour": 0,
    "48_hour": 0,
@@ -33,7 +33,7 @@
  "lifts": [
   {
    "name": "Magic Carpet (Conveyor)",
-   "status": "closed",
+   "status": "open",
    "type": "Magic Carpet",
    "season": "winter",
    "hours": "9am-4pm"
