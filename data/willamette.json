@@ -1,20 +1,20 @@
 {
- "fetched_at": "2026-12-17T13:14:41.116Z",
+ "fetched_at": "2026-12-17T18:29:47.811Z",
  "source": "https://www.willamettepass.ski/weather-conditions-webcams/",
- "status_text": "Willamette Pass is currently closed.",
+ "status_text": null,
  "current": {
-  "temp_f": 29,
+  "temp_f": 30,
   "high_f": 38,
   "low_f": 33,
   "wind": null,
   "condition": "Mostly Cloudy",
-  "updated": "December 17, 2026, 5:13 am",
+  "updated": "December 17, 2026, 10:28 am",
   "provider": "NOAA"
  },
  "forecast": [],
  "snow_report": {
-  "date": "2026-12-16 06:02:00",
-  "date_text": "December 16, 2026 6:02 am",
+  "date": "2026-12-17 06:15:00",
+  "date_text": "December 17, 2026 6:15 am",
   "unit": "in",
   "overnight": null,
   "new_amount": 0,
@@ -26,8 +26,8 @@
    "month": null,
    "total": 25.1
   },
-  "report_text": "Willamette Pass is currently closed.\n\nA bright morning gives way to flurries this afternoon, and it feels like winter is getting ready right along with us! Willamette Pass opens tomorrow, Thursday, December 17, with first chair at 9 AM. Every day can bring changes to terrain and conditions, so make our website and snow report part of your morning routine. ❄️",
-  "report_updated": "December 16, 2026 6:02 am"
+  "report_text": "We are officially open for the season at Willamette Pass! It&#8217;s a cloudy start to the day at the Pass with potential for precipitation and a chance of snow moving in later tonight. First chair spins at 9 AM, with top-to-bottom runs off EPA and beginner terrain on Sleepy Hollow. Terrain is limited and may change as we check the mountain each day, so look at our website before you head up. See you on the hill! ❄️",
+  "report_updated": "December 17, 2026 6:15 am"
  },
  "alerts": [],
  "lifts": [
@@ -77,7 +77,7 @@
  "trails": {
   "total": 30,
   "winter_total": 30,
-  "winter_open": 0,
+  "winter_open": 4,
   "groomed": 4,
   "open_names": [
    "Duck Soup",
