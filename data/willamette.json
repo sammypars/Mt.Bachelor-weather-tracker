@@ -1,14 +1,14 @@
 {
- "fetched_at": "2026-12-17T00:11:07.699Z",
+ "fetched_at": "2026-12-17T05:57:56.463Z",
  "source": "https://www.willamettepass.ski/weather-conditions-webcams/",
  "status_text": "Willamette Pass is currently closed.",
  "current": {
-  "temp_f": 33,
-  "high_f": 34,
+  "temp_f": 31,
+  "high_f": 38,
   "low_f": 25,
   "wind": null,
-  "condition": "Snow",
-  "updated": "December 16, 2026, 4:10 pm",
+  "condition": "Mostly Cloudy",
+  "updated": "December 16, 2026, 9:55 pm",
   "provider": "NOAA"
  },
  "forecast": [],
@@ -40,7 +40,7 @@
   },
   {
    "name": "Sleepy Hollow",
-   "status": "closed",
+   "status": "open",
    "type": "3 Person",
    "season": "winter",
    "hours": "9am-4pm"
@@ -54,14 +54,14 @@
   },
   {
    "name": "Twilight",
-   "status": "closed",
+   "status": "open",
    "type": "3 Person",
    "season": "winter",
    "hours": "9am-4pm"
   },
   {
    "name": "Eagle Peak Accelerator",
-   "status": "closed",
+   "status": "open",
    "type": "6 Person",
    "season": "winter",
    "hours": "9am-4pm"
@@ -78,13 +78,18 @@
   "total": 30,
   "winter_total": 30,
   "winter_open": 0,
-  "groomed": 0,
-  "open_names": [],
+  "groomed": 4,
+  "open_names": [
+   "Duck Soup",
+   "Kaleidoscope",
+   "Perserverance",
+   "Sleepy Hollow"
+  ],
   "sections": [
    {
     "name": "Frontside",
-    "access": "The Magic Carpet (Conveyor), Sleepy Hollow, Midway, Twilight, Eagle Peak Accelerator, Peak 2",
-    "meta": "0/21 Trails Open • Hours: 9am-4pm"
+    "access": "The Magic Carpet (Conveyor), Sleepy Hollow, Twilight, Eagle Peak Accelerator",
+    "meta": "3/21 Trails Open • Hours: 9am-4pm"
    },
    {
     "name": "Backside",
@@ -94,7 +99,7 @@
    {
     "name": "Sleepy Hollow Beginner Area",
     "access": "The Magic Carpet (Conveyor), Sleepy Hollow",
-    "meta": "0/1 Trails Open • Hours: 9am-4pm"
+    "meta": "1/1 Trails Open • Hours: 9am-4pm"
    }
   ]
  },
