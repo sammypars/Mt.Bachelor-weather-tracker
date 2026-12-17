@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-16T17:59:37.917Z",
+ "fetched_at": "2026-12-17T00:11:07.864Z",
  "source": "https://www.sunpeaksresort.com/ski-ride/weather-conditions-cams/weather-snow-report",
  "current": {
   "today": "Increasing cloud. Chance of flurries by late afternoon."
@@ -43,13 +43,13 @@
  ],
  "discussion": "SYNOPSIS\n\nThe ridge of high pressure responsible for the clear, calm and cool conditions overnight will shift east today, giving way to a strengthening southwesterly flow aloft. This flow will steer a couple of weak weather systems across the area over the next two days. The first, a weakening upper trough, will bring increasing cloud cover and a chance of late-day flurries today. A second system, in the form of a warm front, is expected to bring a good chance of a light snowfall Thursday afternoon. Winds will gradually strengthen, particularly in the alpine, while temperatures moderate, with freezing levels rising to near village elevation by late Thursday.\n\nEXTENDED OUTLOOK\n\nFriday to Sunday: A strong westerly flow aloft will bring windy, dry, mild conditions to the resort on Friday. Cooler dry conditions should return over the weekend as a cold front moves through and a weak ridge of high pressure builds over the area.",
  "snow_report": {
-  "date": "2026-12-16 10:47:00",
-  "date_text": "December 16th at 10:47am",
+  "date": "2026-12-16 17:03:00",
+  "date_text": "December 16th at 5:03pm",
   "unit": "in",
   "overnight": 0,
   "new_amount": 0,
   "base_depth": 33.1,
-  "base_mid": 28.7,
+  "base_mid": 28.3,
   "computed": {
    "24_hour": 0,
    "48_hour": 2,
@@ -63,25 +63,25 @@
  "lifts": [
   {
    "name": "Burfield",
-   "status": "open",
+   "status": "closed",
    "season": "winter",
    "hours": "9:30am to 4:00pm"
   },
   {
    "name": "Crystal",
-   "status": "open",
+   "status": "closed",
    "season": "winter",
    "hours": "9:30am to 4:00pm"
   },
   {
    "name": "Elevation",
-   "status": "open",
+   "status": "closed",
    "season": "winter",
    "hours": "9:30am to 4:00pm"
   },
   {
    "name": "Learning Zone Carpet",
-   "status": "open",
+   "status": "closed",
    "season": "winter",
    "hours": "9:00am to 4:00pm"
   },
@@ -93,25 +93,25 @@
   },
   {
    "name": "Morrisey Express",
-   "status": "open",
+   "status": "closed",
    "season": "winter",
    "hours": "9:00am to 4:00pm"
   },
   {
    "name": "Morrisey Platter",
-   "status": "open",
+   "status": "closed",
    "season": "winter",
    "hours": "8:45am to 4:00pm"
   },
   {
    "name": "Orient",
-   "status": "open",
+   "status": "closed",
    "season": "winter",
    "hours": "8:45am to 4:00pm"
   },
   {
    "name": "Sunburst Express",
-   "status": "open",
+   "status": "closed",
    "season": "winter",
    "hours": "9:30am to 4:00pm"
   },
@@ -135,7 +135,7 @@
   },
   {
    "name": "West Bowl Express",
-   "status": "open",
+   "status": "closed",
    "season": "winter",
    "hours": "10:00am to 3:45pm"
   }
@@ -147,7 +147,7 @@
   "groomed": 19,
   "open_names": [
    "Crystal Lane",
-   "Downtown",
+   "Moonbeam",
    "Back In Time",
    "Blue Line",
    "C.C. Riders",
@@ -232,6 +232,13 @@
     "wind_avg_mph": 19,
     "wind_dir": 112.5,
     "wind_max_mph": null
+   },
+   {
+    "t": "2026-12-17T00:11:07.864Z",
+    "temp_f": 16,
+    "wind_avg_mph": 11,
+    "wind_dir": 112.5,
+    "wind_max_mph": null
    }
   ],
   "mid-mountain": [
@@ -241,6 +248,10 @@
    },
    {
     "t": "2026-12-16T17:59:37.917Z",
+    "temp_f": 18
+   },
+   {
+    "t": "2026-12-17T00:11:07.864Z",
     "temp_f": 18
    }
   ],
@@ -252,6 +263,10 @@
    {
     "t": "2026-12-16T17:59:37.917Z",
     "temp_f": 18
+   },
+   {
+    "t": "2026-12-17T00:11:07.864Z",
+    "temp_f": 18
    }
   ],
   "valley": [
@@ -261,6 +276,10 @@
    },
    {
     "t": "2026-12-16T17:59:37.917Z",
+    "temp_f": 25
+   },
+   {
+    "t": "2026-12-17T00:11:07.864Z",
     "temp_f": 25
    }
   ],
@@ -276,6 +295,12 @@
     "wind_avg_mph": 2,
     "wind_dir": 67.5,
     "wind_max_mph": null
+   },
+   {
+    "t": "2026-12-17T00:11:07.864Z",
+    "wind_avg_mph": 2,
+    "wind_dir": 22.5,
+    "wind_max_mph": null
    }
   ],
   "morrisey-express-tower-10": [
@@ -289,6 +314,12 @@
     "t": "2026-12-16T17:59:37.917Z",
     "wind_avg_mph": 4,
     "wind_dir": 22.5,
+    "wind_max_mph": null
+   },
+   {
+    "t": "2026-12-17T00:11:07.864Z",
+    "wind_avg_mph": 2,
+    "wind_dir": 0,
     "wind_max_mph": null
    }
   ]
