@@ -1,63 +1,63 @@
 {
- "fetched_at": "2026-12-18T09:42:44.909Z",
+ "fetched_at": "2026-12-18T16:17:40.592Z",
  "source": "https://www.sunpeaksresort.com/ski-ride/weather-conditions-cams/weather-snow-report",
  "current": {
-  "today": "Cloudy. Periods of light snow in the afternoon. Amounts 1 to 2cm."
+  "today": "Cloudy. A few flurries. Amounts 1 to 2cm. WIndy in the alpine."
  },
  "forecast": [
   {
-   "date": "2026-12-24",
-   "temperature_high": 25,
-   "temperature_low": 25,
-   "description_short": "Cloudy. Periods of light snow in the afternoon. Amounts 1 to 2cm.",
-   "precipitation_high": null
-  },
-  {
    "date": "2026-12-18",
    "temperature_high": 27,
-   "temperature_low": 21,
-   "description_short": "Cloudy. A few flurries mostly in the morning. Amounts 1 to 3cm. Breezy. Turning cooler.",
+   "temperature_low": 12,
+   "description_short": "Cloudy. A few flurries. Amounts 1 to 2cm. WIndy in the alpine.",
    "precipitation_high": null
   },
   {
    "date": "2026-12-19",
-   "temperature_high": 19,
-   "temperature_low": 10,
-   "description_short": "Mainly cloudy. Cooler. Chance of flurries",
+   "temperature_high": 18,
+   "temperature_low": 12,
+   "description_short": "Sunny with afternoon cloudy periods.",
    "precipitation_high": null
   },
   {
    "date": "2026-12-20",
-   "temperature_high": 16,
+   "temperature_high": 18,
    "temperature_low": 7,
-   "description_short": "Partly cloudy.",
+   "description_short": "Mainly cloudy. Chance of light snow late in the day.",
    "precipitation_high": null
   },
   {
    "date": "2026-12-21",
+   "temperature_high": 18,
+   "temperature_low": 10,
+   "description_short": "Cloudy. Chance of light snow.",
+   "precipitation_high": null
+  },
+  {
+   "date": "2026-12-22",
    "temperature_high": 14,
-   "temperature_low": 7,
-   "description_short": "Partly cloudy. Chance of flurries.",
+   "temperature_low": 3,
+   "description_short": "Partly cloudy. Cold.",
    "precipitation_high": null
   }
  ],
- "discussion": "SYNOPSIS\n\nA warm front crossing southern BC today will bring cloudy skies and a brief period of light snow this afternoon. A strong southwesterly flow aloft will develop in the warm front's wake, bringing breezy, dry and milder conditions tonight. A cold front is then expected to cross the resort Friday morning, bringing flurries, cooler temperatures and a shift to gusty westerly winds. Temperatures will continue to moderate today, peak overnight, then drop Friday afternoon.\n\nEXTENDED OUTLOOK\n\nSaturday to Monday: Colder temperatures will return over the weekend and persist into next week as a broad weak cold upper trough remains over the area. Weak upper disturbances may provide enough instability to bring light flurries at times, but generally dry, cold conditions and light winds are to be expected.",
+ "discussion": "SYNOPSIS\n\nMild, breezy conditions this morning will give way to flurries, blustery west to southwest winds and falling temperatures as a cold front moves through the area today. Temperatures will peak this morning before steadily declining through the afternoon. Alpine winds will remain gusty today before easing tonight as a building ridge of high pressure brings clearing skies overnight and a sunny start to Saturday.\n\nEXTENDED OUTLOOK\n\nSunday to Tuesday: Generally cold and dry conditions are expected through the period as the main Pacific storm track shifts south of the area and a seasonably cold airmass settles over southern BC. A storm tracking across the northwestern US on Monday may brush the resort, potentially bringing a few centimetres of snow. Otherwise, expect variable cloud cover, with weak upper-level disturbances occasionally providing enough instability for light flurries. Overall, cold, dry conditions and light winds are expected to prevail.",
  "snow_report": {
-  "date": "2026-12-18 02:33:00",
-  "date_text": "December 18th at 2:33am",
+  "date": "2026-12-18 09:07:00",
+  "date_text": "December 18th at 9:07am",
   "unit": "in",
-  "overnight": 0,
-  "new_amount": 0,
-  "base_depth": 33.1,
-  "base_mid": 29.5,
+  "overnight": 1.2,
+  "new_amount": 1.2,
+  "base_depth": 33.9,
+  "base_mid": 30.7,
   "computed": {
-   "24_hour": 1.2,
-   "48_hour": 1.2,
-   "7_day": 4.7,
+   "24_hour": 2.4,
+   "48_hour": 2.4,
+   "7_day": 5.9,
    "month": null,
    "total": null
   },
-  "report_text": "December 15: Additional lifts opening This week!\n\nThanks to fresh snowfall and recent cold temperatures, we're opening the Learning Zone Carpet, Morrisey Platter, Morrisey Express, Orient and Sundance Express chairlifts this week! Please read our December 15 update for chairlift opening dates. Trail details will be published daily with the morning Snow Report.\n\nToday: Cloudy. Periods of light snow in the afternoon. Amounts 1 to 2cm."
+  "report_text": "December 15: Additional lifts opening This week!\n\nThanks to fresh snowfall and recent cold temperatures, we're opening the Learning Zone Carpet, Morrisey Platter, Morrisey Express, Orient and Sundance Express chairlifts this week! Please read our December 15 update for chairlift opening dates. Trail details will be published daily with the morning Snow Report.\n\nToday: Cloudy. A few flurries. Amounts 1 to 2cm. WIndy in the alpine."
  },
  "alerts": [],
  "lifts": [
@@ -81,13 +81,13 @@
   },
   {
    "name": "Learning Zone Carpet",
-   "status": "closed",
+   "status": "open",
    "season": "winter",
    "hours": "9:00am to 4:00pm"
   },
   {
    "name": "Lower Carpet",
-   "status": "closed",
+   "status": "open",
    "season": "winter",
    "hours": "9:00am to 7:00pm"
   },
@@ -99,13 +99,13 @@
   },
   {
    "name": "Morrisey Platter",
-   "status": "closed",
+   "status": "open",
    "season": "winter",
    "hours": "8:45am to 4:00pm"
   },
   {
    "name": "Orient",
-   "status": "closed",
+   "status": "open",
    "season": "winter",
    "hours": "8:45am to 4:00pm"
   },
@@ -117,19 +117,19 @@
   },
   {
    "name": "Sundance Express",
-   "status": "closed",
+   "status": "open",
    "season": "winter",
    "hours": "9:00am to 4:15pm"
   },
   {
    "name": "Upper Carpet",
-   "status": "closed",
+   "status": "open",
    "season": "winter",
    "hours": "9:00am to 7:00pm"
   },
   {
    "name": "Village Platter",
-   "status": "closed",
+   "status": "open",
    "season": "winter",
    "hours": "8:15am to 7:00pm"
   },
@@ -143,14 +143,13 @@
  "trails": {
   "total": 157,
   "winter_total": 157,
-  "winter_open": 65,
-  "groomed": 23,
+  "winter_open": 61,
+  "groomed": 28,
   "open_names": [
-   "5 Mile Upper",
-   "Crystal Lane",
+   "Burfield Outrun",
+   "Orient Return",
    "Back In Time",
    "Blue Line",
-   "C.C. Riders",
    "Cruiser Upper",
    "Crystal Run",
    "Distributor",
@@ -158,12 +157,11 @@
    "Fall Line",
    "Gateway",
    "Grand Return",
-   "Grannie Greene s",
    "Harry s Run",
-   "I Dunno",
    "Last Chance",
    "Long Draw",
    "Lunch Time",
+   "Mid-Life Crisis",
    "Munro Ridge Upper",
    "Out Of The Woods",
    "Round-A-Bout",
@@ -171,7 +169,6 @@
    "Shiner",
    "Showboat",
    "Still Smokin",
-   "Telly Gram",
    "The Other Way",
    "The Spine",
    "West Bushwacker",
@@ -201,7 +198,6 @@
    "Rollers",
    "Short Draw",
    "Skunk",
-   "Spillway",
    "Sting",
    "Sunny Side",
    "Toilet Bowl",
@@ -223,13 +219,6 @@
  },
  "stations": {
   "top-of-the-world": [
-   {
-    "t": "2026-12-17T13:14:41.233Z",
-    "temp_f": 18,
-    "wind_avg_mph": 4,
-    "wind_dir": 225,
-    "wind_max_mph": null
-   },
    {
     "t": "2026-12-17T18:29:48.002Z",
     "temp_f": 21,
@@ -257,14 +246,17 @@
     "wind_avg_mph": 16,
     "wind_dir": 202.5,
     "wind_max_mph": null
+   },
+   {
+    "t": "2026-12-18T16:17:40.592Z",
+    "temp_f": 23,
+    "wind_avg_mph": 13,
+    "wind_dir": 225,
+    "wind_max_mph": null
    }
   ],
   "mid-mountain": [
    {
-    "t": "2026-12-17T13:14:41.233Z",
-    "temp_f": 21
-   },
-   {
     "t": "2026-12-17T18:29:48.002Z",
     "temp_f": 21
    },
@@ -279,14 +271,14 @@
    {
     "t": "2026-12-18T09:42:44.909Z",
     "temp_f": 27
+   },
+   {
+    "t": "2026-12-18T16:17:40.592Z",
+    "temp_f": 25
    }
   ],
   "top-of-morrisey": [
    {
-    "t": "2026-12-17T13:14:41.233Z",
-    "temp_f": 19
-   },
-   {
     "t": "2026-12-17T18:29:48.002Z",
     "temp_f": 25
    },
@@ -301,13 +293,13 @@
    {
     "t": "2026-12-18T09:42:44.909Z",
     "temp_f": 23
+   },
+   {
+    "t": "2026-12-18T16:17:40.592Z",
+    "temp_f": 25
    }
   ],
   "valley": [
-   {
-    "t": "2026-12-17T13:14:41.233Z",
-    "temp_f": 27
-   },
    {
     "t": "2026-12-17T18:29:48.002Z",
     "temp_f": 27
@@ -323,15 +315,13 @@
    {
     "t": "2026-12-18T09:42:44.909Z",
     "temp_f": 30
+   },
+   {
+    "t": "2026-12-18T16:17:40.592Z",
+    "temp_f": 32
    }
   ],
   "sunburst-express-tower-18": [
-   {
-    "t": "2026-12-17T13:14:41.233Z",
-    "wind_avg_mph": 1,
-    "wind_dir": 157.5,
-    "wind_max_mph": null
-   },
    {
     "t": "2026-12-17T18:29:48.002Z",
     "wind_avg_mph": 2,
@@ -355,15 +345,15 @@
     "wind_avg_mph": 10,
     "wind_dir": 157.5,
     "wind_max_mph": null
+   },
+   {
+    "t": "2026-12-18T16:17:40.592Z",
+    "wind_avg_mph": 5,
+    "wind_dir": 202.5,
+    "wind_max_mph": null
    }
   ],
   "morrisey-express-tower-10": [
-   {
-    "t": "2026-12-17T13:14:41.233Z",
-    "wind_avg_mph": 0,
-    "wind_dir": 90,
-    "wind_max_mph": null
-   },
    {
     "t": "2026-12-17T18:29:48.002Z",
     "wind_avg_mph": 2,
@@ -386,6 +376,12 @@
     "t": "2026-12-18T09:42:44.909Z",
     "wind_avg_mph": 2,
     "wind_dir": 67.5,
+    "wind_max_mph": null
+   },
+   {
+    "t": "2026-12-18T16:17:40.592Z",
+    "wind_avg_mph": 2,
+    "wind_dir": 135,
     "wind_max_mph": null
    }
   ]

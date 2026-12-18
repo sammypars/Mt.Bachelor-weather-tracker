@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-18T09:42:44.528Z",
+ "fetched_at": "2026-12-18T16:17:40.157Z",
  "source": "https://www.mtbachelor.com/the-mountain/mountain-report/",
  "current": {
   "temperature": 29,
@@ -8,17 +8,17 @@
  "forecast": [
   {
    "date": "2026-12-18",
-   "description_long": "rain and snow",
-   "description_short": "rain and snow",
+   "description_long": "snow",
+   "description_short": "snow",
    "details": "Snow",
    "weather_icon": "dor-snow",
    "id": 1797624000,
    "day": "Friday",
-   "temperature_high": 34,
-   "temperature_low": 27,
-   "precipitation_high": 99,
-   "precipitation_low": 99,
-   "wind_speed": 14,
+   "temperature_high": 38,
+   "temperature_low": 29,
+   "precipitation_high": 94,
+   "precipitation_low": 94,
+   "wind_speed": 17,
    "wind_direction": "W"
   },
   {
@@ -29,11 +29,11 @@
    "weather_icon": "dor-snow",
    "id": 1797710400,
    "day": "Saturday",
-   "temperature_high": 35,
-   "temperature_low": 30,
-   "precipitation_high": 101,
-   "precipitation_low": 101,
-   "wind_speed": 15,
+   "temperature_high": 36,
+   "temperature_low": 31,
+   "precipitation_high": 100,
+   "precipitation_low": 100,
+   "wind_speed": 14,
    "wind_direction": "WSW"
   },
   {
@@ -44,11 +44,11 @@
    "weather_icon": "dor-snow",
    "id": 1797796800,
    "day": "Sunday",
-   "temperature_high": 35,
+   "temperature_high": 36,
    "temperature_low": 17,
-   "precipitation_high": 91,
-   "precipitation_low": 91,
-   "wind_speed": 20,
+   "precipitation_high": 92,
+   "precipitation_low": 92,
+   "wind_speed": 23,
    "wind_direction": "WSW"
   },
   {
@@ -60,10 +60,10 @@
    "id": 1797883200,
    "day": "Monday",
    "temperature_high": 17,
-   "temperature_low": 13,
-   "precipitation_high": 96,
-   "precipitation_low": 96,
-   "wind_speed": 13,
+   "temperature_low": 14,
+   "precipitation_high": 97,
+   "precipitation_low": 97,
+   "wind_speed": 17,
    "wind_direction": "WSW"
   },
   {
@@ -74,27 +74,27 @@
    "weather_icon": "dor-snow",
    "id": 1797969600,
    "day": "Tuesday",
-   "temperature_high": 23,
-   "temperature_low": 16,
+   "temperature_high": 21,
+   "temperature_low": 15,
    "precipitation_high": 98,
    "precipitation_low": 98,
-   "wind_speed": 10,
+   "wind_speed": 8,
    "wind_direction": "W"
   },
   {
    "date": "2026-12-23",
-   "description_long": "snow",
-   "description_short": "snow",
+   "description_long": "light snow",
+   "description_short": "light snow",
    "details": "Snow",
    "weather_icon": "dor-snow",
    "id": 1798056000,
    "day": "Wednesday",
-   "temperature_high": 28,
-   "temperature_low": 18,
-   "precipitation_high": 96,
-   "precipitation_low": 96,
-   "wind_speed": 15,
-   "wind_direction": "WSW"
+   "temperature_high": 30,
+   "temperature_low": 20,
+   "precipitation_high": 91,
+   "precipitation_low": 91,
+   "wind_speed": 5,
+   "wind_direction": "W"
   },
   {
    "date": "2026-12-24",
@@ -104,12 +104,12 @@
    "weather_icon": "dor-snow",
    "id": 1798142400,
    "day": "Thursday",
-   "temperature_high": 26,
-   "temperature_low": 11,
-   "precipitation_high": 91,
-   "precipitation_low": 91,
+   "temperature_high": 28,
+   "temperature_low": 18,
+   "precipitation_high": 96,
+   "precipitation_low": 96,
    "wind_speed": 10,
-   "wind_direction": "W"
+   "wind_direction": "WSW"
   },
   {
    "date": "2026-12-25",
@@ -119,36 +119,36 @@
    "weather_icon": "dor-snow",
    "id": 1798228800,
    "day": "Friday",
-   "temperature_high": 29,
-   "temperature_low": 13,
-   "precipitation_high": 99,
-   "precipitation_low": 99,
-   "wind_speed": 6,
-   "wind_direction": "SSE"
+   "temperature_high": 32,
+   "temperature_low": 22,
+   "precipitation_high": 100,
+   "precipitation_low": 100,
+   "wind_speed": 7,
+   "wind_direction": "SW"
   }
  ],
  "snow_report": {
-  "date": "2026-12-17 07:30:00",
+  "date": "2026-12-18 07:30:00",
   "unit": "in",
   "overnight": 1,
-  "new_amount": 2,
-  "base_depth": 26,
+  "new_amount": 1,
+  "base_depth": 27,
   "computed": {
-   "24_hour": 2,
+   "24_hour": 1,
    "48_hour": 3,
-   "72_hour": 8,
-   "7_day": 14,
-   "30_day": 26,
-   "month": 26,
-   "total": 26
+   "72_hour": 4,
+   "7_day": 15,
+   "30_day": 27,
+   "month": 27,
+   "total": 27
   },
-  "report_text": "Thursday, December 17th. 7:30am. \n\nHappy first Thursday of the season fellow snow-mates! After a blustery dusting of +2\" of the crystalline goodness since yesterday afternoon, the trails are refreshed with a clean topcoat to usher us swiftly toward the weekend! This morning kicks off with an air temperature of 22°F at the lodge, increasing to about mid 30's as the day unfolds. The current snow temp is 23°F/-5°C providing a lusciously silky glide throughout the entire available track system. Our groom-stars have reset skate corduroy and classic tracks on all the Uppers (Green: beginner-friendly), and several middles (Blue: progressively intermediate) including Woody's to Easy Back via old PPP cut-through. The Lowers (Black: advanced/expert) are awaiting several more inches of coverage to open. There are early season low snow conditions out there, so please be aware of thin spots and exposed debris. With light to moderate winds on today's lineup, the trees are offering the perfect respite to the harried and hurried holiday prep! Join us by the fire for some delicious cafe treats after a scrumptious stride or glide through the winter wonderland we love so much! \n\nFor those seeking to embrace the peaceful walking pace while absorbing the beauty of winter wonderland, head out on our “Yellow” or “Orange” snowshoe trails to wander through the majestic pine and hemlock forest. Bring your own or rent from our wide array of snowshoes to fit the whole family! \n\nIf your Friday night could use a little reprieve before the crazy holiday week coming up, we’ll be hosting the first Piano Flow event of the year with a showing set to start at 5pm. Spend the evening skiing or snowshoeing on snowy, candlelit trails while award-winning pianist Paula Dreyer serenades you with her beautiful instrumentals. The Nordic Cafe will be open and serving hot food and beverages during the event. If you haven’t already, be sure to snag a last-minute ticket before the limited seating fills up! Check out our website for more information or buy tickets here: https://pauladreyer.com/tickets \n\nCommon Corridor Info: \n\nThe NEW Uphill + Common Corridor Pass Policy is in effect. The Common Corridor is still free! However, a more robust liability waiver and pass is required for access. The good news is that you only need to complete the waiver and pick up a pass once, and with that you will be set for the entire season! Visit our website for more info and complete the online waiver and policy agreement BEFORE arriving at the mountain. Upon arrival, check in at the Nordic Lodge or Guest Services to pick up your pass and armband."
+  "report_text": "Friday, December 18th 7:30 a.m.\n\nXC Skiers have no fear - it's still snowing up here! Although, with a particularly capricious bent in Mother Nature's weather presentation today, our suggestion is to fuel up, gear up, and head up! While we're currently enjoying light snow under low-hanging clouds, there is a potential to switch over to a wintery mix sometime today (depending on the model you're looking at - today's a weird one!). It's currently a breezy 29* at West Village on its way to a high in the mid-30's. The snow temp is -5*C/23*F and we managed 1\" of fresh snow overnight. The groom turned out relatively consistent even with low coverage in areas. The surface is smooth, fast, and well set with just a bit of topper evident in places. The best skate window will be early/late morning, however, for those looking to classic this morning's mohair test run indicated good glide without any hint of suction. Today's playlist includes refreshed skate cord and classic tracks on all the trails in the Upper (Green/Beginner) network, along with Middle network (Blue/Intermediate) stand-outs Woody's Way (partial loop using PPP and Bob's Bungalow cut throughs for a brief detour via the west end of Easy Back), and Zig-Zag is back in action! We're awaiting more snow in order to open the Lower (Black/Advanced) trail network. We've got eyes on Sunday's storm, and there's every reason to believe Ullr will deliver the goods allowing us to open more terrain ASAP. In the interim, our groom team has been packing and tracking as much of the network as possible in order to prep it for quick turnaround once conditions allow. Please note that early season conditions are present and to ski with caution. \n\nEnjoy an exhilarating and breathtaking hike as you explore the Mt. Bachelor Nordic snow-shoe trail network. Yellow and Orange trails are open and ready, featuring fresh mountain air and spectacular scenery with snow underfoot. Our trail routes are marked and maintained by our trusty trail stewards, and our terrain provides a variety of snowy challenges. From \"easy-peasy\" to \"what a workout\", there's something to appeal to everyone looking for that quintessential winter wonderland experience. The Nordic Center offers daily snow-shoe rentals in sizes to fit the entire family. Tickets are available at the Nordic Center, or on the website (coming soon). Come on up and see us - Adventure awaits!\n\nPiano Flow Announcement \n\nTonight's Piano Flow has been rescheduled to Sunday, December 27th due to a potential for the weather to take an unfortunate turn. The good news is there's still time to purchase tickets for this unique and magical event. Join us SUNDAY, December 27th for our 1st of the season Piano Flow starting at 5pm. Ski or snowshoe candlelit trails under the stars, while award-winning pianist Paula Dreyer serenades you with her beautiful piano music. Enjoy hot drinks and menu specials at the Nordic Cafe, explore the snowy trails, and celebrate this holiday season in style. It’s sure to be an unforgettable night of memories to last a lifetime! Costumes, headlamps, and glow-in-the-dark attire are encouraged. For more details, visit the MTB Nordic Events page, or call the lodge at 541-693-0999.\n\nCommon Corridor Info: \n\nThe Common Corridor opens for the season today, and the NEW Uphill + Common Corridor Pass Policy is in effect. Here is what you need to know: the Common Corridor is still free to use! However, a more robust liability waiver and pass is required. The good news is that you only need to complete the waiver and pass pickup once, then you are set for the entire season! Visit our website for more info and complete the required online waiver and policy agreement BEFORE arriving at the mountain."
  },
  "alerts": [],
  "lifts": [
   {
    "name": "Chipmunk Carpet",
-   "status": "closed",
+   "status": "expected",
    "type": "carpet",
    "sector": "FRONTSIDE",
    "hours": "Ski & Ride School ONLY",
@@ -157,7 +157,7 @@
   },
   {
    "name": "Little Pine",
-   "status": "closed",
+   "status": "expected",
    "type": "quad",
    "sector": "FRONTSIDE",
    "hours": "9:00 a.m. - 4:00 p.m.",
@@ -166,7 +166,7 @@
   },
   {
    "name": "Pine Marten",
-   "status": "closed",
+   "status": "on_hold",
    "type": "quad",
    "sector": "FRONTSIDE",
    "hours": "9:00 a.m. - 4:00 p.m.",
@@ -175,7 +175,7 @@
   },
   {
    "name": "Red Chair",
-   "status": "closed",
+   "status": "expected",
    "type": "triple",
    "sector": "FRONTSIDE",
    "hours": "Select Days Only",
@@ -184,7 +184,7 @@
   },
   {
    "name": "Skyliner Express",
-   "status": "closed",
+   "status": "on_hold",
    "type": "six_person",
    "sector": "FRONTSIDE",
    "hours": "9:00 a.m. - 4:00 p.m.",
@@ -247,7 +247,7 @@
   },
   {
    "name": "Sunrise",
-   "status": "closed",
+   "status": "expected",
    "type": "quad",
    "sector": "EASTSIDE",
    "hours": "9:00 a.m. - 4:00 p.m.",

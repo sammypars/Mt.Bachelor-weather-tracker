@@ -1,20 +1,20 @@
 {
- "fetched_at": "2026-12-18T09:42:44.809Z",
+ "fetched_at": "2026-12-18T16:17:40.532Z",
  "source": "https://www.willamettepass.ski/weather-conditions-webcams/",
  "status_text": null,
  "current": {
-  "temp_f": 36,
+  "temp_f": 35,
   "high_f": 38,
-  "low_f": 34,
+  "low_f": 37,
   "wind": null,
-  "condition": "Rain/Snow Likely",
-  "updated": "December 18, 2026, 1:40 am",
+  "condition": "Rain Likely then Rain",
+  "updated": "December 18, 2026, 8:16 am",
   "provider": "NOAA"
  },
  "forecast": [],
  "snow_report": {
-  "date": "2026-12-17 13:10:00",
-  "date_text": "December 17, 2026 1:10 pm",
+  "date": "2026-12-18 06:09:00",
+  "date_text": "December 18, 2026 6:09 am",
   "unit": "in",
   "overnight": null,
   "new_amount": 0,
@@ -26,8 +26,8 @@
    "month": null,
    "total": 25.1
   },
-  "report_text": "We are officially open for the season at Willamette Pass! It&#8217;s a cloudy start to the day at the Pass with potential for precipitation and a chance of snow moving in later tonight. First chair spins at 9 AM, with top-to-bottom runs off EPA and beginner terrain on Sleepy Hollow. Terrain is limited and may change as we check the mountain each day, so look at our website before you head up. See you on the hill! ❄️",
-  "report_updated": "December 17, 2026 6:15 am"
+  "report_text": "Thank you for an amazing opening day yesterday! Overcast skies stretch across Willamette Pass today, with light snow in the forecast off and on into tonight. Friday is a great day to come get your legs under you on the mountain! First chair off EPA, Twilight, and Sleepy Hollow loads at 9 AM, and our hike-to beginner terrain park is open in the base area too. ❄️ Early-season conditions and open runs can change from day to day. Check our website for the latest before you pack up the car!",
+  "report_updated": "December 18, 2026 6:01 am"
  },
  "alerts": [],
  "lifts": [
@@ -82,7 +82,7 @@
   "open_names": [
    "Duck Soup",
    "Kaleidoscope",
-   "Perserverance",
+   "Perseverance",
    "Sleepy Hollow"
   ],
   "sections": [
