@@ -1,9 +1,9 @@
 {
- "fetched_at": "2026-12-17T18:29:48.525Z",
- "checked_at": "2026-12-18T16:17:40.703Z",
+ "fetched_at": "2026-12-18T21:10:09.647Z",
+ "checked_at": "2026-12-18T21:10:09.648Z",
  "source": "http://powdrforecasts.weebly.com/mt-bachelor.html",
- "pdf_url": "http://powdrforecasts.weebly.com/uploads/1/2/9/3/12933500/mtb121726.pdf",
- "issued": "2026-12-17",
+ "pdf_url": "http://powdrforecasts.weebly.com/uploads/1/2/9/3/12933500/mtb121826.pdf",
+ "issued": "2026-12-18",
  "images": [
   "http://powdrforecasts.weebly.com/uploads/1/2/9/3/12933500/screen-shot-2026-12-18-at-4-48-43-am_orig.png"
  ],
@@ -14,146 +14,11 @@
    {
     "title": "Day-1 Forecast 6,300 FT",
     "elevation_ft": 6300,
-    "date": "Thursday, December 17, 2026",
-    "rows": [
-     {
-      "time": "6:00 AM",
-      "temp_f": 25,
-      "wet_bulb_f": 95,
-      "rh_pct": null,
-      "tstorm_risk": null,
-      "precip_amount": null,
-      "precip_chance": null,
-      "lifted_index": null,
-      "wind_dir": "5",
-      "wind_sus_mph": null,
-      "wind_gust_mph": null,
-      "sky": null
-     },
-     {
-      "time": "9:00 AM",
-      "temp_f": 26,
-      "wet_bulb_f": 80,
-      "rh_pct": null,
-      "tstorm_risk": null,
-      "precip_amount": null,
-      "precip_chance": null,
-      "lifted_index": null,
-      "wind_dir": "7",
-      "wind_sus_mph": null,
-      "wind_gust_mph": null,
-      "sky": "Ptly cldy"
-     },
-     {
-      "time": "12:00 PM",
-      "temp_f": 26,
-      "wet_bulb_f": 50,
-      "rh_pct": null,
-      "tstorm_risk": null,
-      "precip_amount": null,
-      "precip_chance": null,
-      "lifted_index": null,
-      "wind_dir": "8",
-      "wind_sus_mph": null,
-      "wind_gust_mph": null,
-      "sky": "Ptly cldy"
-     },
-     {
-      "time": "3:00 PM",
-      "temp_f": 28,
-      "wet_bulb_f": 50,
-      "rh_pct": null,
-      "tstorm_risk": null,
-      "precip_amount": null,
-      "precip_chance": null,
-      "lifted_index": null,
-      "wind_dir": "10",
-      "wind_sus_mph": null,
-      "wind_gust_mph": null,
-      "sky": "Ptly cldy"
-     },
-     {
-      "time": "6:00 PM",
-      "temp_f": 28,
-      "wet_bulb_f": 75,
-      "rh_pct": null,
-      "tstorm_risk": null,
-      "precip_amount": null,
-      "precip_chance": null,
-      "lifted_index": null,
-      "wind_dir": "10",
-      "wind_sus_mph": null,
-      "wind_gust_mph": null,
-      "sky": null
-     },
-     {
-      "time": "9:00 PM",
-      "temp_f": 27,
-      "wet_bulb_f": 90,
-      "rh_pct": null,
-      "tstorm_risk": null,
-      "precip_amount": null,
-      "precip_chance": null,
-      "lifted_index": null,
-      "wind_dir": "10",
-      "wind_sus_mph": null,
-      "wind_gust_mph": null,
-      "sky": null
-     },
-     {
-      "time": "12:00 AM",
-      "temp_f": 26,
-      "wet_bulb_f": 95,
-      "rh_pct": null,
-      "tstorm_risk": null,
-      "precip_amount": "Tr/ Tr",
-      "precip_chance": "20% 3,500",
-      "lifted_index": null,
-      "wind_dir": "10",
-      "wind_sus_mph": null,
-      "wind_gust_mph": null,
-      "sky": "Cloudy"
-     },
-     {
-      "time": "3:00 AM",
-      "temp_f": 26,
-      "wet_bulb_f": 95,
-      "rh_pct": null,
-      "tstorm_risk": "Tr/0.01\"",
-      "precip_amount": null,
-      "precip_chance": "50% 5,000",
-      "lifted_index": null,
-      "wind_dir": "8",
-      "wind_sus_mph": null,
-      "wind_gust_mph": null,
-      "sky": "Cloudy"
-     },
-     {
-      "time": "6:00 AM",
-      "temp_f": 26,
-      "wet_bulb_f": 95,
-      "rh_pct": null,
-      "tstorm_risk": ".5\"/0.05\"",
-      "precip_amount": null,
-      "precip_chance": "60% 6,000",
-      "lifted_index": null,
-      "wind_dir": "8",
-      "wind_sus_mph": null,
-      "wind_gust_mph": null,
-      "sky": "Cloudy"
-     }
-    ],
-    "liquid_total": "<0.10\"",
-    "snow_total": "Tr-1\""
-   },
-   {
-    "title": "Day-2 Forecast 6,300 FT",
-    "elevation_ft": 6300,
     "date": "Friday, December 18, 2026",
     "rows": [
      {
       "time": "6:00 AM",
-      "temp_f": 26,
+      "temp_f": 28,
       "wet_bulb_f": 95,
       "rh_pct": null,
       "tstorm_risk": null,
@@ -167,12 +32,12 @@
      },
      {
       "time": "9:00 AM",
-      "temp_f": 24,
+      "temp_f": 30,
       "wet_bulb_f": 95,
       "rh_pct": null,
-      "tstorm_risk": "Tr/0.05\"",
+      "tstorm_risk": ".5\"/0.05\"",
       "precip_amount": null,
-      "precip_chance": "60% 6,500",
+      "precip_chance": "60% 6,300",
       "lifted_index": null,
       "wind_dir": "12",
       "wind_sus_mph": null,
@@ -181,7 +46,7 @@
      },
      {
       "time": "12:00 PM",
-      "temp_f": 30,
+      "temp_f": 33,
       "wet_bulb_f": 90,
       "rh_pct": null,
       "tstorm_risk": null,
@@ -195,7 +60,7 @@
      },
      {
       "time": "3:00 PM",
-      "temp_f": 32,
+      "temp_f": 34,
       "wet_bulb_f": 90,
       "rh_pct": null,
       "tstorm_risk": null,
@@ -209,12 +74,12 @@
      },
      {
       "time": "6:00 PM",
-      "temp_f": 29,
+      "temp_f": 33,
       "wet_bulb_f": 90,
       "rh_pct": null,
       "tstorm_risk": null,
       "precip_amount": "0.02\"",
-      "precip_chance": "70% 6,500",
+      "precip_chance": "70% 6,400",
       "lifted_index": null,
       "wind_dir": "15",
       "wind_sus_mph": null,
@@ -223,12 +88,12 @@
      },
      {
       "time": "9:00 PM",
-      "temp_f": 27,
+      "temp_f": 30,
       "wet_bulb_f": 90,
       "rh_pct": null,
-      "tstorm_risk": null,
-      "precip_amount": "0.05\"",
-      "precip_chance": "70% 6,500",
+      "tstorm_risk": ".5\"/0.05\"",
+      "precip_amount": null,
+      "precip_chance": "70% 6,000",
       "lifted_index": null,
       "wind_dir": "15",
       "wind_sus_mph": null,
@@ -237,12 +102,12 @@
      },
      {
       "time": "12:00 AM",
-      "temp_f": 26,
+      "temp_f": 30,
       "wet_bulb_f": 95,
       "rh_pct": null,
-      "tstorm_risk": null,
-      "precip_amount": "0.05\"",
-      "precip_chance": "70% 6,500",
+      "tstorm_risk": ".5\"/0.05\"",
+      "precip_amount": null,
+      "precip_chance": "70% 5,500",
       "lifted_index": null,
       "wind_dir": "17",
       "wind_sus_mph": null,
@@ -251,12 +116,12 @@
      },
      {
       "time": "3:00 AM",
-      "temp_f": 25,
+      "temp_f": 29,
       "wet_bulb_f": 95,
       "rh_pct": null,
-      "tstorm_risk": null,
-      "precip_amount": "0.05\"",
-      "precip_chance": "60% 6,500",
+      "tstorm_risk": ".5\"/0.05\"",
+      "precip_amount": null,
+      "precip_chance": "60% 5,500",
       "lifted_index": null,
       "wind_dir": "17",
       "wind_sus_mph": null,
@@ -265,12 +130,12 @@
      },
      {
       "time": "6:00 AM",
-      "temp_f": 25,
+      "temp_f": 28,
       "wet_bulb_f": 95,
       "rh_pct": null,
-      "tstorm_risk": null,
-      "precip_amount": "0.05\"",
-      "precip_chance": "60% 6,500",
+      "tstorm_risk": "1\"/0.10\"",
+      "precip_amount": null,
+      "precip_chance": "60% 5,700",
       "lifted_index": null,
       "wind_dir": "17",
       "wind_sus_mph": null,
@@ -278,8 +143,143 @@
       "sky": "Cloudy"
      }
     ],
-    "liquid_total": "0.35\"",
-    "snow_total": null
+    "liquid_total": "0.40\"",
+    "snow_total": "3\""
+   },
+   {
+    "title": "Day-2 Forecast 6,300 FT",
+    "elevation_ft": 6300,
+    "date": "Saturday, December 19, 2026",
+    "rows": [
+     {
+      "time": "6:00 AM",
+      "temp_f": 28,
+      "wet_bulb_f": 95,
+      "rh_pct": null,
+      "tstorm_risk": null,
+      "precip_amount": null,
+      "precip_chance": null,
+      "lifted_index": null,
+      "wind_dir": "8",
+      "wind_sus_mph": null,
+      "wind_gust_mph": null,
+      "sky": "Cloudy"
+     },
+     {
+      "time": "9:00 AM",
+      "temp_f": 30,
+      "wet_bulb_f": 95,
+      "rh_pct": null,
+      "tstorm_risk": "1\"/0.10\"",
+      "precip_amount": null,
+      "precip_chance": "60% 5,700",
+      "lifted_index": null,
+      "wind_dir": "12",
+      "wind_sus_mph": null,
+      "wind_gust_mph": null,
+      "sky": "Cloudy"
+     },
+     {
+      "time": "12:00 PM",
+      "temp_f": 31,
+      "wet_bulb_f": 90,
+      "rh_pct": null,
+      "tstorm_risk": "1\"/0.10\"",
+      "precip_amount": null,
+      "precip_chance": "70% 6,000",
+      "lifted_index": null,
+      "wind_dir": "15",
+      "wind_sus_mph": null,
+      "wind_gust_mph": null,
+      "sky": "Cloudy"
+     },
+     {
+      "time": "3:00 PM",
+      "temp_f": 33,
+      "wet_bulb_f": 90,
+      "rh_pct": null,
+      "tstorm_risk": null,
+      "precip_amount": "0.03\"",
+      "precip_chance": "70% 6,200",
+      "lifted_index": null,
+      "wind_dir": "15",
+      "wind_sus_mph": null,
+      "wind_gust_mph": null,
+      "sky": "Cloudy"
+     },
+     {
+      "time": "6:00 PM",
+      "temp_f": 33,
+      "wet_bulb_f": 90,
+      "rh_pct": null,
+      "tstorm_risk": null,
+      "precip_amount": "0.02\"",
+      "precip_chance": "70% 6,300",
+      "lifted_index": null,
+      "wind_dir": "15",
+      "wind_sus_mph": null,
+      "wind_gust_mph": null,
+      "sky": "Cloudy"
+     },
+     {
+      "time": "9:00 PM",
+      "temp_f": 31,
+      "wet_bulb_f": 90,
+      "rh_pct": null,
+      "tstorm_risk": ".5\"/0.05\"",
+      "precip_amount": null,
+      "precip_chance": "70% 6,200",
+      "lifted_index": null,
+      "wind_dir": "15",
+      "wind_sus_mph": null,
+      "wind_gust_mph": null,
+      "sky": "Cloudy"
+     },
+     {
+      "time": "12:00 AM",
+      "temp_f": 29,
+      "wet_bulb_f": 95,
+      "rh_pct": null,
+      "tstorm_risk": ".5\"/0.05\"",
+      "precip_amount": null,
+      "precip_chance": "70% 6,000",
+      "lifted_index": null,
+      "wind_dir": "17",
+      "wind_sus_mph": null,
+      "wind_gust_mph": null,
+      "sky": "Cloudy"
+     },
+     {
+      "time": "3:00 AM",
+      "temp_f": 28,
+      "wet_bulb_f": 95,
+      "rh_pct": null,
+      "tstorm_risk": ".5\"/0.05\"",
+      "precip_amount": null,
+      "precip_chance": "60% 4,800",
+      "lifted_index": null,
+      "wind_dir": "17",
+      "wind_sus_mph": null,
+      "wind_gust_mph": null,
+      "sky": "Cloudy"
+     },
+     {
+      "time": "6:00 AM",
+      "temp_f": 28,
+      "wet_bulb_f": 95,
+      "rh_pct": null,
+      "tstorm_risk": ".5\"/0.05\"",
+      "precip_amount": null,
+      "precip_chance": "60% 4,200",
+      "lifted_index": null,
+      "wind_dir": "17",
+      "wind_sus_mph": null,
+      "wind_gust_mph": null,
+      "sky": "Cloudy"
+     }
+    ],
+    "liquid_total": "0.45\"",
+    "snow_total": "4\""
    }
   ]
  },
@@ -289,78 +289,6 @@
    {
     "title": "Day-1 Forecast 7,800 FT",
     "elevation_ft": 7800,
-    "date": "Thursday, December 17, 2026",
-    "rows": [
-     {
-      "time": "6:00 AM",
-      "wind_dir": "80",
-      "wind_sus_mph": null,
-      "wind_gust_mph": null,
-      "sky": "SW 15 25 Mstly cldy"
-     },
-     {
-      "time": "9:00 AM",
-      "wind_dir": "65",
-      "wind_sus_mph": null,
-      "wind_gust_mph": null,
-      "sky": "SW 15 25 Ptly cldy"
-     },
-     {
-      "time": "12:00 PM",
-      "wind_dir": "40",
-      "wind_sus_mph": null,
-      "wind_gust_mph": null,
-      "sky": "SW 17 30 Ptly cldy"
-     },
-     {
-      "time": "3:00 PM",
-      "wind_dir": "40",
-      "wind_sus_mph": null,
-      "wind_gust_mph": null,
-      "sky": "W 20 35 Ptly cldy"
-     },
-     {
-      "time": "6:00 PM",
-      "wind_dir": "75",
-      "wind_sus_mph": null,
-      "wind_gust_mph": null,
-      "sky": "W 25 40 Mstly cldy"
-     },
-     {
-      "time": "9:00 PM",
-      "wind_dir": "85",
-      "wind_sus_mph": null,
-      "wind_gust_mph": null,
-      "sky": "W 30 45 Mstly cldy"
-     },
-     {
-      "time": "12:00 AM",
-      "wind_dir": "95 s-shwr",
-      "wind_sus_mph": null,
-      "wind_gust_mph": 203500,
-      "sky": "W 30 45 Cloudy"
-     },
-     {
-      "time": "3:00 AM",
-      "wind_dir": "95 s-shwr",
-      "wind_sus_mph": 0.01,
-      "wind_gust_mph": 304000,
-      "sky": "W 35 55 Cloudy"
-     },
-     {
-      "time": "6:00 AM",
-      "wind_dir": "95 s-shwr",
-      "wind_sus_mph": null,
-      "wind_gust_mph": 304500,
-      "sky": "W 35 55 Cloudy"
-     }
-    ],
-    "liquid_total": null,
-    "snow_total": null
-   },
-   {
-    "title": "Day-2 Forecast 7,800 FT",
-    "elevation_ft": 7800,
     "date": "Friday, December 18, 2026",
     "rows": [
      {
@@ -368,14 +296,14 @@
       "wind_dir": "95",
       "wind_sus_mph": null,
       "wind_gust_mph": null,
-      "sky": "SW 35 55 Cloudy"
+      "sky": "SW 30 45 Cloudy"
      },
      {
       "time": "9:00 AM",
-      "wind_dir": "95 s-shwrs",
+      "wind_dir": "95 snow",
       "wind_sus_mph": null,
       "wind_gust_mph": 606500,
-      "sky": "SW 40 65 Cloudy"
+      "sky": "SW 35 55 Cloudy"
      },
      {
       "time": "12:00 PM",
@@ -429,6 +357,78 @@
     ],
     "liquid_total": "0.35\"",
     "snow_total": "3\""
+   },
+   {
+    "title": "Day-2 Forecast 7,800 FT",
+    "elevation_ft": 7800,
+    "date": "Saturday, December 19, 2026",
+    "rows": [
+     {
+      "time": "6:00 AM",
+      "wind_dir": "95",
+      "wind_sus_mph": null,
+      "wind_gust_mph": null,
+      "sky": "W 45 85 Cloudy"
+     },
+     {
+      "time": "9:00 AM",
+      "wind_dir": "95 snow",
+      "wind_sus_mph": 10.1,
+      "wind_gust_mph": 605700,
+      "sky": "W 50 85 Cloudy"
+     },
+     {
+      "time": "12:00 PM",
+      "wind_dir": "95 snow",
+      "wind_sus_mph": 10.1,
+      "wind_gust_mph": 706000,
+      "sky": "W 50 85 Cloudy"
+     },
+     {
+      "time": "3:00 PM",
+      "wind_dir": "95 snow",
+      "wind_sus_mph": 0.03,
+      "wind_gust_mph": 706200,
+      "sky": "W 50 85 Cloudy"
+     },
+     {
+      "time": "6:00 PM",
+      "wind_dir": "95 snow",
+      "wind_sus_mph": 0.02,
+      "wind_gust_mph": 706300,
+      "sky": "W 50 80 Cloudy"
+     },
+     {
+      "time": "9:00 PM",
+      "wind_dir": "95 snow",
+      "wind_sus_mph": null,
+      "wind_gust_mph": 706200,
+      "sky": "W 45 75 Cloudy"
+     },
+     {
+      "time": "12:00 AM",
+      "wind_dir": "95 snow",
+      "wind_sus_mph": null,
+      "wind_gust_mph": 706000,
+      "sky": "W 35 60 Cloudy"
+     },
+     {
+      "time": "3:00 AM",
+      "wind_dir": "95 snow",
+      "wind_sus_mph": null,
+      "wind_gust_mph": 604800,
+      "sky": "W 40 65 Cloudy"
+     },
+     {
+      "time": "6:00 AM",
+      "wind_dir": "95 snow",
+      "wind_sus_mph": null,
+      "wind_gust_mph": 604200,
+      "sky": "W 45 70 Cloudy"
+     }
+    ],
+    "liquid_total": "0.45\"",
+    "snow_total": "4\""
    }
   ]
  },
@@ -436,26 +436,26 @@
   "title": "Extended Outlook 6,300FT",
   "days": [
    {
-    "day": "Sat 12/19",
-    "min_temp_f": 32,
-    "max_temp_f": 36
-   },
-   {
     "day": "Sun 12/20",
-    "min_temp_f": 27,
-    "max_temp_f": 31
+    "min_temp_f": 29,
+    "max_temp_f": 32
    },
    {
     "day": "Mon 12/21",
-    "min_temp_f": 7,
+    "min_temp_f": 10,
     "max_temp_f": 19
    },
    {
     "day": "Tue 12/22",
-    "min_temp_f": 7,
-    "max_temp_f": 20
+    "min_temp_f": 9,
+    "max_temp_f": 21
+   },
+   {
+    "day": "Wed 12/23",
+    "min_temp_f": 10,
+    "max_temp_f": 27
    }
   ]
  },
- "discussion": "70% 80% 60% 0% r/s > snow snow snow None 1.10\" 1.00\" 0.25\" 0.00 2- 4\" late 8- 12\" 3- 5\" None 6500> 4800 4800> 800 1,000 through Monday. The"
+ "discussion": "80% 80% 0% 0% snow snow None None 0.80\" 0.65\" 0.00 0.00 6- 10\" 5- 8\" None None 4400> 500 1,000"
 }
