@@ -1,12 +1,20 @@
 {
- "fetched_at": "2026-12-18T02:23:41.923Z",
+ "fetched_at": "2026-12-18T09:42:44.809Z",
  "source": "https://www.willamettepass.ski/weather-conditions-webcams/",
  "status_text": null,
- "current": null,
+ "current": {
+  "temp_f": 36,
+  "high_f": 38,
+  "low_f": 34,
+  "wind": null,
+  "condition": "Rain/Snow Likely",
+  "updated": "December 18, 2026, 1:40 am",
+  "provider": "NOAA"
+ },
  "forecast": [],
  "snow_report": {
-  "date": null,
-  "date_text": null,
+  "date": "2026-12-17 13:10:00",
+  "date_text": "December 17, 2026 1:10 pm",
   "unit": "in",
   "overnight": null,
   "new_amount": 0,
@@ -19,7 +27,7 @@
    "total": 25.1
   },
   "report_text": "We are officially open for the season at Willamette Pass! It&#8217;s a cloudy start to the day at the Pass with potential for precipitation and a chance of snow moving in later tonight. First chair spins at 9 AM, with top-to-bottom runs off EPA and beginner terrain on Sleepy Hollow. Terrain is limited and may change as we check the mountain each day, so look at our website before you head up. See you on the hill! ❄️",
-  "report_updated": null
+  "report_updated": "December 17, 2026 6:15 am"
  },
  "alerts": [],
  "lifts": [
