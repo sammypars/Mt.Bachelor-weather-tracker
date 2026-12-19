@@ -1,20 +1,20 @@
 {
- "fetched_at": "2026-12-19T13:16:52.577Z",
+ "fetched_at": "2026-12-19T17:42:58.484Z",
  "source": "https://www.willamettepass.ski/weather-conditions-webcams/",
  "status_text": null,
  "current": {
-  "temp_f": 40,
+  "temp_f": 41,
   "high_f": 39,
-  "low_f": 35,
+  "low_f": 36,
   "wind": null,
-  "condition": "Rain/Snow",
-  "updated": "December 19, 2026, 5:16 am",
+  "condition": "Rain",
+  "updated": "December 19, 2026, 9:40 am",
   "provider": "NOAA"
  },
  "forecast": [],
  "snow_report": {
-  "date": "2026-12-18 21:34:00",
-  "date_text": "December 18, 2026 9:34 pm",
+  "date": "2026-12-19 06:10:00",
+  "date_text": "December 19, 2026 6:10 am",
   "unit": "in",
   "overnight": null,
   "new_amount": 0,
@@ -22,12 +22,12 @@
   "computed": {
    "24_hour": 0,
    "48_hour": 0,
-   "7_day": 13,
+   "7_day": 0,
    "month": null,
    "total": 25.1
   },
-  "report_text": "Thank you for an amazing opening day yesterday! Overcast skies stretch across Willamette Pass today, with light snow in the forecast off and on into tonight. Friday is a great day to come get your legs under you on the mountain! First chair off EPA, Twilight, and Sleepy Hollow loads at 9 AM, and our hike-to beginner terrain park is open in the base area too. ❄️ Early-season conditions and open runs can change from day to day. Check our website for the latest before you pack up the car!",
-  "report_updated": "December 18, 2026 6:01 am"
+  "report_text": "It&#8217;s going to be on the wetter side at Willamette Pass today, so if you&#8217;re heading up, be sure to wear your waterproof layers! Our first weekend of the season is here, and lifts start loading at 9 AM with runs off EPA, Twilight, Sleepy Hollow (skiers&#8217; left side open), and the Magic Carpet. Please note that EPA is black diamond, advanced terrain only today (Upper Kaleidoscope, Eagle&#8217;s Flight, and Lower Perseverance; Big Corner option is closed), and off Twilight, Upper Duck Soup and Peakaboo are open while Lower Duck Soup is closed at the Peakaboo turn. Check what trails are open over on our trails report! Remember, early-season terrain can change quickly. Please ski and ride with caution and check the website often for the most up-to-date information. Don&#8217;t forget, we&#8217;ve got a special guest on the mountain this weekend! Today and tomorrow, Santa will be on the mountain shredding with guests and spreading holiday cheer, so bring the family up and say hello!",
+  "report_updated": "December 19, 2026 6:22 am"
  },
  "alerts": [],
  "lifts": [
@@ -77,20 +77,21 @@
  "trails": {
   "total": 30,
   "winter_total": 30,
-  "winter_open": 5,
+  "winter_open": 6,
   "groomed": 4,
   "open_names": [
    "Peakaboo",
    "Duck Soup",
    "Kaleidoscope",
    "Perseverance",
+   "Eagle&#8217;s Flight",
    "Sleepy Hollow"
   ],
   "sections": [
    {
     "name": "Frontside",
     "access": "The Magic Carpet (Conveyor), Sleepy Hollow, Twilight, Eagle Peak Accelerator",
-    "meta": "4/21 Trails Open • Hours: 9am-4pm"
+    "meta": "5/21 Trails Open • Hours: 9am-4pm"
    },
    {
     "name": "Backside",
