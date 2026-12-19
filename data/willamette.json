@@ -1,20 +1,20 @@
 {
- "fetched_at": "2026-12-19T17:42:58.484Z",
+ "fetched_at": "2026-12-19T21:24:31.588Z",
  "source": "https://www.willamettepass.ski/weather-conditions-webcams/",
  "status_text": null,
  "current": {
-  "temp_f": 41,
+  "temp_f": 44,
   "high_f": 39,
   "low_f": 36,
   "wind": null,
-  "condition": "Rain",
-  "updated": "December 19, 2026, 9:40 am",
+  "condition": "Rain/Snow",
+  "updated": "December 19, 2026, 1:22 pm",
   "provider": "NOAA"
  },
  "forecast": [],
  "snow_report": {
-  "date": "2026-12-19 06:10:00",
-  "date_text": "December 19, 2026 6:10 am",
+  "date": "2026-12-19 10:35:00",
+  "date_text": "December 19, 2026 10:35 am",
   "unit": "in",
   "overnight": null,
   "new_amount": 0,
@@ -33,7 +33,7 @@
  "lifts": [
   {
    "name": "Magic Carpet (Conveyor)",
-   "status": "open",
+   "status": "closed",
    "type": "Magic Carpet",
    "season": "winter",
    "hours": "9am-4pm"
@@ -90,7 +90,7 @@
   "sections": [
    {
     "name": "Frontside",
-    "access": "The Magic Carpet (Conveyor), Sleepy Hollow, Twilight, Eagle Peak Accelerator",
+    "access": "Sleepy Hollow, Twilight, Eagle Peak Accelerator",
     "meta": "5/21 Trails Open • Hours: 9am-4pm"
    },
    {
