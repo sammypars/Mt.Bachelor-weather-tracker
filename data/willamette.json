@@ -1,14 +1,14 @@
 {
- "fetched_at": "2026-12-19T21:24:31.588Z",
+ "fetched_at": "2026-12-20T01:01:50.042Z",
  "source": "https://www.willamettepass.ski/weather-conditions-webcams/",
  "status_text": null,
  "current": {
-  "temp_f": 44,
+  "temp_f": 43,
   "high_f": 39,
   "low_f": 36,
   "wind": null,
   "condition": "Rain/Snow",
-  "updated": "December 19, 2026, 1:22 pm",
+  "updated": "December 19, 2026, 5:01 pm",
   "provider": "NOAA"
  },
  "forecast": [],
