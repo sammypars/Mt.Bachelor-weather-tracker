@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-20T22:28:14.787Z",
+ "fetched_at": "2026-12-21T02:12:19.213Z",
  "source": "https://www.coavalanche.org/",
  "zones": [
   {
@@ -17,14 +17,14 @@
   {
    "name": "Newberry",
    "center": "Central Oregon Avalanche Center",
-   "danger": "low",
-   "danger_level": 1,
-   "travel_advice": "Generally safe avalanche conditions. Watch for unstable snow on isolated terrain features.",
-   "start_date": "2026-12-20T02:00:00",
-   "end_date": "2026-12-21T02:00:00",
+   "danger": "no rating",
+   "danger_level": -1,
+   "travel_advice": "Watch for signs of unstable snow such as recent avalanches, cracking in the snow, and audible collapsing. Avoid traveling on or under similar slopes.",
+   "start_date": null,
+   "end_date": null,
    "off_season": false,
    "link": "https://coavalanche.org/pages/forecasts/#/newberry",
-   "color": "#55b64f"
+   "color": "#888888"
   }
  ]
 }
