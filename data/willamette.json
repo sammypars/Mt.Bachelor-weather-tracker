@@ -1,33 +1,33 @@
 {
- "fetched_at": "2026-12-21T09:00:01.563Z",
+ "fetched_at": "2026-12-21T19:03:37.991Z",
  "source": "https://www.willamettepass.ski/weather-conditions-webcams/",
  "status_text": null,
  "current": {
-  "temp_f": 24,
+  "temp_f": 26,
   "high_f": 22,
-  "low_f": 19,
+  "low_f": 21,
   "wind": null,
-  "condition": "Heavy Snow and Blowing Snow",
-  "updated": "December 21, 2026, 12:58 am",
+  "condition": "Snow",
+  "updated": "December 21, 2026, 11:01 am",
   "provider": "NOAA"
  },
  "forecast": [],
  "snow_report": {
-  "date": "2026-12-20 06:07:00",
-  "date_text": "December 20, 2026 6:07 am",
+  "date": "2026-12-21 10:29:00",
+  "date_text": "December 21, 2026 10:29 am",
   "unit": "in",
   "overnight": null,
-  "new_amount": 0,
-  "base_depth": 5,
+  "new_amount": 12,
+  "base_depth": 14,
   "computed": {
-   "24_hour": 0,
-   "48_hour": 0,
-   "7_day": 0,
+   "24_hour": 12,
+   "48_hour": 12,
+   "7_day": 12,
    "month": null,
-   "total": 25.1
+   "total": 37.1
   },
-  "report_text": "A chance of rain lingers through the morning at Willamette Pass, so if you&#8217;re heading up, make sure you&#8217;re wearing your waterproof layers. Our eyes are set on the next few days, because the beginning of a potential winter storm is set to arrive late this afternoon! ❄️ Until then, only EPA (black diamond, expert terrain only) and Sleepy Hollow are open, along with the hike-to beginner terrain park in the base area. Things could change quickly on the mountain in the coming days, so check back here for the most up-to-date lift and trail status as the snow begins to fall.",
-  "report_updated": "December 20, 2026 6:09 am"
+  "report_text": "Hello winter ❄️ It&#8217;s snowing hard at Willamette Pass this morning, and the overnight storm dropped 12&#8243; of new snow! We plan to start today with open trails on Twilight, EPA, and Sleepy Hollow. Which trails can be opened and groomed is still to be determined due to high overnight winds blowing down several trees at several locations across the slopes, though anything we groom will have fresh snow on top. Our teams will be clearing trees throughout the day and assessing runs through the morning based on snow depth and debris clearing. Please travel safely to the mountain this morning, and once you get here, ski and ride with caution and stay aware of your surroundings, as mountain ops will be actively working on the mountain and deep early-season snow could be hiding obstacles underneath. Check our snow report and trail report before you head up and throughout the day for the latest info.",
+  "report_updated": "December 21, 2026 5:55 am"
  },
  "alerts": [],
  "lifts": [
@@ -47,14 +47,14 @@
   },
   {
    "name": "Midway",
-   "status": "closed",
+   "status": "open as needed",
    "type": "3 Person",
    "season": "winter",
    "hours": "9am-4pm"
   },
   {
    "name": "Twilight",
-   "status": "closed",
+   "status": "open",
    "type": "3 Person",
    "season": "winter",
    "hours": "9am-4pm"
@@ -77,19 +77,31 @@
  "trails": {
   "total": 30,
   "winter_total": 30,
-  "winter_open": 4,
-  "groomed": 3,
+  "winter_open": 16,
+  "groomed": 7,
   "open_names": [
+   "Chaser",
+   "Peakaboo",
+   "Sally&#8217;s Way",
+   "Duck Soup",
+   "By George",
+   "Upper Rosary Run",
+   "Rosary Run",
    "Kaleidoscope",
    "Perseverance",
+   "Swoosh",
+   "West Rough Cut",
+   "Rough Cut",
+   "Timburr Glades",
    "Eagle&#8217;s Flight",
+   "Good Time Charlie",
    "Sleepy Hollow"
   ],
   "sections": [
    {
     "name": "Frontside",
     "access": "Sleepy Hollow, Twilight, Eagle Peak Accelerator",
-    "meta": "3/21 Trails Open • Hours: 9am-4pm"
+    "meta": "15/21 Trails Open • Hours: 9am-4pm"
    },
    {
     "name": "Backside",
