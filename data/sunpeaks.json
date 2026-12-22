@@ -1,12 +1,12 @@
 {
- "fetched_at": "2026-12-22T01:29:50.101Z",
+ "fetched_at": "2026-12-22T08:59:43.113Z",
  "source": "https://www.sunpeaksresort.com/ski-ride/weather-conditions-cams/weather-snow-report",
  "current": {
   "today": "Mainly cloudy with periods of light snow."
  },
  "forecast": [
   {
-   "date": "2026-12-21",
+   "date": "2026-12-28",
    "temperature_high": 9,
    "temperature_low": 0,
    "description_short": "Mainly cloudy with periods of light snow.",
@@ -43,15 +43,15 @@
  ],
  "discussion": "SYNOPSIS\n\nMainly cloudy skies and light flurries are forecast for today as a trough extending from a deep low over southern Alberta gradually weakens in place. A ridge builds in overnight, but the increase in stability it brings will help trap lower cloud near the surface so mainly cloudy conditions will continue through most of Tuesday, although the alpine may see the odd sunny break in the afternoon. Gusty northwest winds in the Alpine today will diminish overnight, with only light west to north-westerlies on Tuesday.\n\nEXTENDED OUTLOOK\n\nWednesday to Friday: Wednesday will start crisp and quite cold, with clouds thickening and winds increasing through the day as a trough approaches from the BC coast. Snow may begin in the afternoon, with light snowfall expected overnight and continuing through Thursday. Southerly winds will strengthen Wednesday and remain brisk Thursday, ushering milder air into the area. On Friday, a westerly flow aloft will carry a few weak troughs across the region, bringing mainly cloudy skies and the chance of flurries. Temperatures will remain relatively mild.",
  "snow_report": {
-  "date": "2026-12-21 18:16:00",
-  "date_text": "December 21st at 6:16pm",
+  "date": "2026-12-22 01:46:00",
+  "date_text": "December 22nd at 1:46am",
   "unit": "in",
   "overnight": 0,
   "new_amount": 0,
   "base_depth": 35.8,
-  "base_mid": 31.5,
+  "base_mid": 31.1,
   "computed": {
-   "24_hour": 2,
+   "24_hour": 1.6,
    "48_hour": 2.8,
    "7_day": 7.5,
    "month": null,
@@ -87,7 +87,7 @@
   },
   {
    "name": "Lower Carpet",
-   "status": "open",
+   "status": "closed",
    "season": "winter",
    "hours": "9:00am to 7:00pm"
   },
@@ -123,13 +123,13 @@
   },
   {
    "name": "Upper Carpet",
-   "status": "open",
+   "status": "closed",
    "season": "winter",
    "hours": "9:00am to 7:00pm"
   },
   {
    "name": "Village Platter",
-   "status": "open",
+   "status": "closed",
    "season": "winter",
    "hours": "8:15am to 7:00pm"
   },
@@ -223,13 +223,6 @@
  "stations": {
   "top-of-the-world": [
    {
-    "t": "2026-12-21T02:12:18.512Z",
-    "temp_f": 10,
-    "wind_avg_mph": 11,
-    "wind_dir": 45,
-    "wind_max_mph": null
-   },
-   {
     "t": "2026-12-21T09:00:01.806Z",
     "temp_f": 7,
     "wind_avg_mph": 15,
@@ -249,13 +242,16 @@
     "wind_avg_mph": 22,
     "wind_dir": 315,
     "wind_max_mph": null
+   },
+   {
+    "t": "2026-12-22T08:59:43.113Z",
+    "temp_f": 1,
+    "wind_avg_mph": 17,
+    "wind_dir": 315,
+    "wind_max_mph": null
    }
   ],
   "mid-mountain": [
-   {
-    "t": "2026-12-21T02:12:18.512Z",
-    "temp_f": 12
-   },
    {
     "t": "2026-12-21T09:00:01.806Z",
     "temp_f": 10
@@ -267,13 +263,13 @@
    {
     "t": "2026-12-22T01:29:50.101Z",
     "temp_f": 5
+   },
+   {
+    "t": "2026-12-22T08:59:43.113Z",
+    "temp_f": 5
    }
   ],
   "top-of-morrisey": [
-   {
-    "t": "2026-12-21T02:12:18.512Z",
-    "temp_f": 12
-   },
    {
     "t": "2026-12-21T09:00:01.806Z",
     "temp_f": 9
@@ -285,13 +281,13 @@
    {
     "t": "2026-12-22T01:29:50.101Z",
     "temp_f": 5
+   },
+   {
+    "t": "2026-12-22T08:59:43.113Z",
+    "temp_f": 3
    }
   ],
   "valley": [
-   {
-    "t": "2026-12-21T02:12:18.512Z",
-    "temp_f": 21
-   },
    {
     "t": "2026-12-21T09:00:01.806Z",
     "temp_f": 18
@@ -303,15 +299,13 @@
    {
     "t": "2026-12-22T01:29:50.101Z",
     "temp_f": 14
+   },
+   {
+    "t": "2026-12-22T08:59:43.113Z",
+    "temp_f": 12
    }
   ],
   "sunburst-express-tower-18": [
-   {
-    "t": "2026-12-21T02:12:18.512Z",
-    "wind_avg_mph": 4,
-    "wind_dir": 337.5,
-    "wind_max_mph": null
-   },
    {
     "t": "2026-12-21T09:00:01.806Z",
     "wind_avg_mph": 3,
@@ -329,15 +323,15 @@
     "wind_avg_mph": 2,
     "wind_dir": 315,
     "wind_max_mph": null
+   },
+   {
+    "t": "2026-12-22T08:59:43.113Z",
+    "wind_avg_mph": 1,
+    "wind_dir": 45,
+    "wind_max_mph": null
    }
   ],
   "morrisey-express-tower-10": [
-   {
-    "t": "2026-12-21T02:12:18.512Z",
-    "wind_avg_mph": 2,
-    "wind_dir": 270,
-    "wind_max_mph": null
-   },
    {
     "t": "2026-12-21T09:00:01.806Z",
     "wind_avg_mph": 4,
@@ -354,6 +348,12 @@
     "t": "2026-12-22T01:29:50.101Z",
     "wind_avg_mph": 1,
     "wind_dir": 180,
+    "wind_max_mph": null
+   },
+   {
+    "t": "2026-12-22T08:59:43.113Z",
+    "wind_avg_mph": 3,
+    "wind_dir": 112.5,
     "wind_max_mph": null
    }
   ]

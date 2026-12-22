@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-22T01:29:50.268Z",
+ "fetched_at": "2026-12-22T08:59:43.477Z",
  "source": "https://www.coavalanche.org/",
  "zones": [
   {
@@ -8,8 +8,8 @@
    "danger": "considerable",
    "danger_level": 3,
    "travel_advice": "Dangerous avalanche conditions. Careful snowpack evaluation, cautious route-finding and conservative decision-making essential.",
-   "start_date": "2026-12-21T03:00:00",
-   "end_date": "2026-12-22T03:00:00",
+   "start_date": "2026-12-22T05:30:00",
+   "end_date": "2026-12-23T05:00:00",
    "off_season": false,
    "link": "https://coavalanche.org/pages/forecasts/#/central-cascades",
    "color": "#ff9933"
