@@ -1,20 +1,20 @@
 {
- "fetched_at": "2026-12-22T16:51:44.303Z",
+ "fetched_at": "2026-12-22T22:01:47.008Z",
  "source": "https://www.willamettepass.ski/weather-conditions-webcams/",
  "status_text": null,
  "current": {
-  "temp_f": 23,
+  "temp_f": 34,
   "high_f": 25,
-  "low_f": 17,
+  "low_f": 18,
   "wind": null,
-  "condition": "Chance Snow",
-  "updated": "December 22, 2026, 8:49 am",
+  "condition": "Mostly Cloudy",
+  "updated": "December 22, 2026, 2:01 pm",
   "provider": "NOAA"
  },
  "forecast": [],
  "snow_report": {
-  "date": "2026-12-22 05:15:00",
-  "date_text": "December 22, 2026 5:15 am",
+  "date": "2026-12-22 12:48:00",
+  "date_text": "December 22, 2026 12:48 pm",
   "unit": "in",
   "overnight": null,
   "new_amount": 10,
@@ -33,7 +33,7 @@
  "lifts": [
   {
    "name": "Magic Carpet (Conveyor)",
-   "status": "closed",
+   "status": "open",
    "type": "Magic Carpet",
    "season": "winter",
    "hours": "9am-4pm"
@@ -47,14 +47,14 @@
   },
   {
    "name": "Midway",
-   "status": "open as needed",
+   "status": "open",
    "type": "3 Person",
    "season": "winter",
    "hours": "9am-4pm"
   },
   {
    "name": "Twilight",
-   "status": "open",
+   "status": "closed",
    "type": "3 Person",
    "season": "winter",
    "hours": "9am-4pm"
@@ -77,7 +77,7 @@
  "trails": {
   "total": 30,
   "winter_total": 30,
-  "winter_open": 16,
+  "winter_open": 18,
   "groomed": 9,
   "open_names": [
    "Chaser",
@@ -95,13 +95,15 @@
    "Timburr Glades",
    "Eagle&#8217;s Flight",
    "Good Time Charlie",
+   "High Lead",
+   "Timburr",
    "Sleepy Hollow"
   ],
   "sections": [
    {
     "name": "Frontside",
     "access": "Sleepy Hollow, Twilight, Eagle Peak Accelerator",
-    "meta": "15/21 Trails Open • Hours: 9am-4pm"
+    "meta": "17/21 Trails Open • Hours: 9am-4pm"
    },
    {
     "name": "Backside",
