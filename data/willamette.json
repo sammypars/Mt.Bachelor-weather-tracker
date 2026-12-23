@@ -1,33 +1,33 @@
 {
- "fetched_at": "2026-12-23T10:12:47.159Z",
+ "fetched_at": "2026-12-23T17:24:21.607Z",
  "source": "https://www.willamettepass.ski/weather-conditions-webcams/",
  "status_text": null,
  "current": {
-  "temp_f": 21,
+  "temp_f": 20,
   "high_f": 33,
-  "low_f": 18,
+  "low_f": 30,
   "wind": null,
   "condition": "Mostly Cloudy",
-  "updated": "December 23, 2026, 2:10 am",
+  "updated": "December 23, 2026, 9:22 am",
   "provider": "NOAA"
  },
  "forecast": [],
  "snow_report": {
-  "date": "2026-12-22 12:48:00",
-  "date_text": "December 22, 2026 12:48 pm",
+  "date": "2026-12-23 06:18:00",
+  "date_text": "December 23, 2026 6:18 am",
   "unit": "in",
   "overnight": null,
-  "new_amount": 10,
-  "base_depth": 14,
+  "new_amount": 0,
+  "base_depth": 24,
   "computed": {
-   "24_hour": 10,
-   "48_hour": 22,
+   "24_hour": 0,
+   "48_hour": 10,
    "7_day": 22,
    "month": null,
    "total": 47.1
   },
-  "report_text": "Overnight brought 10&#8243; of new snow to Willamette Pass! That brings our 48-hour total to 22&#8243; of fresh snow! Cloudy skies hang over the mountain today, and we will see some light snowfall continue throughout Tuesday. ⛷️ We&#8217;re starting the day spinning Twilight, EPA, and Sleepy Hollow, but keep your eyes on our snow report and trail report for the most up-to-date information on what&#8217;s open as the day progresses. The stoke is high at Willamette Pass today, hope to see all of you up here enjoying the new snow!",
-  "report_updated": "December 22, 2026 5:36 am"
+  "report_text": "Sunshine and a few clouds are in the forecast over Willamette Pass today, with a chance of snow returning later tonight. ⛷️ Big news: Peak 2 opens today with limited terrain! Our team will continue assessing the mountain throughout the day, so be sure to check the trail report for the most up-to-date information as the day progresses. Peak 2 will likely open later than the rest of our lifts while our mountain ops team gets it ready, so we appreciate your patience. Please ski and ride with caution on the backside. We&#8217;re spinning Eagle Peak Accelerator (EPA), Midway, Peak 2, Sleepy Hollow, and the Magic Carpet today. See you on the mountain!",
+  "report_updated": "December 23, 2026 5:57 am"
  },
  "alerts": [],
  "lifts": [
@@ -78,7 +78,7 @@
   "total": 30,
   "winter_total": 30,
   "winter_open": 18,
-  "groomed": 9,
+  "groomed": 11,
   "open_names": [
    "Chaser",
    "Peakaboo",
