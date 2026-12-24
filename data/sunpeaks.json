@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-24T18:49:12.014Z",
+ "fetched_at": "2026-12-24T23:29:47.328Z",
  "source": "https://www.sunpeaksresort.com/ski-ride/weather-conditions-cams/weather-snow-report",
  "current": {
   "today": "Periods of snow easing to scattered flurries in the afternoon. Amounts 2 to 4cm."
@@ -43,17 +43,17 @@
  ],
  "discussion": "SYNOPSIS\n\nA weakening front approaching from the west will continue to bring periods of light snow to the resort and gusty south to southeast winds to the alpine this morning. Snowfall will ease to scattered flurries, while winds gradually diminish this afternoon as the front moves through. Tonight and Friday, a westerly flow aloft will carry a couple of weak troughs across the region, bringing mainly cloudy skies and a chance of flurries. Winds will ease tonight before gusty southerlies return on Friday. Milder temperatures are on the way, with alpine temperatures climbing to near minus 6°C and village temperatures rising to near minus 2°C on both Christmas Eve and Christmas Day.\n\nEXTENDED OUTLOOK\n\nSaturday to Monday: Saturday should feature increasing clouds and stronger winds ahead of a strong system approaching from the southwest. A few flurries are likely through the day, although accumulations will be minimal under a subsident flow. Sunday and Monday look dry with lighter winds and intervals of sun and cloud. Relatively mild temperatures will continue with highs in the minus 6 to minus 4 range on the slopes, and freezing levels remaining just below village level each afternoon.",
  "snow_report": {
-  "date": "2026-12-24 11:37:00",
-  "date_text": "December 24th at 11:37am",
+  "date": "2026-12-24 15:33:00",
+  "date_text": "December 24th at 3:33pm",
   "unit": "in",
-  "overnight": 1.6,
-  "new_amount": 1.6,
-  "base_depth": 35.8,
-  "base_mid": 32.3,
+  "overnight": 2.4,
+  "new_amount": 2.4,
+  "base_depth": 36.6,
+  "base_mid": 33.1,
   "computed": {
-   "24_hour": 1.6,
-   "48_hour": 1.6,
-   "7_day": 7.1,
+   "24_hour": 2.4,
+   "48_hour": 2.4,
+   "7_day": 6.7,
    "month": null,
    "total": null
   },
@@ -63,25 +63,25 @@
  "lifts": [
   {
    "name": "Burfield",
-   "status": "open",
+   "status": "closed",
    "season": "winter",
    "hours": "9:30am to 4:00pm"
   },
   {
    "name": "Crystal",
-   "status": "open",
+   "status": "closed",
    "season": "winter",
    "hours": "9:30am to 4:00pm"
   },
   {
    "name": "Elevation",
-   "status": "open",
+   "status": "closed",
    "season": "winter",
    "hours": "9:30am to 4:00pm"
   },
   {
    "name": "Learning Zone Carpet",
-   "status": "open",
+   "status": "closed",
    "season": "winter",
    "hours": "9:00am to 4:00pm"
   },
@@ -93,31 +93,31 @@
   },
   {
    "name": "Morrisey Express",
-   "status": "open",
+   "status": "closed",
    "season": "winter",
    "hours": "9:00am to 4:00pm"
   },
   {
    "name": "Morrisey Platter",
-   "status": "open",
+   "status": "closed",
    "season": "winter",
    "hours": "8:45am to 4:00pm"
   },
   {
    "name": "Orient",
-   "status": "open",
+   "status": "closed",
    "season": "winter",
    "hours": "8:45am to 4:00pm"
   },
   {
    "name": "Sunburst Express",
-   "status": "open",
+   "status": "closed",
    "season": "winter",
    "hours": "9:30am to 4:00pm"
   },
   {
    "name": "Sundance Express",
-   "status": "open",
+   "status": "closed",
    "season": "winter",
    "hours": "9:00am to 4:15pm"
   },
@@ -135,7 +135,7 @@
   },
   {
    "name": "West Bowl Express",
-   "status": "open",
+   "status": "closed",
    "season": "winter",
    "hours": "10:00am to 3:45pm"
   }
@@ -143,7 +143,7 @@
  "trails": {
   "total": 157,
   "winter_total": 157,
-  "winter_open": 79,
+  "winter_open": 81,
   "groomed": 33,
   "open_names": [
    "Burfield Outrun",
@@ -153,6 +153,7 @@
    "Alley",
    "Ausfahrt",
    "Back In Time",
+   "Blazer",
    "Blue Line",
    "Carpe Diem",
    "Cruiser Upper",
@@ -189,6 +190,7 @@
    "Back Door",
    "Black Line",
    "Bluff",
+   "Broadway",
    "Cariboo",
    "Chief",
    "Crystal Bowl",
@@ -238,13 +240,6 @@
  "stations": {
   "top-of-the-world": [
    {
-    "t": "2026-12-23T23:02:51.023Z",
-    "temp_f": 14,
-    "wind_avg_mph": 14,
-    "wind_dir": 180,
-    "wind_max_mph": null
-   },
-   {
     "t": "2026-12-24T03:20:25.027Z",
     "temp_f": 10,
     "wind_avg_mph": 9,
@@ -264,13 +259,16 @@
     "wind_avg_mph": 4,
     "wind_dir": 180,
     "wind_max_mph": null
+   },
+   {
+    "t": "2026-12-24T23:29:47.328Z",
+    "temp_f": 21,
+    "wind_avg_mph": 3,
+    "wind_dir": 225,
+    "wind_max_mph": null
    }
   ],
   "mid-mountain": [
-   {
-    "t": "2026-12-23T23:02:51.023Z",
-    "temp_f": 14
-   },
    {
     "t": "2026-12-24T03:20:25.027Z",
     "temp_f": 12
@@ -282,13 +280,13 @@
    {
     "t": "2026-12-24T18:49:12.014Z",
     "temp_f": 19
+   },
+   {
+    "t": "2026-12-24T23:29:47.328Z",
+    "temp_f": 21
    }
   ],
   "top-of-morrisey": [
-   {
-    "t": "2026-12-23T23:02:51.023Z",
-    "temp_f": 10
-   },
    {
     "t": "2026-12-24T03:20:25.027Z",
     "temp_f": 9
@@ -300,13 +298,13 @@
    {
     "t": "2026-12-24T18:49:12.014Z",
     "temp_f": 18
+   },
+   {
+    "t": "2026-12-24T23:29:47.328Z",
+    "temp_f": 21
    }
   ],
   "valley": [
-   {
-    "t": "2026-12-23T23:02:51.023Z",
-    "temp_f": 14
-   },
    {
     "t": "2026-12-24T03:20:25.027Z",
     "temp_f": 16
@@ -318,15 +316,13 @@
    {
     "t": "2026-12-24T18:49:12.014Z",
     "temp_f": 23
+   },
+   {
+    "t": "2026-12-24T23:29:47.328Z",
+    "temp_f": 25
    }
   ],
   "sunburst-express-tower-18": [
-   {
-    "t": "2026-12-23T23:02:51.023Z",
-    "wind_avg_mph": 1,
-    "wind_dir": 202.5,
-    "wind_max_mph": null
-   },
    {
     "t": "2026-12-24T03:20:25.027Z",
     "wind_avg_mph": 2,
@@ -344,15 +340,15 @@
     "wind_avg_mph": 1,
     "wind_dir": 157.5,
     "wind_max_mph": null
+   },
+   {
+    "t": "2026-12-24T23:29:47.328Z",
+    "wind_avg_mph": 3,
+    "wind_dir": 270,
+    "wind_max_mph": null
    }
   ],
   "morrisey-express-tower-10": [
-   {
-    "t": "2026-12-23T23:02:51.023Z",
-    "wind_avg_mph": 3,
-    "wind_dir": 22.5,
-    "wind_max_mph": null
-   },
    {
     "t": "2026-12-24T03:20:25.027Z",
     "wind_avg_mph": 2,
@@ -369,6 +365,12 @@
     "t": "2026-12-24T18:49:12.014Z",
     "wind_avg_mph": 0,
     "wind_dir": 67.5,
+    "wind_max_mph": null
+   },
+   {
+    "t": "2026-12-24T23:29:47.328Z",
+    "wind_avg_mph": 0,
+    "wind_dir": 112.5,
     "wind_max_mph": null
    }
   ]
