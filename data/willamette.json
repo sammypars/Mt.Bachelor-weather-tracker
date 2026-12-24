@@ -1,33 +1,33 @@
 {
- "fetched_at": "2026-12-24T11:34:11.492Z",
+ "fetched_at": "2026-12-24T18:49:11.833Z",
  "source": "https://www.willamettepass.ski/weather-conditions-webcams/",
  "status_text": null,
  "current": {
-  "temp_f": 28,
+  "temp_f": 31,
   "high_f": 36,
-  "low_f": 29,
+  "low_f": 26,
   "wind": null,
-  "condition": "Chance Snow",
-  "updated": "December 24, 2026, 3:31 am",
+  "condition": "Breezy. Snow Likely then Snow",
+  "updated": "December 24, 2026, 10:46 am",
   "provider": "NOAA"
  },
  "forecast": [],
  "snow_report": {
-  "date": "2026-12-23 12:02:00",
-  "date_text": "December 23, 2026 12:02 pm",
+  "date": "2026-12-24 05:53:00",
+  "date_text": "December 24, 2026 5:53 am",
   "unit": "in",
   "overnight": null,
   "new_amount": 0,
   "base_depth": 24,
   "computed": {
    "24_hour": 0,
-   "48_hour": 10,
+   "48_hour": 0,
    "7_day": 22,
    "month": null,
    "total": 47.1
   },
-  "report_text": "Sunshine and a few clouds are in the forecast over Willamette Pass today, with a chance of snow returning later tonight. ⛷️ Big news: Peak 2 opens today with limited terrain! Our team will continue assessing the mountain throughout the day, so be sure to check the trail report for the most up-to-date information as the day progresses. Peak 2 will likely open later than the rest of our lifts while our mountain ops team gets it ready, so we appreciate your patience. Please ski and ride with caution on the backside. We&#8217;re spinning Eagle Peak Accelerator (EPA), Midway, Peak 2, Sleepy Hollow, and the Magic Carpet today. See you on the mountain!",
-  "report_updated": "December 23, 2026 5:57 am"
+  "report_text": "Snow is in the forecast all day at Willamette Pass this Christmas Eve, with more likely into tonight. ⛷️ Peak 2 is officially open, we&#8217;ve picked up 22&#8243; over the past seven days, and it&#8217;s a GREAT time to come up and ride all the fresh snow we&#8217;ve gotten this week! EPA, Twilight, Peak 2, and Sleepy Hollow are turning today, so check our snow report and trail report for the latest on which runs are open. Happy holidays from all of us at Willamette Pass! ❄️",
+  "report_updated": "December 24, 2026 5:53 am"
  },
  "alerts": [],
  "lifts": [
@@ -77,8 +77,8 @@
  "trails": {
   "total": 30,
   "winter_total": 30,
-  "winter_open": 25,
-  "groomed": 14,
+  "winter_open": 26,
+  "groomed": 15,
   "open_names": [
    "Chaser",
    "Peakaboo",
