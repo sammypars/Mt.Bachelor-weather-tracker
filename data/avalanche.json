@@ -1,18 +1,18 @@
 {
- "fetched_at": "2026-12-24T23:29:47.661Z",
+ "fetched_at": "2026-12-25T06:10:58.751Z",
  "source": "https://www.coavalanche.org/",
  "zones": [
   {
    "name": "Central Cascades",
    "center": "Central Oregon Avalanche Center",
-   "danger": "considerable",
-   "danger_level": 3,
-   "travel_advice": "Dangerous avalanche conditions. Careful snowpack evaluation, cautious route-finding and conservative decision-making essential.",
-   "start_date": "2026-12-24T04:00:00",
-   "end_date": "2026-12-25T04:00:00",
+   "danger": "moderate",
+   "danger_level": 2,
+   "travel_advice": "Heightened avalanche conditions on specific terrain features. Evaluate snow and terrain carefully; identify features of concern.",
+   "start_date": "2026-12-25T05:34:00",
+   "end_date": "2026-12-26T05:00:00",
    "off_season": false,
    "link": "https://coavalanche.org/pages/forecasts/#/central-cascades",
-   "color": "#ff9933"
+   "color": "#f4e500"
   },
   {
    "name": "Newberry",
