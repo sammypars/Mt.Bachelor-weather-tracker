@@ -1,33 +1,33 @@
 {
- "fetched_at": "2026-12-26T05:59:33.733Z",
+ "fetched_at": "2026-12-26T13:14:27.502Z",
  "source": "https://www.willamettepass.ski/weather-conditions-webcams/",
  "status_text": null,
  "current": {
   "temp_f": 29,
   "high_f": 32,
-  "low_f": 26,
+  "low_f": 29,
   "wind": null,
-  "condition": "Mostly Cloudy then Chance Snow and Breezy",
-  "updated": "December 25, 2026, 9:58 pm",
+  "condition": "Snow and Breezy",
+  "updated": "December 26, 2026, 5:13 am",
   "provider": "NOAA"
  },
  "forecast": [],
  "snow_report": {
-  "date": "2026-12-25 06:43:00",
-  "date_text": "December 25, 2026 6:43 am",
+  "date": "2026-12-26 05:12:00",
+  "date_text": "December 26, 2026 5:12 am",
   "unit": "in",
   "overnight": null,
-  "new_amount": 2.5,
+  "new_amount": 1,
   "base_depth": 24,
   "computed": {
-   "24_hour": 2.5,
-   "48_hour": 0,
-   "7_day": 24.5,
+   "24_hour": 1,
+   "48_hour": 2.5,
+   "7_day": 25.5,
    "month": null,
-   "total": 49.6
+   "total": 50.6
   },
-  "report_text": "Merry Christmas and happy holidays, everyone! We hope you have a great Christmas morning, and we hope to see you up here later to break in all of the new gear you got from Santa! The Pass picked up 2.5&#8243; of fresh snow overnight. Snow will continue this morning before partly sunny skies take over later, with another possible round of snow returning late tonight. ❄️ EPA, Twilight, Peak 2, and Sleepy Hollow are turning today, so check our snow report and trail report for the latest on which runs are open. Have a wonderful day on the mountain! ⛷️ Friendly reminder: holiday blackout dates are in effect on select passes. Visit our Season Passes page to check your pass dates. If you still want to ski during a blackout day, remember that select passes include discounted lift tickets you can use for yourself!",
-  "report_updated": "December 25, 2026 12:04 pm"
+  "report_text": "It&#8217;s looking like it&#8217;s going to be a snowy Saturday at Willamette Pass! Saturday morning brings 1&#8243; of fresh snow to Willamette Pass, with more forecasted to fall throughout the day and into tonight. ⛷️ It&#8217;s going to be a great day on the mountain! EPA, Twilight, Peak 2, and Sleepy Hollow are turning, and our snow report and trail report have the latest on which runs are open. Hope to see you all out here for some turns in the new snow!",
+  "report_updated": "December 26, 2026 5:12 am"
  },
  "alerts": [],
  "lifts": [
