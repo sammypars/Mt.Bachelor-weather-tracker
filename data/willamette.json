@@ -1,14 +1,14 @@
 {
- "fetched_at": "2026-12-25T19:53:27.903Z",
+ "fetched_at": "2026-12-26T00:05:39.907Z",
  "source": "https://www.willamettepass.ski/weather-conditions-webcams/",
  "status_text": null,
  "current": {
-  "temp_f": 36,
-  "high_f": 33,
+  "temp_f": 33,
+  "high_f": 32,
   "low_f": 26,
   "wind": null,
-  "condition": "Decreasing Clouds",
-  "updated": "December 25, 2026, 11:52 am",
+  "condition": "Mostly Cloudy then Chance Snow and Breezy",
+  "updated": "December 25, 2026, 4:04 pm",
   "provider": "NOAA"
  },
  "forecast": [],
@@ -26,8 +26,8 @@
    "month": null,
    "total": 49.6
   },
-  "report_text": "Merry Christmas and happy holidays, everyone! We hope you have a great Christmas morning, and we hope to see you up here later to break in all of the new gear you got from Santa! The Pass picked up 2.5&#8243; of fresh snow overnight. Snow will continue this morning before partly sunny skies take over later, with another possible round of snow returning late tonight. ❄️ EPA, Twilight, Peak 2, and Sleepy Hollow are turning today, so check our snow report and trail report for the latest on which runs are open. Have a wonderful day on the mountain! ⛷️",
-  "report_updated": "December 25, 2026 6:43 am"
+  "report_text": "Merry Christmas and happy holidays, everyone! We hope you have a great Christmas morning, and we hope to see you up here later to break in all of the new gear you got from Santa! The Pass picked up 2.5&#8243; of fresh snow overnight. Snow will continue this morning before partly sunny skies take over later, with another possible round of snow returning late tonight. ❄️ EPA, Twilight, Peak 2, and Sleepy Hollow are turning today, so check our snow report and trail report for the latest on which runs are open. Have a wonderful day on the mountain! ⛷️ Friendly reminder: holiday blackout dates are in effect on select passes. Visit our Season Passes page to check your pass dates. If you still want to ski during a blackout day, remember that select passes include discounted lift tickets you can use for yourself!",
+  "report_updated": "December 25, 2026 12:04 pm"
  },
  "alerts": [],
  "lifts": [
