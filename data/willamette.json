@@ -1,20 +1,20 @@
 {
- "fetched_at": "2026-12-26T13:14:27.502Z",
+ "fetched_at": "2026-12-26T18:10:56.528Z",
  "source": "https://www.willamettepass.ski/weather-conditions-webcams/",
  "status_text": null,
  "current": {
-  "temp_f": 29,
-  "high_f": 32,
-  "low_f": 29,
+  "temp_f": 31,
+  "high_f": 33,
+  "low_f": 23,
   "wind": null,
-  "condition": "Snow and Breezy",
-  "updated": "December 26, 2026, 5:13 am",
+  "condition": "Snow",
+  "updated": "December 26, 2026, 10:10 am",
   "provider": "NOAA"
  },
  "forecast": [],
  "snow_report": {
-  "date": "2026-12-26 05:12:00",
-  "date_text": "December 26, 2026 5:12 am",
+  "date": "2026-12-26 07:16:00",
+  "date_text": "December 26, 2026 7:16 am",
   "unit": "in",
   "overnight": null,
   "new_amount": 1,
@@ -26,8 +26,8 @@
    "month": null,
    "total": 50.6
   },
-  "report_text": "It&#8217;s looking like it&#8217;s going to be a snowy Saturday at Willamette Pass! Saturday morning brings 1&#8243; of fresh snow to Willamette Pass, with more forecasted to fall throughout the day and into tonight. ⛷️ It&#8217;s going to be a great day on the mountain! EPA, Twilight, Peak 2, and Sleepy Hollow are turning, and our snow report and trail report have the latest on which runs are open. Hope to see you all out here for some turns in the new snow!",
-  "report_updated": "December 26, 2026 5:12 am"
+  "report_text": "It&#8217;s looking like it&#8217;s going to be a snowy Saturday at Willamette Pass! Saturday morning brings 1&#8243; of fresh snow to Willamette Pass, with more forecasted to fall throughout the day and into tonight. ⛷️ It&#8217;s going to be a great day on the mountain! EPA, Twilight, Peak 2, Midway, and Sleepy Hollow are turning, and our snow report and trail report have the latest on which runs are open. Hope to see you all out here for some turns in the new snow!",
+  "report_updated": "December 26, 2026 7:16 am"
  },
  "alerts": [],
  "lifts": [
@@ -47,7 +47,7 @@
   },
   {
    "name": "Midway",
-   "status": "closed",
+   "status": "open",
    "type": "3 Person",
    "season": "winter",
    "hours": "9am-4pm"
