@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-26T18:10:56.751Z",
+ "fetched_at": "2026-12-26T21:55:33.071Z",
  "source": "https://www.sunpeaksresort.com/ski-ride/weather-conditions-cams/weather-snow-report",
  "current": {
   "today": "Cloudy with a period of light snow around midday. Accumulations 1 to 3 cm. Windy."
@@ -43,17 +43,17 @@
  ],
  "discussion": "SYNOPSIS\n\nCloud cover will thicken, and southeast winds will strengthen ahead of a strong low-pressure system tracking northward along the BC coast today. The system may bring a period of light snow to the resort around midday, although accumulations are expected to be minimal as a strong, subsident southwesterly flow develops aloft later this afternoon. This flow will persist through tonight and Sunday, bringing mainly cloudy skies but generally dry conditions. Temperatures will remain relatively mild throughout the weekend.\n\nEXTENDED OUTLOOK\n\nMonday to Wednesday: A succession of Pacific storms tracking northeastward along the BC coast will maintain a mostly subsident southwesterly flow aloft over the resort throughout the period. Conditions will remain generally dry, with intervals of sun and cloud and only the occasional band of flurries accompanying passing systems. Light to occasionally moderate south to southeast winds will keep temperatures relatively mild, with alpine highs ranging from -5°C to -3°C and freezing levels hovering near village elevation each afternoon.",
  "snow_report": {
-  "date": "2026-12-26 11:02:00",
-  "date_text": "December 26th at 11:02am",
+  "date": "2026-12-26 14:47:00",
+  "date_text": "December 26th at 2:47pm",
   "unit": "in",
-  "overnight": 0,
-  "new_amount": 0,
-  "base_depth": 35.4,
-  "base_mid": 32.3,
+  "overnight": 0.4,
+  "new_amount": 0.4,
+  "base_depth": 35,
+  "base_mid": 33.1,
   "computed": {
-   "24_hour": 0,
-   "48_hour": 0.8,
-   "7_day": 5.1,
+   "24_hour": 0.4,
+   "48_hour": 0.4,
+   "7_day": 5.5,
    "month": null,
    "total": null
   },
@@ -244,13 +244,6 @@
  "stations": {
   "top-of-the-world": [
    {
-    "t": "2026-12-25T19:53:28.057Z",
-    "temp_f": 19,
-    "wind_avg_mph": 8,
-    "wind_dir": 180,
-    "wind_max_mph": null
-   },
-   {
     "t": "2026-12-26T00:05:40.086Z",
     "temp_f": 19,
     "wind_avg_mph": 4,
@@ -277,13 +270,16 @@
     "wind_avg_mph": 25,
     "wind_dir": 135,
     "wind_max_mph": null
+   },
+   {
+    "t": "2026-12-26T21:55:33.071Z",
+    "temp_f": 19,
+    "wind_avg_mph": 15,
+    "wind_dir": 157.5,
+    "wind_max_mph": null
    }
   ],
   "mid-mountain": [
-   {
-    "t": "2026-12-25T19:53:28.057Z",
-    "temp_f": 21
-   },
    {
     "t": "2026-12-26T00:05:40.086Z",
     "temp_f": 21
@@ -299,13 +295,13 @@
    {
     "t": "2026-12-26T18:10:56.751Z",
     "temp_f": 19
+   },
+   {
+    "t": "2026-12-26T21:55:33.071Z",
+    "temp_f": 21
    }
   ],
   "top-of-morrisey": [
-   {
-    "t": "2026-12-25T19:53:28.057Z",
-    "temp_f": 25
-   },
    {
     "t": "2026-12-26T00:05:40.086Z",
     "temp_f": 21
@@ -321,13 +317,13 @@
    {
     "t": "2026-12-26T18:10:56.751Z",
     "temp_f": 18
+   },
+   {
+    "t": "2026-12-26T21:55:33.071Z",
+    "temp_f": 25
    }
   ],
   "valley": [
-   {
-    "t": "2026-12-25T19:53:28.057Z",
-    "temp_f": 28
-   },
    {
     "t": "2026-12-26T00:05:40.086Z",
     "temp_f": 28
@@ -343,15 +339,13 @@
    {
     "t": "2026-12-26T18:10:56.751Z",
     "temp_f": 27
+   },
+   {
+    "t": "2026-12-26T21:55:33.071Z",
+    "temp_f": 30
    }
   ],
   "sunburst-express-tower-18": [
-   {
-    "t": "2026-12-25T19:53:28.057Z",
-    "wind_avg_mph": 4,
-    "wind_dir": 157.5,
-    "wind_max_mph": null
-   },
    {
     "t": "2026-12-26T00:05:40.086Z",
     "wind_avg_mph": 2,
@@ -375,15 +369,15 @@
     "wind_avg_mph": 14,
     "wind_dir": 157.5,
     "wind_max_mph": null
+   },
+   {
+    "t": "2026-12-26T21:55:33.071Z",
+    "wind_avg_mph": 7,
+    "wind_dir": 180,
+    "wind_max_mph": null
    }
   ],
   "morrisey-express-tower-10": [
-   {
-    "t": "2026-12-25T19:53:28.057Z",
-    "wind_avg_mph": 0,
-    "wind_dir": 112.5,
-    "wind_max_mph": null
-   },
    {
     "t": "2026-12-26T00:05:40.086Z",
     "wind_avg_mph": 2,
@@ -405,6 +399,12 @@
    {
     "t": "2026-12-26T18:10:56.751Z",
     "wind_avg_mph": 3,
+    "wind_dir": 22.5,
+    "wind_max_mph": null
+   },
+   {
+    "t": "2026-12-26T21:55:33.071Z",
+    "wind_avg_mph": 1,
     "wind_dir": 22.5,
     "wind_max_mph": null
    }
