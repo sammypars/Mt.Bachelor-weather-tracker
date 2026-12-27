@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-27T16:16:11.602Z",
+ "fetched_at": "2026-12-27T20:46:47.981Z",
  "source": "https://www.sunpeaksresort.com/ski-ride/weather-conditions-cams/weather-snow-report",
  "current": {
   "today": "Mainly cloudy. Breezy in the alpine."
@@ -43,15 +43,15 @@
  ],
  "discussion": "SYNOPSIS\n\nA strong, subsident southwesterly flow aloft between an upper ridge over the Rockies and an upper trough over the eastern Pacific will maintain mainly cloudy conditions today, tonight and Monday. A Pacific storm tracking northward along the BC coast in this flow will spread thicker cloud into the area tonight and early Monday, bringing a chance of flurries and strengthening southeast winds. Temperatures will remain relatively mild throughout the period.\n\nEXTENDED OUTLOOK\n\nTuesday to Thursday: A succession of Pacific storms tracking northward along the BC coast will maintain a predominantly subsident southwesterly flow aloft over the resort throughout the period. Conditions will remain generally dry, with intervals of sun and cloud with only the occasional band of light flurries associated with systems passing well to the west. Light to occasionally moderate south to southeast winds will keep temperatures relatively mild, with alpine highs ranging from minus 5°C to minus 3°C and freezing levels hovering near village elevation each afternoon.",
  "snow_report": {
-  "date": "2026-12-27 09:07:00",
-  "date_text": "December 27th at 9:07am",
+  "date": "2026-12-27 12:52:00",
+  "date_text": "December 27th at 12:52pm",
   "unit": "in",
   "overnight": 0,
   "new_amount": 0,
-  "base_depth": 35,
+  "base_depth": 34.6,
   "base_mid": 32.3,
   "computed": {
-   "24_hour": 0.4,
+   "24_hour": 0,
    "48_hour": 0.4,
    "7_day": 4.7,
    "month": null,
@@ -63,19 +63,19 @@
  "lifts": [
   {
    "name": "Burfield",
-   "status": "closed",
+   "status": "open",
    "season": "winter",
    "hours": "9:30am to 4:00pm"
   },
   {
    "name": "Crystal",
-   "status": "closed",
+   "status": "open",
    "season": "winter",
    "hours": "9:30am to 4:00pm"
   },
   {
    "name": "Elevation",
-   "status": "closed",
+   "status": "open",
    "season": "winter",
    "hours": "9:30am to 4:00pm"
   },
@@ -111,7 +111,7 @@
   },
   {
    "name": "Sunburst Express",
-   "status": "closed",
+   "status": "open",
    "season": "winter",
    "hours": "9:30am to 4:00pm"
   },
@@ -135,7 +135,7 @@
   },
   {
    "name": "West Bowl Express",
-   "status": "closed",
+   "status": "open",
    "season": "winter",
    "hours": "10:00am to 3:45pm"
   }
@@ -143,7 +143,7 @@
  "trails": {
   "total": 157,
   "winter_total": 157,
-  "winter_open": 82,
+  "winter_open": 84,
   "groomed": 40,
   "open_names": [
    "Alley",
@@ -168,6 +168,7 @@
    "Long Draw",
    "Lunch Time",
    "Quick Shot",
+   "Runaway Lane",
    "Saddle Up",
    "Second Growth",
    "Shiner",
@@ -224,6 +225,7 @@
    "Green Door",
    "Kookamungas",
    "Offset",
+   "Terrain Park - Flight School",
    "Chillway Glades",
    "Crystal Glades",
    "Lonesome Fir Glades",
@@ -240,13 +242,6 @@
  },
  "stations": {
   "top-of-the-world": [
-   {
-    "t": "2026-12-26T18:10:56.751Z",
-    "temp_f": 18,
-    "wind_avg_mph": 25,
-    "wind_dir": 135,
-    "wind_max_mph": null
-   },
    {
     "t": "2026-12-26T21:55:33.071Z",
     "temp_f": 19,
@@ -274,13 +269,16 @@
     "wind_avg_mph": 6,
     "wind_dir": 180,
     "wind_max_mph": null
+   },
+   {
+    "t": "2026-12-27T20:46:47.981Z",
+    "temp_f": 21,
+    "wind_avg_mph": 9,
+    "wind_dir": 180,
+    "wind_max_mph": null
    }
   ],
   "mid-mountain": [
-   {
-    "t": "2026-12-26T18:10:56.751Z",
-    "temp_f": 19
-   },
    {
     "t": "2026-12-26T21:55:33.071Z",
     "temp_f": 21
@@ -296,13 +294,13 @@
    {
     "t": "2026-12-27T16:16:11.602Z",
     "temp_f": 19
+   },
+   {
+    "t": "2026-12-27T20:46:47.981Z",
+    "temp_f": 21
    }
   ],
   "top-of-morrisey": [
-   {
-    "t": "2026-12-26T18:10:56.751Z",
-    "temp_f": 18
-   },
    {
     "t": "2026-12-26T21:55:33.071Z",
     "temp_f": 25
@@ -318,13 +316,13 @@
    {
     "t": "2026-12-27T16:16:11.602Z",
     "temp_f": 19
+   },
+   {
+    "t": "2026-12-27T20:46:47.981Z",
+    "temp_f": 25
    }
   ],
   "valley": [
-   {
-    "t": "2026-12-26T18:10:56.751Z",
-    "temp_f": 27
-   },
    {
     "t": "2026-12-26T21:55:33.071Z",
     "temp_f": 30
@@ -340,15 +338,13 @@
    {
     "t": "2026-12-27T16:16:11.602Z",
     "temp_f": 23
+   },
+   {
+    "t": "2026-12-27T20:46:47.981Z",
+    "temp_f": 28
    }
   ],
   "sunburst-express-tower-18": [
-   {
-    "t": "2026-12-26T18:10:56.751Z",
-    "wind_avg_mph": 14,
-    "wind_dir": 157.5,
-    "wind_max_mph": null
-   },
    {
     "t": "2026-12-26T21:55:33.071Z",
     "wind_avg_mph": 7,
@@ -372,15 +368,15 @@
     "wind_avg_mph": 3,
     "wind_dir": 180,
     "wind_max_mph": null
+   },
+   {
+    "t": "2026-12-27T20:46:47.981Z",
+    "wind_avg_mph": 2,
+    "wind_dir": 180,
+    "wind_max_mph": null
    }
   ],
   "morrisey-express-tower-10": [
-   {
-    "t": "2026-12-26T18:10:56.751Z",
-    "wind_avg_mph": 3,
-    "wind_dir": 22.5,
-    "wind_max_mph": null
-   },
    {
     "t": "2026-12-26T21:55:33.071Z",
     "wind_avg_mph": 1,
@@ -401,6 +397,12 @@
    },
    {
     "t": "2026-12-27T16:16:11.602Z",
+    "wind_avg_mph": 1,
+    "wind_dir": 90,
+    "wind_max_mph": null
+   },
+   {
+    "t": "2026-12-27T20:46:47.981Z",
     "wind_avg_mph": 1,
     "wind_dir": 90,
     "wind_max_mph": null

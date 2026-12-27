@@ -1,20 +1,20 @@
 {
- "fetched_at": "2026-12-27T16:16:11.335Z",
+ "fetched_at": "2026-12-27T20:46:47.709Z",
  "source": "https://www.willamettepass.ski/weather-conditions-webcams/",
  "status_text": null,
  "current": {
-  "temp_f": 25,
+  "temp_f": 32,
   "high_f": 33,
   "low_f": 27,
   "wind": null,
-  "condition": "Partly Sunny",
-  "updated": "December 27, 2026, 8:13 am",
+  "condition": "Mostly Cloudy",
+  "updated": "December 27, 2026, 12:46 pm",
   "provider": "NOAA"
  },
  "forecast": [],
  "snow_report": {
-  "date": "2026-12-27 06:13:00",
-  "date_text": "December 27, 2026 6:13 am",
+  "date": "2026-12-27 12:15:00",
+  "date_text": "December 27, 2026 12:15 pm",
   "unit": "in",
   "overnight": null,
   "new_amount": 11,
@@ -40,7 +40,7 @@
   },
   {
    "name": "Sleepy Hollow",
-   "status": "open",
+   "status": "hold",
    "type": "3 Person",
    "season": "winter",
    "hours": "9am-4pm"
