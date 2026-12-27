@@ -1,33 +1,33 @@
 {
- "fetched_at": "2026-12-27T08:54:20.401Z",
+ "fetched_at": "2026-12-27T16:16:11.335Z",
  "source": "https://www.willamettepass.ski/weather-conditions-webcams/",
  "status_text": null,
  "current": {
-  "temp_f": 26,
+  "temp_f": 25,
   "high_f": 33,
-  "low_f": 23,
+  "low_f": 27,
   "wind": null,
-  "condition": "Partly Cloudy",
-  "updated": "December 27, 2026, 12:52 am",
+  "condition": "Partly Sunny",
+  "updated": "December 27, 2026, 8:13 am",
   "provider": "NOAA"
  },
  "forecast": [],
  "snow_report": {
-  "date": "2026-12-26 10:49:00",
-  "date_text": "December 26, 2026 10:49 am",
+  "date": "2026-12-27 06:13:00",
+  "date_text": "December 27, 2026 6:13 am",
   "unit": "in",
   "overnight": null,
-  "new_amount": 1,
-  "base_depth": 24,
+  "new_amount": 11,
+  "base_depth": 30,
   "computed": {
-   "24_hour": 1,
-   "48_hour": 2.5,
-   "7_day": 25.5,
+   "24_hour": 11,
+   "48_hour": 1,
+   "7_day": 36.5,
    "month": null,
-   "total": 50.6
+   "total": 61.6
   },
-  "report_text": "It&#8217;s looking like it&#8217;s going to be a snowy Saturday at Willamette Pass! Saturday morning brings 1&#8243; of fresh snow to Willamette Pass, with more forecasted to fall throughout the day and into tonight. ⛷️ It&#8217;s going to be a great day on the mountain! EPA, Twilight, Peak 2, Midway, and Sleepy Hollow are turning, and our snow report and trail report have the latest on which runs are open. Hope to see you all out here for some turns in the new snow!",
-  "report_updated": "December 26, 2026 7:16 am"
+  "report_text": "It&#8217;s going to be a great day at Willamette Pass! We picked up 11&#8243; of fresh snow at the Pass in the last 24 hours! With partly sunny skies in the forecast today and temps hovering in the low to mid 30s, it should be a beautiful bluebird day on the mountain. ❄️ We&#8217;re spinning EPA, Twilight, Peak 2, Midway, and Sleepy Hollow, so feel free to check our snow report and trail report to see which runs are open before you head up. Layer up and come enjoy your Sunday with us, because we can&#8217;t wait to see you up here!",
+  "report_updated": "December 27, 2026 6:13 am"
  },
  "alerts": [],
  "lifts": [
@@ -78,7 +78,7 @@
   "total": 30,
   "winter_total": 30,
   "winter_open": 27,
-  "groomed": 15,
+  "groomed": 18,
   "open_names": [
    "Chaser",
    "Peakaboo",
