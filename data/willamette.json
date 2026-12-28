@@ -1,33 +1,33 @@
 {
- "fetched_at": "2026-12-28T08:17:32.765Z",
+ "fetched_at": "2026-12-28T20:04:35.135Z",
  "source": "https://www.willamettepass.ski/weather-conditions-webcams/",
  "status_text": null,
  "current": {
-  "temp_f": 30,
+  "temp_f": 40,
   "high_f": 37,
-  "low_f": 27,
+  "low_f": 29,
   "wind": null,
-  "condition": "Mostly Cloudy and Breezy",
-  "updated": "December 28, 2026, 12:16 am",
+  "condition": "Chance Snow",
+  "updated": "December 28, 2026, 12:04 pm",
   "provider": "NOAA"
  },
  "forecast": [],
  "snow_report": {
-  "date": "2026-12-27 14:37:00",
-  "date_text": "December 27, 2026 2:37 pm",
+  "date": "2026-12-28 05:51:00",
+  "date_text": "December 28, 2026 5:51 am",
   "unit": "in",
   "overnight": null,
-  "new_amount": 11,
+  "new_amount": 0,
   "base_depth": 30,
   "computed": {
-   "24_hour": 11,
-   "48_hour": 1,
-   "7_day": 36.5,
+   "24_hour": 0,
+   "48_hour": 11,
+   "7_day": 24.5,
    "month": null,
    "total": 61.6
   },
-  "report_text": "It&#8217;s going to be a great day at Willamette Pass! We picked up 11&#8243; of fresh snow at the Pass in the last 24 hours! With partly sunny skies in the forecast today and temps hovering in the low to mid 30s, it should be a beautiful bluebird day on the mountain. ❄️ We&#8217;re spinning EPA, Twilight, Peak 2, Midway, and Sleepy Hollow, so feel free to check our snow report and trail report to see which runs are open before you head up. Layer up and come enjoy your Sunday with us, because we can&#8217;t wait to see you up here!",
-  "report_updated": "December 27, 2026 6:13 am"
+  "report_text": "Heads up for today: Peak 2 is on a delayed opening while our team clears wind-caused hazards, with no ETA yet. Check our lift status below for the latest updates. It&#8217;s been an amazing few days at Willamette Pass! The snow is slowing down for a moment, but there&#8217;s still plenty of soft snow to be found all over the mountain ❄️ Today looks to be cloudy and mild, with a slight chance of snow later in the day. As always, check our snow report and trail report for what&#8217;s happening on the mountain before you come out. Can&#8217;t wait to see you all here! Passholders, please remember that select season passes have blackout dates all through this week, so be sure to review the blackout dates on your Power Pass before you head up. If your pass has blackout dates and you still want to ride, we encourage you to log in to your account portal to use your discounted tickets that come with your pass! Don&#8217;t forget, there are a few more blackout dates throughout the winter, and now is a great time to plan ahead and purchase your discount tickets for maximum savings!",
+  "report_updated": "December 28, 2026 10:04 am"
  },
  "alerts": [],
  "lifts": [
@@ -68,7 +68,7 @@
   },
   {
    "name": "Peak 2",
-   "status": "open",
+   "status": "hold",
    "type": "3 Person",
    "season": "winter",
    "hours": "9:30am-3:30pm"
