@@ -1,14 +1,14 @@
 {
- "fetched_at": "2026-12-28T20:04:35.135Z",
+ "fetched_at": "2026-12-29T02:59:51.469Z",
  "source": "https://www.willamettepass.ski/weather-conditions-webcams/",
  "status_text": null,
  "current": {
-  "temp_f": 40,
-  "high_f": 37,
+  "temp_f": 33,
+  "high_f": 33,
   "low_f": 29,
   "wind": null,
   "condition": "Chance Snow",
-  "updated": "December 28, 2026, 12:04 pm",
+  "updated": "December 28, 2026, 6:58 pm",
   "provider": "NOAA"
  },
  "forecast": [],
@@ -26,8 +26,8 @@
    "month": null,
    "total": 61.6
   },
-  "report_text": "Heads up for today: Peak 2 is on a delayed opening while our team clears wind-caused hazards, with no ETA yet. Check our lift status below for the latest updates. It&#8217;s been an amazing few days at Willamette Pass! The snow is slowing down for a moment, but there&#8217;s still plenty of soft snow to be found all over the mountain ❄️ Today looks to be cloudy and mild, with a slight chance of snow later in the day. As always, check our snow report and trail report for what&#8217;s happening on the mountain before you come out. Can&#8217;t wait to see you all here! Passholders, please remember that select season passes have blackout dates all through this week, so be sure to review the blackout dates on your Power Pass before you head up. If your pass has blackout dates and you still want to ride, we encourage you to log in to your account portal to use your discounted tickets that come with your pass! Don&#8217;t forget, there are a few more blackout dates throughout the winter, and now is a great time to plan ahead and purchase your discount tickets for maximum savings!",
-  "report_updated": "December 28, 2026 10:04 am"
+  "report_text": "It&#8217;s been an amazing few days at Willamette Pass! The snow is slowing down for a moment, but there&#8217;s still plenty of soft snow to be found all over the mountain ❄️ Today looks to be cloudy and mild, with a slight chance of snow later in the day. As always, check our snow report and trail report for what&#8217;s happening on the mountain before you come out. Can&#8217;t wait to see you all here! Passholders, please remember that select season passes have blackout dates all through this week, so be sure to review the blackout dates on your Power Pass before you head up. If your pass has blackout dates and you still want to ride, we encourage you to log in to your account portal to use your discounted tickets that come with your pass! Don&#8217;t forget, there are a few more blackout dates throughout the winter, and now is a great time to plan ahead and purchase your discount tickets for maximum savings!",
+  "report_updated": "December 28, 2026 1:49 pm"
  },
  "alerts": [],
  "lifts": [
@@ -68,7 +68,7 @@
   },
   {
    "name": "Peak 2",
-   "status": "hold",
+   "status": "open",
    "type": "3 Person",
    "season": "winter",
    "hours": "9:30am-3:30pm"
