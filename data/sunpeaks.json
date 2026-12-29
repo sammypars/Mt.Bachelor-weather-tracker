@@ -1,12 +1,12 @@
 {
- "fetched_at": "2026-12-29T02:59:51.595Z",
+ "fetched_at": "2026-12-29T11:08:35.184Z",
  "source": "https://www.sunpeaksresort.com/ski-ride/weather-conditions-cams/weather-snow-report",
  "current": {
   "today": "Cloudy. Breezy in the alpine."
  },
  "forecast": [
   {
-   "date": "2026-12-28",
+   "date": "2027-01-04",
    "temperature_high": 23,
    "temperature_low": 23,
    "description_short": "Cloudy. Breezy in the alpine.",
@@ -43,17 +43,17 @@
  ],
  "discussion": "SYNOPSIS\n\nA strong, subsident southwesterly flow aloft between an upper ridge over the Prairies and a strong upper trough over the eastern Pacific will keep conditions cloudy and mild over the resort for the next few days. A Pacific storm tracking northward along the BC coast in this flow will spread thicker cloud into the area Tuesday, bringing a chance of flurries. Brisk southeast winds today will ease tonight before picking up again as Tuesday's storm passes by. Temperatures will remain mild throughout the period.\n\nEXTENDED OUTLOOK\n\nWednesday to Friday: A succession of Pacific storms tracking northward along the BC coast will maintain a predominantly subsident southwesterly flow aloft over the resort throughout the period. Conditions will remain generally dry, with only the occasional band of light flurries associated with systems passing well to the west. Light to occasionally moderate south to southeast winds will keep temperatures relatively mild, with alpine highs ranging from minus 5°C to minus 3°C and freezing levels hovering near village elevation each afternoon.",
  "snow_report": {
-  "date": "2026-12-28 19:41:00",
-  "date_text": "December 28th at 7:41pm",
+  "date": "2026-12-29 03:32:00",
+  "date_text": "December 29th at 3:32am",
   "unit": "in",
-  "overnight": 0.4,
-  "new_amount": 0.4,
-  "base_depth": 33.9,
-  "base_mid": 31.5,
+  "overnight": 0.8,
+  "new_amount": 0.8,
+  "base_depth": 34.6,
+  "base_mid": 32.3,
   "computed": {
-   "24_hour": 0,
-   "48_hour": 0,
-   "7_day": 2.8,
+   "24_hour": 0.4,
+   "48_hour": 0.4,
+   "7_day": 3.1,
    "month": null,
    "total": null
   },
@@ -143,23 +143,20 @@
  "trails": {
   "total": 157,
   "winter_total": 157,
-  "winter_open": 123,
-  "groomed": 4,
+  "winter_open": 105,
+  "groomed": 22,
   "open_names": [
    "5 Mile Lower",
-   "5 Mile Upper",
    "Anticipation",
    "Burfield Outrun",
    "Cahilty",
    "Cowabunga",
-   "Crystal Lane",
    "Downtown",
    "East Village Ski Way",
    "Gentle Giant",
    "Home Run",
    "Homesteader Lower",
    "Homesteader Upper",
-   "Main Village",
    "Moonbeam",
    "Mt. Morrisey Connector",
    "Orient Return",
@@ -171,15 +168,11 @@
    "Blazer",
    "Blue Line",
    "C.C. Riders",
-   "Ça M a Fait Plaisir",
    "Carpe Diem",
    "Chikamichi",
-   "Chute Lower",
    "Cruiser Lower",
    "Cruiser Upper",
-   "Crystal Run",
    "Distributor",
-   "Exhibition Lower",
    "Exhibition Upper",
    "Fall Line",
    "Gateway",
@@ -193,23 +186,16 @@
    "Lone Fir Centre",
    "Lone Fir West",
    "Long Draw",
-   "Lunch Time",
    "Mid-Life Crisis",
    "Munro Ridge Lower",
-   "OSV",
    "Out Of The Woods",
    "Quick Shot",
-   "Round-A-Bout",
    "Saddle Up",
    "Second Growth",
    "Shiner",
    "Shortcut",
    "Showboat",
    "Still Smokin",
-   "Sun Downer Lower",
-   "Sun Downer Upper",
-   "Sundance Lower",
-   "Sundance Upper",
    "Sunrise",
    "Telly Gram",
    "The Other Way",
@@ -232,12 +218,9 @@
    "East Bushwacker",
    "Easy Out",
    "Father Tom s",
-   "Front Door",
    "Gil s Area",
    "Hat Trick",
    "Headwalls",
-   "Highway 22",
-   "Highway 22A",
    "Inner Gil s",
    "Juniper Ridge",
    "Little Headwalls",
@@ -263,7 +246,6 @@
    "Offset",
    "Terrain Park - Base Camp",
    "Terrain Park - Basic Training",
-   "Terrain Park - Drop Zone",
    "Terrain Park - Flight School",
    "Chillway Glades",
    "Crystal Glades",
@@ -282,13 +264,6 @@
  "stations": {
   "top-of-the-world": [
    {
-    "t": "2026-12-28T08:17:32.935Z",
-    "temp_f": 19,
-    "wind_avg_mph": 18,
-    "wind_dir": 135,
-    "wind_max_mph": null
-   },
-   {
     "t": "2026-12-28T20:04:35.366Z",
     "temp_f": 23,
     "wind_avg_mph": 19,
@@ -301,13 +276,16 @@
     "wind_avg_mph": 21,
     "wind_dir": 157.5,
     "wind_max_mph": null
+   },
+   {
+    "t": "2026-12-29T11:08:35.184Z",
+    "temp_f": 21,
+    "wind_avg_mph": 14,
+    "wind_dir": 157.5,
+    "wind_max_mph": null
    }
   ],
   "mid-mountain": [
-   {
-    "t": "2026-12-28T08:17:32.935Z",
-    "temp_f": 21
-   },
    {
     "t": "2026-12-28T20:04:35.366Z",
     "temp_f": 23
@@ -315,13 +293,13 @@
    {
     "t": "2026-12-29T02:59:51.595Z",
     "temp_f": 23
+   },
+   {
+    "t": "2026-12-29T11:08:35.184Z",
+    "temp_f": 23
    }
   ],
   "top-of-morrisey": [
-   {
-    "t": "2026-12-28T08:17:32.935Z",
-    "temp_f": 21
-   },
    {
     "t": "2026-12-28T20:04:35.366Z",
     "temp_f": 27
@@ -329,13 +307,13 @@
    {
     "t": "2026-12-29T02:59:51.595Z",
     "temp_f": 23
+   },
+   {
+    "t": "2026-12-29T11:08:35.184Z",
+    "temp_f": 23
    }
   ],
   "valley": [
-   {
-    "t": "2026-12-28T08:17:32.935Z",
-    "temp_f": 28
-   },
    {
     "t": "2026-12-28T20:04:35.366Z",
     "temp_f": 32
@@ -343,15 +321,13 @@
    {
     "t": "2026-12-29T02:59:51.595Z",
     "temp_f": 34
+   },
+   {
+    "t": "2026-12-29T11:08:35.184Z",
+    "temp_f": 30
    }
   ],
   "sunburst-express-tower-18": [
-   {
-    "t": "2026-12-28T08:17:32.935Z",
-    "wind_avg_mph": 11,
-    "wind_dir": 135,
-    "wind_max_mph": null
-   },
    {
     "t": "2026-12-28T20:04:35.366Z",
     "wind_avg_mph": 16,
@@ -363,15 +339,15 @@
     "wind_avg_mph": 10,
     "wind_dir": 157.5,
     "wind_max_mph": null
+   },
+   {
+    "t": "2026-12-29T11:08:35.184Z",
+    "wind_avg_mph": 6,
+    "wind_dir": 157.5,
+    "wind_max_mph": null
    }
   ],
   "morrisey-express-tower-10": [
-   {
-    "t": "2026-12-28T08:17:32.935Z",
-    "wind_avg_mph": 3,
-    "wind_dir": 45,
-    "wind_max_mph": null
-   },
    {
     "t": "2026-12-28T20:04:35.366Z",
     "wind_avg_mph": 2,
@@ -382,6 +358,12 @@
     "t": "2026-12-29T02:59:51.595Z",
     "wind_avg_mph": 1,
     "wind_dir": 90,
+    "wind_max_mph": null
+   },
+   {
+    "t": "2026-12-29T11:08:35.184Z",
+    "wind_avg_mph": 1,
+    "wind_dir": 67.5,
     "wind_max_mph": null
    }
   ]
