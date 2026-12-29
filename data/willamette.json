@@ -1,33 +1,33 @@
 {
- "fetched_at": "2026-12-29T11:08:35.028Z",
+ "fetched_at": "2026-12-29T18:53:28.882Z",
  "source": "https://www.willamettepass.ski/weather-conditions-webcams/",
  "status_text": null,
  "current": {
-  "temp_f": 31,
+  "temp_f": 32,
   "high_f": 33,
-  "low_f": 29,
+  "low_f": 27,
   "wind": null,
-  "condition": "Mostly Cloudy",
-  "updated": "December 29, 2026, 3:07 am",
+  "condition": "Snow and Breezy",
+  "updated": "December 29, 2026, 10:52 am",
   "provider": "NOAA"
  },
  "forecast": [],
  "snow_report": {
-  "date": "2026-12-28 05:51:00",
-  "date_text": "December 28, 2026 5:51 am",
+  "date": "2026-12-29 08:59:00",
+  "date_text": "December 29, 2026 8:59 am",
   "unit": "in",
   "overnight": null,
   "new_amount": 0,
   "base_depth": 30,
   "computed": {
    "24_hour": 0,
-   "48_hour": 11,
-   "7_day": 24.5,
+   "48_hour": 0,
+   "7_day": 14.5,
    "month": null,
    "total": 61.6
   },
-  "report_text": "It&#8217;s been an amazing few days at Willamette Pass! The snow is slowing down for a moment, but there&#8217;s still plenty of soft snow to be found all over the mountain ❄️ Today looks to be cloudy and mild, with a slight chance of snow later in the day. As always, check our snow report and trail report for what&#8217;s happening on the mountain before you come out. Can&#8217;t wait to see you all here! Passholders, please remember that select season passes have blackout dates all through this week, so be sure to review the blackout dates on your Power Pass before you head up. If your pass has blackout dates and you still want to ride, we encourage you to log in to your account portal to use your discounted tickets that come with your pass! Don&#8217;t forget, there are a few more blackout dates throughout the winter, and now is a great time to plan ahead and purchase your discount tickets for maximum savings!",
-  "report_updated": "December 28, 2026 1:49 pm"
+  "report_text": "Holiday week rolls on at Willamette Pass! Today could feel chilly under mostly cloudy skies, and there&#8217;s a chance fresh snow starts falling later this morning. ❄️ We&#8217;re running EPA, Twilight, Peak 2, Midway, and Sleepy Hollow, so give the trail report a look before you choose your first run. Layer up, grab your crew, and come celebrate the season with us up here! ⛷️ A quick note for passholders: select season passes have blackout dates through Thursday, December 31. If yours is one of them, the discounted tickets waiting in your online account portal mean you can still join the fun!",
+  "report_updated": "December 29, 2026 5:17 am"
  },
  "alerts": [],
  "lifts": [
@@ -47,7 +47,7 @@
   },
   {
    "name": "Midway",
-   "status": "open",
+   "status": "open as needed",
    "type": "3 Person",
    "season": "winter",
    "hours": "9am-4pm"

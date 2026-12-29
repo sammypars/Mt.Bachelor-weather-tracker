@@ -1,111 +1,111 @@
 {
- "fetched_at": "2026-12-29T11:08:35.184Z",
+ "fetched_at": "2026-12-29T18:53:29.113Z",
  "source": "https://www.sunpeaksresort.com/ski-ride/weather-conditions-cams/weather-snow-report",
  "current": {
-  "today": "Cloudy. Breezy in the alpine."
+  "today": "Cloudy. Flurries, mainly in the morning."
  },
  "forecast": [
   {
-   "date": "2027-01-04",
-   "temperature_high": 23,
-   "temperature_low": 23,
-   "description_short": "Cloudy. Breezy in the alpine.",
-   "precipitation_high": null
-  },
-  {
    "date": "2026-12-29",
-   "temperature_high": 25,
-   "temperature_low": 23,
-   "description_short": "Mainly cloudy. Chance of flurries. Windy in the alpine.",
+   "temperature_high": 23,
+   "temperature_low": 21,
+   "description_short": "Cloudy. Flurries, mainly in the morning.",
    "precipitation_high": null
   },
   {
    "date": "2026-12-30",
-   "temperature_high": 25,
-   "temperature_low": 23,
-   "description_short": "Mainly cloudy.",
+   "temperature_high": 23,
+   "temperature_low": 21,
+   "description_short": "Cloudy. A few flurries, mainly in the morning.",
    "precipitation_high": null
   },
   {
    "date": "2026-12-31",
-   "temperature_high": 25,
-   "temperature_low": 21,
-   "description_short": "Mainly cloudy.",
+   "temperature_high": 19,
+   "temperature_low": 16,
+   "description_short": "A mix of sun and cloud.",
    "precipitation_high": null
   },
   {
    "date": "2027-01-01",
-   "temperature_high": 23,
-   "temperature_low": 19,
-   "description_short": "Mainly cloudy.",
+   "temperature_high": 18,
+   "temperature_low": 14,
+   "description_short": "Morning cloud. Afternoon sunny breaks.",
+   "precipitation_high": null
+  },
+  {
+   "date": "2027-01-02",
+   "temperature_high": 14,
+   "temperature_low": 10,
+   "description_short": "Mainly cloudy. Chance of snow.",
    "precipitation_high": null
   }
  ],
- "discussion": "SYNOPSIS\n\nA strong, subsident southwesterly flow aloft between an upper ridge over the Prairies and a strong upper trough over the eastern Pacific will keep conditions cloudy and mild over the resort for the next few days. A Pacific storm tracking northward along the BC coast in this flow will spread thicker cloud into the area Tuesday, bringing a chance of flurries. Brisk southeast winds today will ease tonight before picking up again as Tuesday's storm passes by. Temperatures will remain mild throughout the period.\n\nEXTENDED OUTLOOK\n\nWednesday to Friday: A succession of Pacific storms tracking northward along the BC coast will maintain a predominantly subsident southwesterly flow aloft over the resort throughout the period. Conditions will remain generally dry, with only the occasional band of light flurries associated with systems passing well to the west. Light to occasionally moderate south to southeast winds will keep temperatures relatively mild, with alpine highs ranging from minus 5°C to minus 3°C and freezing levels hovering near village elevation each afternoon.",
+ "discussion": "SYNOPSIS\n\nA strong southwesterly flow aloft continues over the resort this morning, driven by the tight pressure gradient between a ridge over the Prairies and a deep storm southwest of Vancouver Island. Despite the generally sinking air, some weak instability aloft will bring a few flurries this morning before they taper off around noon. Winds will pick up this afternoon as a trough approaches from the west, peaking overnight before easing a little on Wednesday. Even so, alpine winds will remain brisk through the day. The trough will also bring some light snow overnight, tapering off Wednesday morning. Another round of flurries is likely tomorrow evening as a second trough connected to another coastal storm swings through from the south. Temperatures will stay mild throughout.\n\nEXTENDED OUTLOOK\n\nThursday to Saturday: A ridge rebounds over the resort on Thursday and Friday with variable skies and lighter winds. Conditions will remain generally dry. Light south to southeast winds will help maintain milder temperatures, although there will be some slight cooling each of Thursday and Friday. On Saturday, eyes are on a fairly sharp trough approaching from the south, offering the potential for some light snow.",
  "snow_report": {
-  "date": "2026-12-29 03:32:00",
-  "date_text": "December 29th at 3:32am",
+  "date": "2026-12-29 11:42:00",
+  "date_text": "December 29th at 11:42am",
   "unit": "in",
-  "overnight": 0.8,
-  "new_amount": 0.8,
-  "base_depth": 34.6,
-  "base_mid": 32.3,
+  "overnight": 3.5,
+  "new_amount": 3.5,
+  "base_depth": 36.2,
+  "base_mid": 34.3,
   "computed": {
-   "24_hour": 0.4,
-   "48_hour": 0.4,
-   "7_day": 3.1,
+   "24_hour": 4.3,
+   "48_hour": 4.3,
+   "7_day": 7.5,
    "month": null,
    "total": null
   },
-  "report_text": "Real-Time Lift and Alpine Trail Grooming Updates\n\nThe lift and alpine grooming trail status below updates in real time, providing the most accurate and current information. Snowcats sync directly with the website and digital on-mountain grooming boards, with updates continuing throughout the day as conditions change. Overnight grooming continues until Sun Peaks opens for the day.\n\nA “Groomed with Fresh” status means the trail has received 5 cm or more of new snow since its last groom.Grooming PDFOur Daily Grooming PDF is generated once per day and published by 8:00am. Because grooming may continue after the report is generated, some trails may not be included. For the latest information, refer to the website or digital on-mountain grooming boards.\n\nGrooming Report: December 28\n\nGrooming Report: December 27\n\nToday: Cloudy. Breezy in the alpine."
+  "report_text": "Real-Time Lift and Alpine Trail Grooming Updates\n\nThe lift and alpine grooming trail status below updates in real time, providing the most accurate and current information. Snowcats sync directly with the website and digital on-mountain grooming boards, with updates continuing throughout the day as conditions change. Overnight grooming continues until Sun Peaks opens for the day.\n\nA “Groomed with Fresh” status means the trail has received 5 cm or more of new snow since its last groom.Grooming PDFOur Daily Grooming PDF is generated once per day and published by 8:00am. Because grooming may continue after the report is generated, some trails may not be included. For the latest information, refer to the website or digital on-mountain grooming boards.\n\nGrooming Report: December 29\n\nGrooming Report: December 28\n\nToday: Cloudy. Flurries, mainly in the morning."
  },
  "alerts": [],
  "lifts": [
   {
    "name": "Burfield",
-   "status": "closed",
+   "status": "open",
    "season": "winter",
    "hours": "9:30am to 4:00pm"
   },
   {
    "name": "Crystal",
-   "status": "closed",
+   "status": "open",
    "season": "winter",
    "hours": "9:30am to 4:00pm"
   },
   {
    "name": "Elevation",
-   "status": "closed",
+   "status": "open",
    "season": "winter",
    "hours": "9:30am to 4:00pm"
   },
   {
    "name": "Learning Zone Carpet",
-   "status": "closed",
+   "status": "open",
    "season": "winter",
    "hours": "9:00am to 4:00pm"
   },
   {
    "name": "Lower Carpet",
-   "status": "closed",
+   "status": "open",
    "season": "winter",
    "hours": "9:00am to 7:00pm"
   },
   {
    "name": "Morrisey Express",
-   "status": "closed",
+   "status": "open",
    "season": "winter",
    "hours": "9:00am to 4:00pm"
   },
   {
    "name": "Morrisey Platter",
-   "status": "closed",
+   "status": "open",
    "season": "winter",
    "hours": "8:45am to 4:00pm"
   },
   {
    "name": "Orient",
-   "status": "closed",
+   "status": "open",
    "season": "winter",
    "hours": "8:45am to 4:00pm"
   },
@@ -117,25 +117,25 @@
   },
   {
    "name": "Sundance Express",
-   "status": "closed",
+   "status": "open",
    "season": "winter",
    "hours": "9:00am to 4:15pm"
   },
   {
    "name": "Upper Carpet",
-   "status": "closed",
+   "status": "open",
    "season": "winter",
    "hours": "9:00am to 7:00pm"
   },
   {
    "name": "Village Platter",
-   "status": "closed",
+   "status": "open",
    "season": "winter",
    "hours": "8:15am to 7:00pm"
   },
   {
    "name": "West Bowl Express",
-   "status": "closed",
+   "status": "open",
    "season": "winter",
    "hours": "10:00am to 3:45pm"
   }
@@ -143,33 +143,19 @@
  "trails": {
   "total": 157,
   "winter_total": 157,
-  "winter_open": 105,
-  "groomed": 22,
+  "winter_open": 86,
+  "groomed": 42,
   "open_names": [
    "5 Mile Lower",
-   "Anticipation",
+   "5 Mile Upper",
    "Burfield Outrun",
-   "Cahilty",
-   "Cowabunga",
    "Downtown",
-   "East Village Ski Way",
-   "Gentle Giant",
-   "Home Run",
-   "Homesteader Lower",
-   "Homesteader Upper",
-   "Moonbeam",
-   "Mt. Morrisey Connector",
-   "Orient Return",
-   "Rambler",
-   "Sunbeam",
-   "The Sticks",
    "Ausfahrt",
    "Back In Time",
    "Blazer",
    "Blue Line",
    "C.C. Riders",
    "Carpe Diem",
-   "Chikamichi",
    "Cruiser Lower",
    "Cruiser Upper",
    "Distributor",
@@ -180,7 +166,6 @@
    "Grannie Greene s",
    "Harry s Run",
    "Hot Shot",
-   "I Dunno",
    "Kia Ora",
    "Last Chance",
    "Lone Fir Centre",
@@ -188,14 +173,12 @@
    "Long Draw",
    "Mid-Life Crisis",
    "Munro Ridge Lower",
+   "OSV",
    "Out Of The Woods",
    "Quick Shot",
    "Saddle Up",
    "Second Growth",
-   "Shiner",
    "Shortcut",
-   "Showboat",
-   "Still Smokin",
    "Sunrise",
    "Telly Gram",
    "The Other Way",
@@ -222,6 +205,7 @@
    "Hat Trick",
    "Headwalls",
    "Inner Gil s",
+   "Intimidator",
    "Juniper Ridge",
    "Little Headwalls",
    "Main Face",
@@ -244,9 +228,6 @@
    "Green Door",
    "Kookamungas",
    "Offset",
-   "Terrain Park - Base Camp",
-   "Terrain Park - Basic Training",
-   "Terrain Park - Flight School",
    "Chillway Glades",
    "Crystal Glades",
    "Lonesome Fir Glades",
@@ -283,6 +264,13 @@
     "wind_avg_mph": 14,
     "wind_dir": 157.5,
     "wind_max_mph": null
+   },
+   {
+    "t": "2026-12-29T18:53:29.113Z",
+    "temp_f": 23,
+    "wind_avg_mph": 7,
+    "wind_dir": 135,
+    "wind_max_mph": null
    }
   ],
   "mid-mountain": [
@@ -297,6 +285,10 @@
    {
     "t": "2026-12-29T11:08:35.184Z",
     "temp_f": 23
+   },
+   {
+    "t": "2026-12-29T18:53:29.113Z",
+    "temp_f": 25
    }
   ],
   "top-of-morrisey": [
@@ -311,6 +303,10 @@
    {
     "t": "2026-12-29T11:08:35.184Z",
     "temp_f": 23
+   },
+   {
+    "t": "2026-12-29T18:53:29.113Z",
+    "temp_f": 28
    }
   ],
   "valley": [
@@ -325,6 +321,10 @@
    {
     "t": "2026-12-29T11:08:35.184Z",
     "temp_f": 30
+   },
+   {
+    "t": "2026-12-29T18:53:29.113Z",
+    "temp_f": 32
    }
   ],
   "sunburst-express-tower-18": [
@@ -342,6 +342,12 @@
    },
    {
     "t": "2026-12-29T11:08:35.184Z",
+    "wind_avg_mph": 6,
+    "wind_dir": 157.5,
+    "wind_max_mph": null
+   },
+   {
+    "t": "2026-12-29T18:53:29.113Z",
     "wind_avg_mph": 6,
     "wind_dir": 157.5,
     "wind_max_mph": null
@@ -364,6 +370,12 @@
     "t": "2026-12-29T11:08:35.184Z",
     "wind_avg_mph": 1,
     "wind_dir": 67.5,
+    "wind_max_mph": null
+   },
+   {
+    "t": "2026-12-29T18:53:29.113Z",
+    "wind_avg_mph": 2,
+    "wind_dir": 22.5,
     "wind_max_mph": null
    }
   ]
