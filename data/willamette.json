@@ -1,33 +1,33 @@
 {
- "fetched_at": "2026-12-30T07:57:59.889Z",
+ "fetched_at": "2026-12-30T16:37:50.040Z",
  "source": "https://www.willamettepass.ski/weather-conditions-webcams/",
  "status_text": null,
  "current": {
-  "temp_f": 30,
-  "high_f": 31,
-  "low_f": 27,
+  "temp_f": 29,
+  "high_f": 30,
+  "low_f": 22,
   "wind": null,
-  "condition": "Chance Snow",
-  "updated": "December 29, 2026, 11:55 pm",
+  "condition": "Snow then Snow Likely",
+  "updated": "December 30, 2026, 8:37 am",
   "provider": "NOAA"
  },
  "forecast": [],
  "snow_report": {
-  "date": "2026-12-29 08:59:00",
-  "date_text": "December 29, 2026 8:59 am",
+  "date": "2026-12-30 05:46:00",
+  "date_text": "December 30, 2026 5:46 am",
   "unit": "in",
   "overnight": null,
-  "new_amount": 0,
+  "new_amount": 9,
   "base_depth": 30,
   "computed": {
-   "24_hour": 0,
-   "48_hour": 0,
-   "7_day": 14.5,
+   "24_hour": 9,
+   "48_hour": 9,
+   "7_day": 23.5,
    "month": null,
-   "total": 61.6
+   "total": 70.6
   },
-  "report_text": "Holiday week rolls on at Willamette Pass! Today could feel chilly under mostly cloudy skies, and there&#8217;s a chance fresh snow starts falling later this morning. ❄️ We&#8217;re running EPA, Twilight, Peak 2, Midway, and Sleepy Hollow, so give the trail report a look before you choose your first run. Layer up, grab your crew, and come celebrate the season with us up here! ⛷️ A quick note for passholders: select season passes have blackout dates through Thursday, December 31. If yours is one of them, the discounted tickets waiting in your online account portal mean you can still join the fun!",
-  "report_updated": "December 29, 2026 5:17 am"
+  "report_text": "9” of fresh snow piled up at the Pass over the last 24 hours! More snow could keep falling through the day, so layer up for a cold, wintry Wednesday on the mountain. ❄️ Before you head to the mountain, be sure to check the snow report and trail report to see what lifts are spinning and what trails will be open today. We&#8217;ll see you out here in the new snow soon! ⛷️ Passholders, blackout dates for select season passes run through tomorrow, Thursday, December 31. If yours is one of them, grab the discounted tickets in your online account portal and come ride!",
+  "report_updated": "December 30, 2026 5:46 am"
  },
  "alerts": [],
  "lifts": [
