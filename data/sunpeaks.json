@@ -1,12 +1,12 @@
 {
- "fetched_at": "2026-12-31T02:47:29.698Z",
+ "fetched_at": "2026-12-31T11:05:37.208Z",
  "source": "https://www.sunpeaksresort.com/ski-ride/weather-conditions-cams/weather-snow-report",
  "current": {
   "today": "Cloudy with snow tapering to flurries in the morning. Afternoon sunny breaks."
  },
  "forecast": [
   {
-   "date": "2026-12-30",
+   "date": "2027-01-06",
    "temperature_high": 25,
    "temperature_low": 16,
    "description_short": "Cloudy with snow tapering to flurries in the morning. Afternoon sunny breaks.",
@@ -43,17 +43,17 @@
  ],
  "discussion": "SYNOPSIS\n\nThe resort is under a south-southwesterly flow between a large, nearly stationary, trough off the coast and a ridge over eastern Alberta. Snow should taper off this morning as a weak cold front moves through the Southern Interior and into Alberta. Winds will remain light during a brief lull between the departing front and another approaching overnight. Winds will pick up again this evening, with another round of light snow likely through early Thursday morning as the next front moves through from the southwest. The sun should emerge at times on Thursday afternoon. Temperatures will remain mild today before turning slightly cooler on Thursday.\n\nEXTENDED OUTLOOK\n\nFriday to Sunday: A ridge builds over the resort on New Year’s Day with variable skies and lighter winds. Conditions will remain generally dry. Maximum and minimum temperatures will be in a gradual downtrend. On Saturday, a developing system approaches from the south, with the potential for some light flurries. A weakening trough approaching from the southwest may bring additional light snow on Sunday.",
  "snow_report": {
-  "date": "2026-12-30 19:37:00",
-  "date_text": "December 30th at 7:37pm",
+  "date": "2026-12-31 03:56:00",
+  "date_text": "December 31st at 3:56am",
   "unit": "in",
-  "overnight": 0,
-  "new_amount": 0,
-  "base_depth": 36.2,
-  "base_mid": 37.8,
+  "overnight": 3.1,
+  "new_amount": 3.1,
+  "base_depth": 40.2,
+  "base_mid": 40.9,
   "computed": {
-   "24_hour": 3.5,
-   "48_hour": 8.3,
-   "7_day": 10.6,
+   "24_hour": 5.1,
+   "48_hour": 10.2,
+   "7_day": 13,
    "month": null,
    "total": null
   },
@@ -143,8 +143,8 @@
  "trails": {
   "total": 157,
   "winter_total": 157,
-  "winter_open": 143,
-  "groomed": 2,
+  "winter_open": 124,
+  "groomed": 21,
   "open_names": [
    "5 Mile Lower",
    "5 Mile Upper",
@@ -152,13 +152,10 @@
    "Burfield Outrun",
    "Cahilty",
    "Connector",
-   "Cowabunga",
-   "Crystal Lane",
    "Downtown",
    "East Village Ski Way",
    "Gentle Giant",
    "Home Run",
-   "Homesteader Lower",
    "Homesteader Upper",
    "Main Village",
    "Moonbeam",
@@ -167,10 +164,8 @@
    "Rambler",
    "Sunbeam",
    "The Sticks",
-   "Alley",
    "Ausfahrt",
    "Back In Time",
-   "Blazer",
    "Blue Line",
    "C.C. Riders",
    "Ça M a Fait Plaisir",
@@ -179,16 +174,11 @@
    "Chute Lower",
    "Cruiser Lower",
    "Cruiser Upper",
-   "Crystal Run",
    "Cześć",
-   "Distributor",
-   "Exhibition Lower",
-   "Exhibition Upper",
    "Fair Dinkum",
    "Fall Line",
    "Gateway",
    "Grand Return",
-   "Grannie Greene s",
    "Harry s Run",
    "Hot Shot",
    "I Dunno",
@@ -199,20 +189,14 @@
    "Lunch Time",
    "Mid-Life Crisis",
    "Munro Ridge Lower",
-   "Munro Ridge Upper",
-   "OSV",
    "Out Of The Woods",
    "Quick Shot",
-   "Round-A-Bout",
    "Runaway Lane",
    "Saddle Up",
    "Second Growth",
    "Shiner",
    "Showboat",
    "Still Smokin",
-   "Sun Downer Lower",
-   "Sun Downer Upper",
-   "Sundance Lower",
    "Sundance Upper",
    "Sunrise",
    "Telly Gram",
@@ -220,9 +204,7 @@
    "The Spine",
    "Three Bears Lower",
    "Three Bears Upper",
-   "Trans Canada",
    "West Bushwacker",
-   "Westsyde",
    "Whyte s Ride",
    "5th Avenue",
    "Agitator",
@@ -260,7 +242,6 @@
    "Skunk",
    "Spillway",
    "Spin Cycle",
-   "Sting",
    "Sunny Side",
    "Tighten Yer Boots",
    "Toilet Bowl",
@@ -302,13 +283,6 @@
  "stations": {
   "top-of-the-world": [
    {
-    "t": "2026-12-30T07:58:00.025Z",
-    "temp_f": 23,
-    "wind_avg_mph": 26,
-    "wind_dir": 135,
-    "wind_max_mph": null
-   },
-   {
     "t": "2026-12-30T16:37:50.226Z",
     "temp_f": 23,
     "wind_avg_mph": 1,
@@ -328,13 +302,16 @@
     "wind_avg_mph": 13,
     "wind_dir": 112.5,
     "wind_max_mph": null
+   },
+   {
+    "t": "2026-12-31T11:05:37.208Z",
+    "temp_f": 21,
+    "wind_avg_mph": 8,
+    "wind_dir": 225,
+    "wind_max_mph": null
    }
   ],
   "mid-mountain": [
-   {
-    "t": "2026-12-30T07:58:00.025Z",
-    "temp_f": 25
-   },
    {
     "t": "2026-12-30T16:37:50.226Z",
     "temp_f": 25
@@ -346,13 +323,13 @@
    {
     "t": "2026-12-31T02:47:29.698Z",
     "temp_f": 25
+   },
+   {
+    "t": "2026-12-31T11:05:37.208Z",
+    "temp_f": 23
    }
   ],
   "top-of-morrisey": [
-   {
-    "t": "2026-12-30T07:58:00.025Z",
-    "temp_f": 25
-   },
    {
     "t": "2026-12-30T16:37:50.226Z",
     "temp_f": 25
@@ -364,13 +341,13 @@
    {
     "t": "2026-12-31T02:47:29.698Z",
     "temp_f": 25
+   },
+   {
+    "t": "2026-12-31T11:05:37.208Z",
+    "temp_f": 23
    }
   ],
   "valley": [
-   {
-    "t": "2026-12-30T07:58:00.025Z",
-    "temp_f": 34
-   },
    {
     "t": "2026-12-30T16:37:50.226Z",
     "temp_f": 30
@@ -382,15 +359,13 @@
    {
     "t": "2026-12-31T02:47:29.698Z",
     "temp_f": 30
+   },
+   {
+    "t": "2026-12-31T11:05:37.208Z",
+    "temp_f": 30
    }
   ],
   "sunburst-express-tower-18": [
-   {
-    "t": "2026-12-30T07:58:00.025Z",
-    "wind_avg_mph": 11,
-    "wind_dir": 157.5,
-    "wind_max_mph": null
-   },
    {
     "t": "2026-12-30T16:37:50.226Z",
     "wind_avg_mph": 1,
@@ -408,15 +383,15 @@
     "wind_avg_mph": 4,
     "wind_dir": 135,
     "wind_max_mph": null
+   },
+   {
+    "t": "2026-12-31T11:05:37.208Z",
+    "wind_avg_mph": 5,
+    "wind_dir": 247.5,
+    "wind_max_mph": null
    }
   ],
   "morrisey-express-tower-10": [
-   {
-    "t": "2026-12-30T07:58:00.025Z",
-    "wind_avg_mph": 1,
-    "wind_dir": 67.5,
-    "wind_max_mph": null
-   },
    {
     "t": "2026-12-30T16:37:50.226Z",
     "wind_avg_mph": 1,
@@ -433,6 +408,12 @@
     "t": "2026-12-31T02:47:29.698Z",
     "wind_avg_mph": 2,
     "wind_dir": 67.5,
+    "wind_max_mph": null
+   },
+   {
+    "t": "2026-12-31T11:05:37.208Z",
+    "wind_avg_mph": 0,
+    "wind_dir": 112.5,
     "wind_max_mph": null
    }
   ]
