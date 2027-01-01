@@ -1,33 +1,33 @@
 {
- "fetched_at": "2027-01-01T08:27:22.267Z",
+ "fetched_at": "2027-01-01T17:29:48.837Z",
  "source": "https://www.willamettepass.ski/weather-conditions-webcams/",
  "status_text": null,
  "current": {
-  "temp_f": 26,
+  "temp_f": 23,
   "high_f": 30,
   "low_f": 18,
   "wind": null,
-  "condition": "Partly Cloudy",
-  "updated": "January 1, 2027, 12:25 am",
+  "condition": "Mostly Cloudy",
+  "updated": "January 1, 2027, 9:28 am",
   "provider": "NOAA"
  },
  "forecast": [],
  "snow_report": {
-  "date": "2026-12-31 05:11:00",
-  "date_text": "December 31, 2026 5:11 am",
+  "date": "2027-01-01 08:39:00",
+  "date_text": "January 1, 2027 8:39 am",
   "unit": "in",
   "overnight": null,
-  "new_amount": 6,
-  "base_depth": 30,
+  "new_amount": 5,
+  "base_depth": 34,
   "computed": {
-   "24_hour": 6,
-   "48_hour": 15,
-   "7_day": 29.5,
+   "24_hour": 5,
+   "48_hour": 11,
+   "7_day": 32,
    "month": null,
-   "total": 76.6
+   "total": 81.6
   },
-  "report_text": "Happy New Year&#8217;s Eve from Willamette Pass! The mountain picked up 6&#8243; of new snow over the last 24 hours! It&#8217;s going to be another cold day today, so make sure to layer up before you head up to the mountain. ❄️ Check the snow report and trail report to see what&#8217;s open, then spend the last day of 2026 making turns with us up here! ⛷️ If your season pass is blacked out today, you can still join us with the discounted tickets in your online account portal. Today is the last day of this holiday stretch of blackout dates for select season passes!",
-  "report_updated": "December 31, 2026 5:10 am"
+  "report_text": "Welcome to 2027 from all of us at Willamette Pass! We picked up 5&#8243; of fresh snow throughout the day yesterday! Expect a crisp, cold New Year&#8217;s Day, so layer up before you head out. ❄️ The whole mountain is open for skiing and riding today. Check the snow report and trail report for the most up-to-date info to help you plan your first turns of 2027. We can&#8217;t wait to see you up here to enjoy this week&#8217;s fresh snow! ⛷️",
+  "report_updated": "January 1, 2027 6:54 am"
  },
  "alerts": [],
  "lifts": [
@@ -77,7 +77,7 @@
  "trails": {
   "total": 30,
   "winter_total": 30,
-  "winter_open": 27,
+  "winter_open": 30,
   "groomed": 18,
   "open_names": [
    "Chaser",
@@ -90,6 +90,7 @@
    "Rosary Run",
    "Kaleidoscope",
    "Perseverance",
+   "Amber&#8217;s Way",
    "Swoosh",
    "West Rough Cut",
    "Rough Cut",
@@ -98,6 +99,8 @@
    "Good Time Charlie",
    "High Lead",
    "Timburr",
+   "Success",
+   "RTS",
    "Southbound",
    "Where&#8217;s Waldo",
    "Boundary Pass",
@@ -112,7 +115,7 @@
    {
     "name": "Frontside",
     "access": "Sleepy Hollow, Twilight, Eagle Peak Accelerator",
-    "meta": "18/21 Trails Open • Hours: 9am-4pm"
+    "meta": "21/21 Trails Open • Hours: 9am-4pm"
    },
    {
     "name": "Backside",
