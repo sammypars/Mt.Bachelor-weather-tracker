@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-31T18:50:16.351Z",
+ "fetched_at": "2027-01-01T00:43:32.702Z",
  "source": "https://www.sunpeaksresort.com/ski-ride/weather-conditions-cams/weather-snow-report",
  "current": {
   "today": "A mix of sun and cloud with the chance of an afternoon flurry."
@@ -43,17 +43,17 @@
  ],
  "discussion": "SYNOPSIS\n\nSouth-Central BC remains lodged between a broad trough off the BC coast and a large ridge over Saskatchewan. Through the week ahead, both features will slowly shift eastward, although the trough is not expected to make it as far as Sun Peaks. This will keep the Resort under a southerly to southwesterly flow, with a steady procession of weak fronts and minor disturbances bringing occasional snowfall and gradually building the snowpack. In the short term, flurries will taper off very early this morning as a cold front moves northeastward through the region. Some sunshine should break through today, although a flurry or two remains possible this afternoon as the atmosphere becomes slightly more unstable. Temperatures will turn a little cooler today and a little cooler again on Friday. Mainly cloudy skies are expected this evening, with the chance of a flurry. New Year’s Day will bring more of the same, with passing minor disturbances keeping skies mostly cloudy and producing the occasional flurry.\n\nEXTENDED OUTLOOK\n\nSaturday to Monday: Saturday should bring mainly cloudy skies as an upper trough tracks overhead, with intervals of sunshine in the afternoon. It will be cool, but winds will be light. On Sunday, an organized front is likely to bring periods of snow to the resort along with increased southeast winds. Flurries are expected on Monday in the wake of the front.",
  "snow_report": {
-  "date": "2026-12-31 11:42:00",
-  "date_text": "December 31st at 11:42am",
+  "date": "2026-12-31 17:33:00",
+  "date_text": "December 31st at 5:33pm",
   "unit": "in",
-  "overnight": 3.9,
-  "new_amount": 3.9,
-  "base_depth": 39.8,
-  "base_mid": 40.6,
+  "overnight": 0,
+  "new_amount": 0,
+  "base_depth": 40.2,
+  "base_mid": 40.2,
   "computed": {
    "24_hour": 3.9,
    "48_hour": 7.5,
-   "7_day": 13.4,
+   "7_day": 12.6,
    "month": null,
    "total": null
   },
@@ -63,25 +63,25 @@
  "lifts": [
   {
    "name": "Burfield",
-   "status": "open",
+   "status": "closed",
    "season": "winter",
    "hours": "9:30am to 4:00pm"
   },
   {
    "name": "Crystal",
-   "status": "open",
+   "status": "closed",
    "season": "winter",
    "hours": "9:30am to 4:00pm"
   },
   {
    "name": "Elevation",
-   "status": "open",
+   "status": "closed",
    "season": "winter",
    "hours": "9:30am to 4:00pm"
   },
   {
    "name": "Learning Zone Carpet",
-   "status": "open",
+   "status": "closed",
    "season": "winter",
    "hours": "9:00am to 4:00pm"
   },
@@ -93,31 +93,31 @@
   },
   {
    "name": "Morrisey Express",
-   "status": "open",
+   "status": "closed",
    "season": "winter",
    "hours": "9:00am to 4:00pm"
   },
   {
    "name": "Morrisey Platter",
-   "status": "open",
+   "status": "closed",
    "season": "winter",
    "hours": "8:45am to 4:00pm"
   },
   {
    "name": "Orient",
-   "status": "open",
+   "status": "closed",
    "season": "winter",
    "hours": "8:45am to 4:00pm"
   },
   {
    "name": "Sunburst Express",
-   "status": "open",
+   "status": "closed",
    "season": "winter",
    "hours": "9:30am to 4:00pm"
   },
   {
    "name": "Sundance Express",
-   "status": "open",
+   "status": "closed",
    "season": "winter",
    "hours": "9:00am to 4:15pm"
   },
@@ -129,13 +129,13 @@
   },
   {
    "name": "Village Platter",
-   "status": "open",
+   "status": "closed",
    "season": "winter",
    "hours": "8:15am to 7:00pm"
   },
   {
    "name": "West Bowl Express",
-   "status": "open",
+   "status": "closed",
    "season": "winter",
    "hours": "10:00am to 3:45pm"
   }
@@ -143,14 +143,33 @@
  "trails": {
   "total": 157,
   "winter_total": 157,
-  "winter_open": 105,
-  "groomed": 44,
+  "winter_open": 148,
+  "groomed": 0,
   "open_names": [
+   "5 Mile Lower",
+   "5 Mile Upper",
+   "Anticipation",
    "Burfield Outrun",
+   "Cahilty",
    "Connector",
+   "Crystal Lane",
+   "Downtown",
+   "East Village Ski Way",
+   "Gentle Giant",
+   "Home Run",
+   "Homesteader Lower",
+   "Homesteader Upper",
    "Main Village",
+   "Moonbeam",
+   "Mt. Morrisey Connector",
+   "Orient Return",
+   "Rambler",
+   "Sunbeam",
+   "The Sticks",
+   "Alley",
    "Ausfahrt",
    "Back In Time",
+   "Blazer",
    "Blue Line",
    "C.C. Riders",
    "Ça M a Fait Plaisir",
@@ -159,33 +178,53 @@
    "Chute Lower",
    "Cruiser Lower",
    "Cruiser Upper",
+   "Crystal Run",
    "Cześć",
+   "Distributor",
+   "Exhibition Lower",
+   "Exhibition Upper",
    "Fair Dinkum",
    "Fall Line",
    "Gateway",
+   "Grand Return",
+   "Grannie Greene s",
    "Harry s Run",
    "Hasta La Vista",
    "Hot Shot",
    "I Dunno",
    "Kia Ora",
    "Last Chance",
+   "Lone Fir Centre",
    "Lone Fir West",
    "Long Draw",
    "Lunch Time",
    "Mid-Life Crisis",
    "Munro Ridge Lower",
+   "Munro Ridge Upper",
+   "OSV",
    "Out Of The Woods",
    "Quick Shot",
+   "Round-A-Bout",
    "Runaway Lane",
    "Saddle Up",
+   "Second Growth",
    "Shiner",
+   "Shortcut",
+   "Showboat",
+   "Still Smokin",
+   "Sun Downer Lower",
+   "Sun Downer Upper",
+   "Sundance Lower",
+   "Sundance Upper",
    "Sunrise",
    "Telly Gram",
    "The Other Way",
    "The Spine",
    "Three Bears Lower",
    "Three Bears Upper",
+   "Trans Canada",
    "West Bushwacker",
+   "Westsyde",
    "Whyte s Ride",
    "5th Avenue",
    "Agitator",
@@ -224,6 +263,7 @@
    "Skunk",
    "Spillway",
    "Spin Cycle",
+   "Sting",
    "Sunny Side",
    "Tighten Yer Boots",
    "Toilet Bowl",
@@ -239,6 +279,9 @@
    "Offset",
    "Static Cling",
    "7 Mile Road",
+   "Terrain Park - Base Camp",
+   "Terrain Park - Basic Training",
+   "Terrain Park - Flight School",
    "Bling Glades",
    "Bug Out Glades",
    "Bushwacker Glades",
@@ -264,13 +307,6 @@
  "stations": {
   "top-of-the-world": [
    {
-    "t": "2026-12-30T22:10:18.957Z",
-    "temp_f": 23,
-    "wind_avg_mph": 14,
-    "wind_dir": 135,
-    "wind_max_mph": null
-   },
-   {
     "t": "2026-12-31T02:47:29.698Z",
     "temp_f": 23,
     "wind_avg_mph": 13,
@@ -290,13 +326,16 @@
     "wind_avg_mph": 4,
     "wind_dir": 135,
     "wind_max_mph": null
+   },
+   {
+    "t": "2027-01-01T00:43:32.702Z",
+    "temp_f": 18,
+    "wind_avg_mph": 2,
+    "wind_dir": 157.5,
+    "wind_max_mph": null
    }
   ],
   "mid-mountain": [
-   {
-    "t": "2026-12-30T22:10:18.957Z",
-    "temp_f": 25
-   },
    {
     "t": "2026-12-31T02:47:29.698Z",
     "temp_f": 25
@@ -308,13 +347,13 @@
    {
     "t": "2026-12-31T18:50:16.351Z",
     "temp_f": 21
+   },
+   {
+    "t": "2027-01-01T00:43:32.702Z",
+    "temp_f": 21
    }
   ],
   "top-of-morrisey": [
-   {
-    "t": "2026-12-30T22:10:18.957Z",
-    "temp_f": 30
-   },
    {
     "t": "2026-12-31T02:47:29.698Z",
     "temp_f": 25
@@ -326,13 +365,13 @@
    {
     "t": "2026-12-31T18:50:16.351Z",
     "temp_f": 25
+   },
+   {
+    "t": "2027-01-01T00:43:32.702Z",
+    "temp_f": 23
    }
   ],
   "valley": [
-   {
-    "t": "2026-12-30T22:10:18.957Z",
-    "temp_f": 32
-   },
    {
     "t": "2026-12-31T02:47:29.698Z",
     "temp_f": 30
@@ -344,15 +383,13 @@
    {
     "t": "2026-12-31T18:50:16.351Z",
     "temp_f": 28
+   },
+   {
+    "t": "2027-01-01T00:43:32.702Z",
+    "temp_f": 28
    }
   ],
   "sunburst-express-tower-18": [
-   {
-    "t": "2026-12-30T22:10:18.957Z",
-    "wind_avg_mph": 7,
-    "wind_dir": 135,
-    "wind_max_mph": null
-   },
    {
     "t": "2026-12-31T02:47:29.698Z",
     "wind_avg_mph": 4,
@@ -370,15 +407,15 @@
     "wind_avg_mph": 2,
     "wind_dir": 135,
     "wind_max_mph": null
+   },
+   {
+    "t": "2027-01-01T00:43:32.702Z",
+    "wind_avg_mph": 2,
+    "wind_dir": 157.5,
+    "wind_max_mph": null
    }
   ],
   "morrisey-express-tower-10": [
-   {
-    "t": "2026-12-30T22:10:18.957Z",
-    "wind_avg_mph": 2,
-    "wind_dir": 0,
-    "wind_max_mph": null
-   },
    {
     "t": "2026-12-31T02:47:29.698Z",
     "wind_avg_mph": 2,
@@ -395,6 +432,12 @@
     "t": "2026-12-31T18:50:16.351Z",
     "wind_avg_mph": 1,
     "wind_dir": 45,
+    "wind_max_mph": null
+   },
+   {
+    "t": "2027-01-01T00:43:32.702Z",
+    "wind_avg_mph": 1,
+    "wind_dir": 90,
     "wind_max_mph": null
    }
   ]
